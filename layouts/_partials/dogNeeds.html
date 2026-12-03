@@ -1,0 +1,13 @@
+{{- /* What a dog needs: the griz.sh enrichment Post's table as numbered tiles. */ -}}
+{{- $d := site.Data.dogNeeds -}}
+<h2 class="k9-h2">What every dog needs</h2>
+<p class="k9-body">If I could hand your dog the perfect human with the perfect schedule, here&rsquo;s what that human would give them.</p>
+<ol class="k9-needs-grid">
+  {{ range $i, $n := $d.needs }}
+  <li><a href="{{ $d.post }}#{{ $n.anchor }}">
+    <span class="k9-num">{{ add $i 1 }}</span>
+    <span><strong>{{ $n.name }}</strong>{{ $n.what }}</span>
+  </a></li>
+  {{ end }}
+</ol>
+<p class="mt-4"><a class="k9-textlink" href="{{ $d.post }}">Read the full post on griz.sh</a></p>

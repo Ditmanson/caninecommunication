@@ -44,13 +44,19 @@
   </div>
 </section>
 
-<section class="k9-section pt-0" id="resume">
+<section class="k9-on-gold" id="needs">
+  <div class="container">
+    {{ partial "dogNeeds.html" . }}
+  </div>
+</section>
+
+<section class="k9-on-pine" id="resume">
   <div class="container">
     {{ partial "resume.html" . }}
   </div>
 </section>
 
-<section class="k9-section pt-0" id="services">
+<section class="k9-section" id="services">
   <div class="container">
     <h2 class="k9-h2">Services</h2>
     <ul class="k9-ratecard">
@@ -68,7 +74,7 @@
   </div>
 </section>
 
-<section class="k9-band" id="pricing">
+<section class="k9-on-gold" id="pricing">
   <div class="container">
     <h2 class="k9-h2">Pricing &amp; area</h2>
     <div class="columns is-8-tablet">
@@ -85,7 +91,7 @@
   </div>
 </section>
 
-<section class="k9-section" id="how-i-train">
+<section class="k9-on-pine" id="how-i-train">
   <div class="container">
     <h2 class="k9-h2">How I train</h2>
     <div class="content k9-prose">
@@ -148,7 +154,7 @@
 {{ with .Site.GetPage "testimonials" }}
   {{ with where (.Pages.ByParam "weight") "Params.placeholder" "!=" true }}
     {{ with index . 0 }}
-    <section class="k9-section pt-0" id="testimonial">
+    <section class="k9-section" id="testimonial">
       <div class="container">
         <figure class="k9-quote">
           <blockquote>{{ .Content }}</blockquote>
@@ -161,7 +167,7 @@
   {{ end }}
 {{ end }}
 
-<section class="k9-cta" id="book">
+<section class="k9-section" id="book">
   <div class="container">
     <div class="columns is-vcentered">
       <div class="column">

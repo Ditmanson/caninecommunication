@@ -1,0 +1,11 @@
+# What a dog needs, from the griz.sh Post "Enrichment: Let Your Dog Be a Dog".
+post: https://griz.sh/posts/dogs-need-enrichment/
+needs:
+  - { name: "Be a dog", what: "Long walks, no structure", anchor: "1-be-a-dog" }
+  - { name: "Eat well", what: "Healthy food, on a schedule", anchor: "2-eat-well" }
+  - { name: "Play", what: "Food and play training", anchor: "3-play" }
+  - { name: "Dog jobs", what: "What they're bred for, safely", anchor: "4-dog-jobs" }
+  - { name: "Alone time", what: "A safe place of their own", anchor: "5-alone-time" }
+  - { name: "Relax", what: "A time and place that means off", anchor: "6-relax" }
+  - { name: "Chill", what: "Calm, even when hyped up", anchor: "7-chill" }
+  - { name: "Handle stress", what: "Practice at the hard stuff", anchor: "8-handle-stress" }

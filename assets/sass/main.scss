@@ -228,11 +228,6 @@ h1, h2, h3, h4, h5, h6,
 // Sections
 .k9-hero { padding: 4rem 1.5rem 3rem; }
 .k9-section { padding: 4.5rem 1.5rem; }
-.k9-band {
-  padding: 4.5rem 1.5rem;
-  background: var(--bulma-scheme-main-bis);
-}
-
 // Hero
 .k9-hero-logo {
   display: block;
@@ -464,13 +459,6 @@ h1, h2, h3, h4, h5, h6,
 }
 
 // Closing call to action
-.k9-cta {
-  padding: 4rem 1.5rem;
-  background: var(--k9-pine);
-  color: hsl(95, 12%, 90%);
-}
-.k9-cta .k9-h2 { color: #fff; }
-
 // Footer
 .k9-footer {
   padding: 2rem 1.5rem;
@@ -872,3 +860,52 @@ h1, h2, h3, h4, h5, h6,
 .k9-records a { font-weight: 600; margin-right: 0.5rem; }
 .k9-record-meta { font-size: 0.875rem; opacity: 0.75; }
 .k9-records .k9-record-meta { white-space: nowrap; }
+
+// What a dog needs: tile grid, like "How it works"
+.k9-needs-grid {
+  list-style: none; margin: 2rem 0 0;
+  display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 2rem;
+}
+.k9-needs-grid li { border-top: 2px solid var(--bulma-border); }
+.k9-needs-grid a { display: grid; grid-template-columns: 2.5rem 1fr; gap: 0.5rem; padding: 1rem 0 1.25rem; color: inherit; }
+.k9-needs-grid a:hover strong { text-decoration: underline; }
+.k9-needs-grid .k9-num { font-size: 2.4rem; }
+.k9-needs-grid strong {
+  display: block; font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-size: 1.35rem; font-weight: 600; color: var(--bulma-link);
+}
+@media screen and (max-width: 768px) {
+  .k9-needs-grid { grid-template-columns: repeat(2, 1fr); column-gap: 1.25rem; }
+}
+
+// Section colorways: the home page cycles pine, default, gold. Each one
+// rescopes Bulma's own color variables, so links, borders and strong text follow.
+.k9-on-pine, .k9-on-gold { padding: 4.5rem 1.5rem; }
+.k9-on-pine {
+  --k9-ink: #fff;
+  --k9-accent: var(--k9-gold);
+  --bulma-body-color: hsl(95, 12%, 90%);
+  --bulma-border: hsla(95, 12%, 90%, 0.2);
+  background: var(--k9-pine);
+}
+.k9-on-gold {
+  --k9-ink: var(--k9-pine);
+  --k9-accent: var(--k9-pine);
+  --bulma-body-color: var(--k9-pine);
+  --bulma-border: hsla(166, 31%, 18%, 0.25);
+  background: var(--k9-gold);
+}
+.k9-on-pine, .k9-on-gold {
+  --bulma-link: var(--k9-ink);
+  --bulma-link-text: var(--k9-accent);
+  --bulma-strong-color: var(--k9-ink);
+  --bulma-text-strong: var(--k9-ink);
+  --bulma-content-heading-color: var(--k9-ink);
+  color: var(--bulma-body-color);
+}
+.k9-on-pine :is(.k9-h2, h2, h3, .k9r-title),
+.k9-on-gold :is(.k9-h2, h2, h3, .k9r-title) { color: var(--k9-ink); }
+.k9-on-pine :is(.k9-num, .k9r-count),
+.k9-on-gold :is(.k9-num, .k9r-count) { color: var(--k9-accent); }
+.k9-on-gold :is(.k9-num, .k9r-count) { opacity: 0.5; }
+.k9-on-pine .k9r-arrow:hover { background: var(--k9-gold); border-color: var(--k9-gold); color: var(--k9-pine); }
