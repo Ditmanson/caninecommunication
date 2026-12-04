@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{- /* Unlisted Google review page: not in the menu, sitemap, search
+       engines (noindex), or the chat agent's index. The owner shows the
+       QR code or texts the URL after a session. */ -}}
+{{- $review := site.Params.googleReview -}}
+<section class="k9-hero">
+  <div class="container" style="max-width: 48rem;">
+    <h1 class="k9-display">{{ .Title }}</h1>
+    <p class="k9-lead">Thanks for training with me. A Google review helps other dog owners find K9-Communication.</p>
+
+    <div class="columns is-8-tablet mt-5 is-vcentered">
+      <div class="column">
+        <a class="button is-primary is-medium" href="{{ $review }}" target="_blank" rel="noopener">Leave a Google review</a>
+        <p class="k9-caption mt-3">Or scan the code with your phone&rsquo;s camera.</p>
+      </div>
+      <div class="column is-narrow">
+        <img src="{{ "/images/google-review-qr.png" | relURL }}" alt="QR code linking to the K9-Communication Google review form" width="220" height="220">
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

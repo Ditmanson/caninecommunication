@@ -46,6 +46,10 @@ params:
   # /join-the-pack/ page; never link it elsewhere on the site.
   discordInvite: "https://discord.gg/AvS8RRSgJ"
 
+  # Google Business Profile "write a review" link. Only rendered on the
+  # unlisted /review/ page (QR: static/images/google-review-qr.png).
+  googleReview: "https://g.page/r/CTvtm8mzbKl-EBM/review"
+
   # Owner's phone (call or text): shown on Book, Contact, and the home page.
   phone: "406-533-5127"
   phoneTel: "+14065335127"

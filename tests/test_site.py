@@ -116,6 +116,27 @@ class Phone(unittest.TestCase):
 INVITE = "https://discord.gg/AvS8RRSgJ"
 
 
+REVIEW = "https://g.page/r/CTvtm8mzbKl-EBM/review"
+
+
+class ReviewPage(unittest.TestCase):
+    def test_review_page_has_link_and_qr(self):
+        html = page("/review/")
+        self.assertIn(f'href="{REVIEW}"', html)
+        self.assertRegex(html, r'<img [^>]*src="/images/google-review-qr\.png"')
+        self.assertTrue(os.path.exists(os.path.join(PUBLIC, "images", "google-review-qr.png")))
+        self.assertIn('<meta name="robots" content="noindex', html)
+
+    def test_review_page_is_unlisted(self):
+        with open(os.path.join(PUBLIC, "sitemap.xml"), encoding="utf-8") as f:
+            self.assertNotIn("/review/", f.read())
+        with open(os.path.join(PUBLIC, "index.json"), encoding="utf-8") as f:
+            index = f.read()
+        self.assertNotIn("/review/", index)
+        self.assertNotIn(REVIEW, index)
+        self.assertNotIn('href="/review/"', page("/"))
+
+
 class ClientCommunity(unittest.TestCase):
     def test_invite_page_has_link_and_qr(self):
         html = page("/join-the-pack/")
