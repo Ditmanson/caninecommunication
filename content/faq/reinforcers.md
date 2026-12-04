@@ -2,6 +2,7 @@
 title: "What are primary and secondary reinforcers?"
 weight: 63
 outputs: ["html", "fragment"]
+aliases: ["/faq/secondary-reinforcers/"]
 ---
 
 A reinforcer is anything that makes a behavior more likely to happen again. I split them into two kinds.

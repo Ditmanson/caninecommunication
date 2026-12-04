@@ -116,6 +116,30 @@ class Phone(unittest.TestCase):
 INVITE = "https://discord.gg/AvS8RRSgJ"
 
 
+class NotFound(unittest.TestCase):
+    def test_404_is_styled_and_links_home(self):
+        with open(os.path.join(PUBLIC, "404.html"), encoding="utf-8") as f:
+            html = f.read()
+        self.assertIn("k9-hero-ripple", html)
+        self.assertIn("Nothing here but paw prints", text(html))
+        main = re.search(r"<main[^>]*>(.*?)</main>", html, re.S).group(1)
+        self.assertIn('href="/"', main)
+
+    def test_renamed_faqs_redirect(self):
+        for old, new in [("/faq/leash-pressure/", "/faq/escape-and-avoidance/"),
+                         ("/faq/secondary-reinforcers/", "/faq/reinforcers/")]:
+            self.assertIn(f'url=https://k9-communication.com{new}"', page(old), old)
+
+    def test_internal_links_end_in_a_slash(self):
+        # A slashless link 301s to the slashed URL; Search Console flags each one.
+        for root, _, files in os.walk(PUBLIC):
+            for name in files:
+                if name.endswith(".html"):
+                    with open(os.path.join(root, name), encoding="utf-8") as f:
+                        bad = re.findall(r'href="(/[\w/-]*[\w-])"', f.read())
+                    self.assertEqual(bad, [], os.path.relpath(os.path.join(root, name), PUBLIC))
+
+
 REVIEW = "https://g.page/r/CTvtm8mzbKl-EBM/review"
 
 

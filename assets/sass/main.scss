@@ -189,6 +189,9 @@ h1, h2, h3, h4, h5, h6,
   color: hsl(95, 12%, 90%);
 }
 .k9-hero-ripple > .container { position: relative; }
+.k9-notfound { min-height: 65vh; display: flex; align-items: center; }
+.k9-notfound > .container { width: 100%; }
+.k9-notfound .k9-lead { color: hsl(95, 12%, 90%); }
 .k9-hero-ripple .k9-display { color: #fff; }
 .k9-hero-ripple .k9-pitch-open { color: #fff; }
 .k9-hero-ripple .k9-pitch a, .k9-hero-ripple .k9-area a { color: var(--k9-gold); }

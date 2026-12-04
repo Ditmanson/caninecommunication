@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="k9-hero k9-hero-ripple k9-notfound">
+  <svg class="k9-ripple" viewBox="0 0 800 800" aria-hidden="true" focusable="false">
+    <circle class="k9-ripple-drop" cx="400" cy="400" r="9"/>
+    <circle cx="400" cy="400" r="60"/><circle cx="400" cy="400" r="130"/><circle cx="400" cy="400" r="210"/><circle cx="400" cy="400" r="300"/><circle cx="400" cy="400" r="395"/>
+  </svg>
+  <div class="container">
+    <p class="k9-kicker">404: page not found</p>
+    <h1 class="k9-display">Nothing here but paw prints</h1>
+    <p class="k9-lead">That page moved or never existed. Let&rsquo;s get you back on the trail.</p>
+    <div class="buttons mt-5">
+      <a class="button is-warning is-medium" href="{{ "/" | relURL }}">Back to the home page</a>
+      <a class="button is-medium is-light is-outlined" href="{{ "/services/" | relURL }}">See services</a>
+    </div>
+  </div>
+</section>
+{{ end }}

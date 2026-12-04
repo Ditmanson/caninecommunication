@@ -2,6 +2,7 @@
 title: "What is escape and avoidance training?"
 weight: 62
 outputs: ["html", "fragment"]
+aliases: ["/faq/leash-pressure/"]
 ---
 
 Traditional training, also called escape and avoidance training, teaches a dog to start or stop a behavior to get away from light, unpleasant pressure.
