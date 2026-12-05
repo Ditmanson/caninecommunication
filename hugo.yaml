@@ -75,6 +75,11 @@ menu:
       url: "/services/"
       weight: 10
 
+    - identifier: "GroupClasses"
+      name: "Group Classes"
+      url: "/group-classes/"
+      weight: 15
+
     - identifier: "Testimonials"
       name: "Testimonials"
       url: "/testimonials/"

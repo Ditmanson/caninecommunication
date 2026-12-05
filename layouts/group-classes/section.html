@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="section">
+  <div class="container" style="max-width: 44rem;">
+    <h1 class="title is-2">{{ .Title }}</h1>
+    <div class="content">{{ .Content }}</div>
+    <ul class="k9-records">
+      {{ range .Pages.ByDate.Reverse }}
+        <li>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <span class="k9-record-meta">{{ .Date.Format "Monday, January 2, 2006" }}{{ with .Params.time }} &middot; {{ . }}{{ end }}</span>
+          {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+</section>
+{{ end }}

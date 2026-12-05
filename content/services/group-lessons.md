@@ -9,7 +9,7 @@ summary: "Pack walk, nosework, obedience, and ball work. Check the schedule for 
 
 ## How group classes work
 
-Classes run in parts. Teams with a safe dog start with a pack walk. It burns energy and lets dogs socialize, but your dog needs to be ready for it. Then we meet at a field for training: usually nosework, then obedience, then ball work. How much we cover depends on class size.
+Classes run in parts. Teams with a safe dog start with a pack walk. It burns energy and lets dogs socialize, but your dog needs to be ready for it. Then we meet at a field for training: usually nosework, then obedience, then ball work. How much we cover depends on class size. See the [group class schedule](/group-classes/) for what's coming up.
 
 The order is deliberate. Each activity makes the less enjoyable one before it worth doing, for dogs and handlers alike. This is the [Premack principle](https://en.wikipedia.org/wiki/Premack%27s_principle), *aka Granny's Rule*.
 

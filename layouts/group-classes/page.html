@@ -1,0 +1,22 @@
+{{ define "main" }}
+<section class="section">
+  <div class="container" style="max-width: 44rem;">
+    <h1 class="title is-2">{{ .Title }}</h1>
+    {{- /* When and where, then who's coming (each dog links to its training records). */ -}}
+    <p class="k9-record-meta mb-2">
+      {{ .Date.Format "Monday, January 2, 2006" }}{{ with .Params.time }} &middot; {{ . }}{{ end }}
+      {{ with .Params.location }} &middot; {{ with $.Params.pin }}<a href="{{ printf "https://www.google.com/maps?q=%s" . | safeURL }}" target="_blank" rel="noopener">{{ $.Params.location }}</a>{{ else }}{{ . }}{{ end }}{{ end }}
+    </p>
+    {{ with .Params.attending }}
+      <p class="k9-record-meta mb-4">Dogs:
+        {{ range $i, $d := . }}{{ if $i }}, {{ end }}{{ with site.GetPage (printf "/training-records/%s" $d) }}<a href="{{ .RelPermalink }}">{{ $d | title }}</a>{{ else }}{{ $d | title }}{{ end }}{{ end }}
+      </p>
+    {{ end }}
+    <div class="content">
+      {{ .Content }}
+    </div>
+    <a class="button is-primary" href="{{ "/services/group-lessons/" | relURL }}">About group lessons</a>
+    <a class="button is-text" href="{{ "/group-classes/" | relURL }}">&larr; All group classes</a>
+  </div>
+</section>
+{{ end }}

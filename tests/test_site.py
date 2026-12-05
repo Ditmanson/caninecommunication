@@ -496,6 +496,22 @@ class ECollars(unittest.TestCase):
             self.assertIn(expected, body)
 
 
+class GroupClasses(unittest.TestCase):
+    def test_schedule_in_main_menu_and_linked_from_group_lessons(self):
+        self.assertIn('href="/group-classes/"', page("/"))
+        self.assertIn('href="/group-classes/"', page("/services/group-lessons/"))
+
+    def test_upcoming_class_is_listed_before_its_date(self):
+        url = "/group-classes/2026-12-11-recall/"
+        self.assertIn(url, page("/group-classes/"))
+        body = text(page(url))
+        self.assertIn("Friday, December 11, 2026 · 1pm", body)
+        self.assertIn("google.com/maps?q=38.974978,-104.575311", page(url))
+        for dog in ["denali", "donar", "artemis"]:
+            self.assertIn(f'href="/training-records/{dog}/"', page(url))
+            self.assertNotIn(url, [r[0] for r in record_rows(dog)])
+
+
 class Links(unittest.TestCase):
     def test_internal_links_and_anchors_resolve(self):
         broken = set()
