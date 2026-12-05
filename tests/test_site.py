@@ -318,6 +318,11 @@ class DogRecords(unittest.TestCase):
         self.assertIn("Day 1 plan", text(html))
         self.assertIn("/training-records/artemis/", page("/training-records/"))
 
+    def test_artemis_first_day(self):
+        rows = record_rows("artemis")
+        self.assertEqual(rows[0][0], "/training-records/records/artemis-first-day/")
+        self.assertIn("5 mo", rows[0][1])
+
     def test_old_griz_url_redirects(self):
         self.assertIn('url=https://k9-communication.com/training-records/griz/"', page("/training-records/griz-from-k9-communication/"))
 

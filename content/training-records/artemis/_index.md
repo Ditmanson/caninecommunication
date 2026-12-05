@@ -15,9 +15,9 @@ Artemis is a 5 month old German Shepherd mix, and she's new to her family. Zack 
 | Born | 2026 |
 | Breed | German Shepherd mix |
 | Goals | A strong start: management, relationship, then stress training |
-| Knows | We'll find out on Day 1 |
-| Food drive | We'll find out on Day 1 |
-| Play drive | We'll find out on Day 1 |
+| Knows | Sit, down, and a basic recall, with no distractions |
+| Food drive | Good, with room to grow through chasing games and frustration |
+| Play drive | Low, so we'll use toys on a tether, flirt pole style |
 
 ## The plan
 
