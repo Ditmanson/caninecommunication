@@ -6,7 +6,7 @@
 <section class="k9-hero">
   <div class="container">
     <h1 class="k9-display">{{ .Title }}</h1>
-    <p class="k9-lead">Text, call, or email me and we&rsquo;ll find a time. New clients start with an <a class="k9-textlink" href="{{ "/services/in-home-consult/" | relURL }}">In-Home Consult</a>.</p>
+    <p class="k9-lead">Text, call, or email me and we&rsquo;ll find a time. New clients start with an <a class="k9-textlink" href="{{ "/book/#in-home-consult" | relURL }}">In-Home Consult</a>.</p>
 
     <div class="box mt-5 k9-book-main">
       <h2 class="k9-h2 mb-3">Reach out to book</h2>
@@ -32,6 +32,10 @@
     <p class="k9-body">{{ site.Params.serviceAreas }}.</p>
 
     <p class="k9-body mt-5">Every client also gets access to my Discord community for questions between sessions.</p>
+
+    <div class="content k9-prose mt-6">
+      {{ .Content }}
+    </div>
 
     {{ if site.Params.paymentsLive }}
     <p class="k9-body mt-5">Already booked? <a class="k9-textlink" href="{{ "/pay/" | relURL }}">Make a payment</a>.</p>

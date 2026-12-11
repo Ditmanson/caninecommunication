@@ -1,10 +1,10 @@
 ---
 title: "Food and Play Training"
-weight: 2
-requires: ["in-home-consult"]
-duration: "1-2 sessions"
-aliases: ["/services/verbal-markers/", "/services/recall/", "/services/heeling/"]
-summary: "Recall, obedience, and engagement through food and play."
+# A training method, not a bookable service: linked from across the site, off the services list.
+build:
+  list: never
+aliases: ["/services/verbal-markers/"]
+summary: "How I use food and play to build drive, engagement, and a relationship your dog loves working in."
 ---
 
 Food and play training covers two corners of [operant conditioning](https://www.khanacademy.org/test-prep/mcat/behavior/learning-slug/v/operant-conditioning-positive-and-negative-reinforcement-and-punishment). We reinforce behaviors by paying the dog with food or play, and we punish behaviors by taking away something the dog wants. If I'm using food to train a sit and the dog downs, they get the *uh-uhhh* and I withhold the food. It works best when a behavior is first being learned, before we start variable reinforcement schedules.
@@ -27,7 +27,7 @@ It's possible to train a dog with only food and play. I've done it, but it takes
 
 ## Where we use it
 
-We decide which stimuli you want your dog to behave around: your daily walk, guests at the door, other dogs. Then we find your dog's [threshold](/services/in-home-consult/#how-we-make-your-plan), the point where they can still perform the behavior, and extend it until the behavior is reliable for your lifestyle.
+We decide which stimuli you want your dog to behave around: your daily walk, guests at the door, other dogs. Then we find your dog's [threshold](/book/#how-we-make-your-plan), the point where they can still perform the behavior, and extend it until the behavior is reliable for your lifestyle.
 
 ## Reward markers
 
@@ -41,21 +41,21 @@ Commands are markers too. We call them [higher-order](https://en.wikipedia.org/w
 
 Taught with food and play, commands bring out drive and excitement. Your dog wants to do them, and that's fun for both of you. We also build engagement: at first the distraction is probably just me, and if your dog is ready, we move somewhere more stimulating.
 
-## What we train
+## What it does for each skill
 
 ### Obedience
 
-**Basic:** *sit*, *down*, *place*, and *here*, taught with drive so your dog is excited to do them. **Advanced:** precise positions, position changes, and focus, the kind of movement food and play teaches best. If you want to go further, competitive obedience in [Group Lessons](/services/group-lessons/) builds on it.
+**Basic:** *sit*, *down*, *place*, and *here*, taught with drive so your dog is excited to do them. **Advanced:** precise positions, position changes, and focus, the kind of movement food and play teaches best. See [Obedience Fundamentals](/services/obedience-fundamentals/).
 
 ### Recall
 
-Recall is the most important skill a dog needs, so we don't wait until the end. We play a variety of recall games with lots of [positive reinforcement](https://en.wikipedia.org/wiki/Reinforcement#Positive_reinforcement), building speed and excitement so your dog wants to come to you. Every session also builds engagement through distractions, which makes recall easier when we [bulletproof it](/services/escape-and-avoidance-training/#recall).
+Recall is the most important skill a dog needs, so we don't wait until the end. We play a variety of recall games with lots of [positive reinforcement](https://en.wikipedia.org/wiki/Reinforcement#Positive_reinforcement), building speed and excitement so your dog wants to come to you. Every session also builds engagement through distractions, which makes recall easier when we [bulletproof it](/services/escape-and-avoidance-training/#recall). See [Zero to Bulletproof Recall](/services/zero-to-bulletproof-recall/).
 
 ### Heeling
 
 Heeling is a ton of fun. We tend to think of it as hard work, but it isn't. It's a dynamic skill we can always improve: it helps with reactivity, keeps your dog safe near traffic, holds their attention around other dogs and distractions, charges our markers, and strengthens your bond. You can heel from room to room, before dinner, out in the world, almost anywhere.
 
-Food and play is the best way to teach precise movement. Styles we work on:
+Food and play is the best way to teach precise movement. We use it in [Master the Leash](/services/master-the-leash/). Styles we work on:
 
 - Casual heeling
 - Contact heeling
@@ -89,4 +89,4 @@ We add distance and duration to *place*, *down*, and *sit*. Discussion centers o
 
 ## Better together
 
-Food and play brings out drive and makes training something your dog loves. [Escape and Avoidance Training](/services/escape-and-avoidance-training/) makes behaviors reliable under stress and in highly stimulating places. Layering the two brings out the best of both, and that's where we go next.
+Food and play brings out drive and makes training something your dog loves. [Escape and Avoidance Training](/services/escape-and-avoidance-training/) makes behaviors reliable under stress and in highly stimulating places. Layering the two brings out the best of both. For more stories and videos, see [Food and Play: Start Here](https://griz.sh/posts/food-and-play/) on my blog.

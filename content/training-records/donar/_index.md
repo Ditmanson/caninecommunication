@@ -40,7 +40,7 @@ Make the vehicle a place Donar wants to be, then build the skills his family wan
 
 ## Next steps
 
-- **Bigger stress thresholds:** plans for raising his [threshold](/services/in-home-consult/#how-we-make-your-plan) in different environments.
+- **Bigger stress thresholds:** plans for raising his [threshold](/book/#how-we-make-your-plan) in different environments.
 - **More engagement:** plans for getting the most engagement out of every session.
 
 His sessions are newest first. No photos or videos yet.

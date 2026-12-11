@@ -1,0 +1,59 @@
+---
+title: "Master the Leash"
+weight: 2
+duration: "Typically 4-6 sessions"
+aliases: ["/services/heeling/"]
+summary: "A dog who doesn't pull, plus the leash skills that make every walk easier: positions, place, leave it, turn around, and heel."
+---
+
+A dog who doesn't pull on the leash is vital to your sanity. But on top of that, the leash is a communication tool. With it, we can teach a whole set of skills that make life with your dog easier.
+
+## Relationship first
+
+Before any leash pressure, we build a relationship with your dog. It's easier on your dog if we practice everything with [food and play](/services/food-and-play-training/) first, but it isn't required.
+
+## Why the leash
+
+Light [leash pressure](/services/escape-and-avoidance-training/#how-i-use-pressure) guides your dog forward, backward, into a sit, a down, or onto a place. The release is the reward. I use a [prong collar](/faq/prong-collar/) because it takes the least amount of pressure to communicate clearly. Pressure makes the behavior reliable, so it holds around distractions.
+
+## What we train
+
+### Positions
+
+*Sit*, *down*, backwards, and forwards. *Stand* is optional.
+
+### Load and place
+
+*Load* gets your dog into the car or crate. *Place* sends them to a bed, a bench, or a box and keeps them there.
+
+### No
+
+A calm *no* that your dog understands, so you never have to yell. See [verbal markers](/faq/verbal-markers/).
+
+### Duration
+
+How long your dog will hold a *sit*, *down*, or *place*. We add time, then distance, then distractions.
+
+### Leave it
+
+Your dog leaves food, trash, and other temptations alone when asked.
+
+### Turn around
+
+Change direction without a fight, whether that's a dog up ahead or a path you don't want to take.
+
+### Obstacles
+
+Go over an obstacle, and navigate back around it the right way, so the leash doesn't get tangled on a pole or a tree.
+
+### Heel
+
+From a casual heel on the daily walk to a [focused heel](/services/food-and-play-training/#heeling) around other dogs and traffic.
+
+## How many sessions?
+
+We can do it in as little as 1 session, with remote feedback on your homework. Typically we want 4-6 sessions. A resilient dog can move faster, but it's better to move too slow than too fast.
+
+## What comes next
+
+Once your dog follows the leash, we can take it off. [E-Collar Training](/services/e-collar-bootcamp/) builds on everything here for off-leash freedom.

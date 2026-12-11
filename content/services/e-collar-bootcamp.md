@@ -1,7 +1,7 @@
 ---
 title: "E-Collar Training"
-requires: ["escape-and-avoidance-training"]
-weight: 8
+requires: ["master-the-leash"]
+weight: 7
 duration: "1-3 sessions"
 summary: "The safe way to ditch the leash."
 ---
@@ -12,7 +12,7 @@ An e-collar is an invisible leash. It lets us use [escape and avoidance training
 
 ## Leash pressure first
 
-An e-collar works at large distances, but it isn't directional. So your dog learns leash pressure first, then we layer the e-collar on top of it.
+An e-collar works at large distances, but it isn't directional. So your dog learns leash pressure first, in [Master the Leash](/services/master-the-leash/), then we layer the e-collar on top of it.
 
 ## Getting used to the collar
 

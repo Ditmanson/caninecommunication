@@ -1,7 +1,7 @@
 ---
-title: "Training with Kids"
+title: "Fundamentals with Kids"
 weight: 4
-requires: ["escape-and-avoidance-training"]
+aliases: ["/services/training-with-kids/"]
 duration: "1-2 sessions"
 summary: "Teach your kids to walk, play with, and handle the family dog safely, so your dog listens to them the way it listens to you."
 ---
@@ -14,9 +14,11 @@ In these sessions, your kid does the handling and I coach. You stay with us the 
 
 That's my six-year-old with Griz, my 1 year old working line German Shepherd. See [Dogs of K9-Communication.com](/training-records/dogs-of-k9-communication/#training-with-kids) for more of my dogs at work.
 
-## Why it comes after the foundation
+## You first, then your kid
 
-Your dog needs to know the behaviors before your kid asks for them. [Food and Play Training](/services/food-and-play-training/) gives your dog the markers and commands, and makes working with people fun. [Escape and Avoidance Training](/services/escape-and-avoidance-training/) makes those commands reliable, so they hold when a kid's timing is off or the reward is late. Then we hand the leash to your kid.
+Working with kids always requires that you, the adult, can do it reliably first. Whatever your kid will ask for, you learn and practice it first, whether that's in [Obedience Fundamentals](/services/obedience-fundamentals/), [Master the Leash](/services/master-the-leash/), or [Zero to Bulletproof Recall](/services/zero-to-bulletproof-recall/).
+
+Your dog needs to know the behaviors before your kid asks for them. [Food and play](/services/food-and-play-training/) gives your dog the markers and commands, and makes working with people fun. [Escape and avoidance](/services/escape-and-avoidance-training/) makes those commands reliable, so they hold when a kid's timing is off or the reward is late. Then we hand the leash to your kid.
 
 Adults handle the corrections. Kids handle the fun: rewards, play, and clear commands.
 
@@ -43,7 +45,7 @@ Your kid learns to read a dog: what a stiff tail or a hard stare means, when to 
 - **An adult stays the whole time.** These sessions aren't childcare, and you'll need to keep the practice going at home.
 - **Short sessions inside the hour.** Kids and dogs both learn best in short bursts, so we work, play, and work again.
 - **Homework for the family.** A few minutes a day of your kid working your dog does more than any single session.
-- **A plan that fits your kid.** What's realistic depends on your kid's age and your dog. We'll talk about it at the [In-Home Consult](/services/in-home-consult/).
+- **A plan that fits your kid.** What's realistic depends on your kid's age and your dog. We'll talk about it at the [In-Home Consult](/book/#in-home-consult).
 
 If your dog has bitten, or guards food, toys, or space from your kids, we start with [Behavior Modification](/services/behavior-consult/) instead. See also [Does my dog's bite history matter?](/faq/bite-history/)
 

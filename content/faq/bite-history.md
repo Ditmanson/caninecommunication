@@ -8,7 +8,7 @@ Yes. A bite history means we start with a plan built around safety.
 
 ## How we start
 
-Every case starts with an [In-Home Consult](/services/in-home-consult/). I'll ask for an honest, complete bite history: who was bitten, when, how badly, and what happened right before. There's no judgment. The more I know, the safer and more effective the plan.
+Every case starts with an [In-Home Consult](/book/#in-home-consult). I'll ask for an honest, complete bite history: who was bitten, when, how badly, and what happened right before. There's no judgment. The more I know, the safer and more effective the plan.
 
 ## The safety plan
 

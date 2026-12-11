@@ -7,7 +7,7 @@ videos:
   - id: "1piLf035sk8"
     blurb: "My six-year-old handles a working line German Shepherd."
     title: "Kids handling big dogs"
-    services: ["training-with-kids"]
+    services: ["fundamentals-with-kids"]
   - id: "nDTvE199qhM"
     blurb: "Heel positions, turns, and tricks, taught as a game."
     title: "Training through play"
@@ -23,7 +23,7 @@ videos:
   - id: "V2qxq1B5FCA"
     blurb: "Griz shows she could find her kid if he got lost in the woods."
     title: "Finding a lost kid"
-    services: ["food-and-play-training", "training-with-kids"]
+    services: ["food-and-play-training", "fundamentals-with-kids"]
   - id: "SnMAGTHxG2Y"
     blurb: "Four sessions of force fetch, teaching a dog to handle stress."
     title: "Stress training"
@@ -44,7 +44,7 @@ My dogs are my resume. Everything I teach, I train on my own dogs first. These v
 
 My 6 year old Norwegian Viking child walks Griz on leash, takes the leash off, plays fetch, and gets a drop, a heel, and a down out of her. The question to ask yourself: can your six-year-old do that with a working line German Shepherd?
 
-**Service:** [Training with Kids](/services/training-with-kids/).
+**Service:** [Training with Kids](/services/fundamentals-with-kids/).
 
 ## Food and Play Training
 
@@ -80,7 +80,7 @@ Competition-style tracking with a dog who is still too young to compete. Griz fo
 
 Griz at 1 year old, trailing her kid through the woods. This shows she could find her kid if he got lost in the woods. To her it's a game, and the reward at the end is one of her favorite people. To me it's practice for the day one of my kids really does wander off.
 
-**Services:** [Food and Play Training](/services/food-and-play-training/), with the find as the reward. It's also a good look at how I include kids, which is what [Training with Kids](/services/training-with-kids/) is for.
+**Services:** [Food and Play Training](/services/food-and-play-training/), with the find as the reward. It's also a good look at how I include kids, which is what [Training with Kids](/services/fundamentals-with-kids/) is for.
 
 ## Escape and Avoidance Training
 

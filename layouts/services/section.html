@@ -3,9 +3,20 @@
   <div class="container">
     <h1 class="k9-display">{{ .Title }}</h1>
     {{ with .Content }}<div class="k9-lead">{{ . }}</div>{{ end }}
-    <p class="k9-lead">Every client starts with an in-home consult. Each service builds on the ones it requires, so your plan fits your dog.</p>
+    <p class="k9-lead">Every client starts with an <a class="k9-textlink" href="{{ "/book/#in-home-consult" | relURL }}">in-home consult</a>. Some services build on others, so your plan fits your dog.</p>
 
     <ul class="k9-ratecard">
+      {{- /* The consult lives on the Book page, not as a service page, but every client starts there. */}}
+      <li class="is-first">
+        <a href="{{ "/book/#in-home-consult" | relURL }}">
+          <span class="k9-rc-main">
+            <strong>In-Home/Video Consult</strong>
+            <span class="k9-start">Start here</span>
+            Video and phone consults are free. At the in-home consult, I meet your dog and we build your plan.
+          </span>
+          <span class="k9-rc-price">$30 in-home, video free<small>In-home deposit credited toward training</small></span>
+        </a>
+      </li>
       {{ range .Pages.ByParam "weight" }}
         <li{{ if .Params.start }} class="is-first"{{ end }}>
           <a href="{{ .RelPermalink }}">

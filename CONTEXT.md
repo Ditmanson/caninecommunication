@@ -15,11 +15,11 @@ _Avoid_: Griz's training blog
 
 **Client record** — A DynamoDB row for one client/lead: name, email, consent timestamp, appointment history. Written by the client-capture form.
 
-**Booking** — Clients text, call, or email the owner; the owner confirms by hand. No online booking, no prices on the Book page. The Book page shows weekly availability from `data/schedule.yaml`.
+**Booking** — Clients text, call, or email the owner; the owner confirms by hand. No online booking, no prices on the Book page. The Book page shows weekly availability from `data/schedule.yaml`, then the consults and how a plan is made (formerly `/services/in-home-consult/`).
 
-**Service** — One bookable unit of training (e.g. Food and Play Training, Capstone). Services build on each other: each lists the services it requires.
+**Service** — One bookable unit of training (e.g. Zero to Bulletproof Recall, Master the Leash). Some build on others and list the services they require.
 
-**Foundation services** — Food and Play Training, then Escape and Avoidance Training. Every other training service requires both. They replaced Verbal Markers/Commands and absorbed Recall, Heeling, and Chill Training.
+**Food and play / Escape and avoidance** — The two training methods, layered in every service. Each has a method page at its old service URL (`/services/food-and-play-training/`, `/services/escape-and-avoidance-training/`): no duration or requirements, off the services list, and the place the site links to for either method. The Blog has the casual versions.
 
 **Dog record** — One dated training session of the owner's dogs (Griz, Denali), in `content/training-records/records/`, tagged `dogs: [griz, denali]`. Listed newest first on each dog's page with the dog's age that day. A video appears in only one record per dog.
 _Avoid_: Post, blog entry
@@ -27,10 +27,12 @@ _Avoid_: Post, blog entry
 **Archive** — `/archive/`: retired service pages kept for reference. Unlisted (noindex, out of sitemap and chat index) and linked from nowhere on the site.
 _Avoid_: Class, package, day
 
-**Fundamentals Bootcamp** — An example full build that chains the core services in order. A guideline that gets customized per client, not a requirement.
-_Avoid_: Bootcamp (alone), program
+**Obedience Fundamentals** — An example full build: Master the Leash, then Zero to Bulletproof Recall, then a Capstone. A guideline that gets customized per client, not a requirement. Formerly Fundamentals Bootcamp.
+_Avoid_: Bootcamp, program
 
-**In-Home Consult** — The entry service every new client starts with, held at the client's home. Booked with a consult deposit; about 30 minutes.
+**Capstone** — A custom goal recorded as a training record. Not a bookable service; its page stays at `/services/capstone/` for linking, off the services list.
+
+**In-Home Consult** — The entry step every new client starts with, held at the client's home. Booked with a consult deposit; about 30 minutes. Described on the Book page.
 
 **Video/Phone Consult** — Optional, free call before the In-Home Consult to check fit and give general advice. Requested by text, call, or email. Doesn't replace the In-Home Consult.
 _Avoid_: Day 0, Behavior Consult, evaluation

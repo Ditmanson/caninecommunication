@@ -1,8 +1,8 @@
 ---
 title: "Escape and Avoidance Training"
-weight: 3
-requires: ["food-and-play-training"]
-duration: "1-2 sessions"
+# A training method, not a bookable service: linked from across the site, off the services list.
+build:
+  list: never
 aliases: ["/services/verbal-commands/", "/services/chill-training/"]
 summary: "Teach your dog to handle stress and expectations, and bulletproof behaviors in highly stimulating environments competing for your dog's attention."
 ---
@@ -41,19 +41,19 @@ You'll notice the pressure I use on my dogs is extremely light. That's because m
 
 The commands your dog learned with food and play (*sit*, *down*, *place*, *here*) become reliable here. *Down* is a command, but it's also a continuation marker: your dog stays in the down to avoid pressure, even when something more exciting than you shows up. We proof commands through stress and in highly stimulating environments, so they hold up where food and play alone can't compete.
 
-## What we train
+## What it does for each skill
 
 ### Obedience
 
-**Basic:** *sit*, *down*, *place*, and *here* that your dog does every time, not just when there's a reward on the table. **Advanced:** commands that hold at a distance, for longer, and in highly stimulating places, through stress and distraction.
+**Basic:** *sit*, *down*, *place*, and *here* that your dog does every time, not just when there's a reward on the table. **Advanced:** commands that hold at a distance, for longer, and in highly stimulating places, through stress and distraction. See [Obedience Fundamentals](/services/obedience-fundamentals/).
 
 ### Recall
 
-[Food and play](/services/food-and-play-training/#recall) makes recall fast and fun. This is where we bulletproof it. We need an environment stimulating enough to call for some negative reinforcement or a correction. Neither of us wants your dog to ignore a recall in a dangerous situation. The aversives I use are controlled and won't harm your dog. The aversives the world uses to enforce a recall can be fatal, so we do this right.
+[Food and play](/services/food-and-play-training/#recall) makes recall fast and fun. This is where we bulletproof it. We need an environment stimulating enough to call for some negative reinforcement or a correction. Neither of us wants your dog to ignore a recall in a dangerous situation. The aversives I use are controlled and won't harm your dog. The aversives the world uses to enforce a recall can be fatal, so we do this right. See [Zero to Bulletproof Recall](/services/zero-to-bulletproof-recall/).
 
 ### Leash pulling and heeling
 
-Leash pressure is how we fix leash pulling. It also turns a [heel](/services/food-and-play-training/#heeling) into something your dog holds around other dogs, traffic, and distractions, not just when the treats come out.
+Leash pressure is how we fix leash pulling. It also turns a [heel](/services/food-and-play-training/#heeling) into something your dog holds around other dogs, traffic, and distractions, not just when the treats come out. See [Master the Leash](/services/master-the-leash/).
 
 ### Settling
 
@@ -93,4 +93,4 @@ Without escape and avoidance training, we can't teach a dog how to handle stress
 
 ## Better together
 
-Escape and avoidance makes behaviors reliable. [Food and Play Training](/services/food-and-play-training/) makes them fun and gives your dog drive. Layering the two brings out the best of both. From here, we take it into the real world, or add services like [E-Collar Training](/services/e-collar-bootcamp/), [Group Lessons](/services/group-lessons/), or a [Capstone](/services/capstone/).
+Escape and avoidance makes behaviors reliable. [Food and Play Training](/services/food-and-play-training/) makes them fun and gives your dog drive. Layering the two brings out the best of both. Every [service](/services/) uses them together. For more stories and videos, see [Escape and Avoidance: Teaching Dogs to Handle Stress](https://griz.sh/posts/escape-and-avoidance/) on my blog.

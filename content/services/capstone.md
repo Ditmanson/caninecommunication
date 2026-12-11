@@ -1,16 +1,18 @@
 ---
 title: "Capstone"
 weight: 11
-requires: ["escape-and-avoidance-training"]
+# Not a bookable service: kept as a page to link to, out of the services list.
+build:
+  list: never
 duration: "Set together"
 summary: "A custom goal we design together, recorded as a training record of where you and your dog are today."
 ---
 
-A capstone is whatever you and I decide your dog should show off. It might wrap up a full [Fundamentals](/services/fundamentals/) build, or be a single goal you care about. We design it together at the level your dog is ready for: as stimulating an environment and as fast and precise as they can handle. The better you did with your homework, the better it can be.
+A capstone is whatever you and I decide your dog should show off. It might wrap up a full [Obedience Fundamentals](/services/obedience-fundamentals/) build, or be a single goal you care about. We design it together at the level your dog is ready for: as stimulating an environment and as fast and precise as they can handle. The better you did with your homework, the better it can be.
 
 ## Show both sides
 
-A good capstone shows the layering. [Food and Play Training](/services/food-and-play-training/) gives your dog drive, speed, and precision. [Escape and Avoidance Training](/services/escape-and-avoidance-training/) makes it hold up under stress. We usually show a behavior with excitement first, then show it holding in a stimulating environment.
+A good capstone shows the layering. [Food and play](/services/food-and-play-training/) gives your dog drive, speed, and precision. [Escape and avoidance](/services/escape-and-avoidance-training/) makes it hold up under stress. We usually show a behavior with excitement first, then show it holding in a stimulating environment.
 
 ## What we can show
 

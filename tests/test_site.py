@@ -245,16 +245,13 @@ class DogsResume(unittest.TestCase):
         for vid in RESUME_VIDEOS:
             self.assertIn(vid, html, vid)
         for service in ["food-and-play-training", "escape-and-avoidance-training",
-                        "e-collar-bootcamp", "training-with-kids", "group-lessons"]:
+                        "e-collar-bootcamp", "fundamentals-with-kids", "group-lessons"]:
             self.assertIn(f'href="/services/{service}/', html, service)
 
-    def test_training_with_kids_service(self):
-        t = text(page("/services/training-with-kids/"))
-        self.assertIn("Training with Kids", t)
-        titles = re.findall(r"<strong>(.*?)</strong>", page("/services/"))
-        i = titles.index("Training with Kids")
-        self.assertEqual(titles[i - 1:i + 2],
-                         ["Escape and Avoidance Training", "Training with Kids", "Behavior Modification"])
+    def test_fundamentals_with_kids_service(self):
+        t = text(page("/services/fundamentals-with-kids/"))
+        self.assertIn("Fundamentals with Kids", t)
+        self.assertIn("adult, can do it reliably first", t)
 
     def test_home_carousel(self):
         home = page("/")
@@ -336,18 +333,28 @@ class DogRecords(unittest.TestCase):
 
 
 class Plan(unittest.TestCase):
-    ANCHOR = "/services/in-home-consult/#how-we-make-your-plan"
+    ANCHOR = "/book/#how-we-make-your-plan"
 
-    def test_consult_page_explains_the_plan(self):
-        html = page("/services/in-home-consult/")
+    def test_book_page_explains_the_plan(self):
+        html = page("/book/")
         self.assertIn('class="k9-thr"', html)
         steps = html[html.find('class="k9-steps"'):html.find('id="what-a-layered-plan-looks-like"')]
         self.assertEqual(len(re.findall(r"<li>", steps)), 5)
         t = text(html)
+        self.assertLess(t.find("Where I train"), t.find("Video/Phone Consult"))
         self.assertLess(t.find("How we make your plan"), t.find("The deposit"))
 
-    def test_home_plan_step_links_to_it(self):
-        self.assertRegex(page("/"), re.escape(f'href="{self.ANCHOR}"') + r'>\s*<span class="k9-num">2</span>')
+    def test_old_consult_url_redirects_to_book(self):
+        self.assertIn('url=https://k9-communication.com/book/"', page("/services/in-home-consult/"))
+
+    def test_home_steps(self):
+        html = page("/")
+        how = html[html.find('id="how-it-works"'):html.find('id="needs"')]
+        steps = re.findall(r'<a href="([^"]*)">\s*<span class="k9-num">(\d)</span>', how)
+        self.assertEqual(steps, [("/book/#in-home-consult", "1"),
+                                 ("https://griz.sh/posts/food-and-play/", "2"),
+                                 ("https://griz.sh/posts/escape-and-avoidance/", "3"),
+                                 ("/book/#what-a-layered-plan-looks-like", "4")])
 
     def test_foundation_services_say_why(self):
         ff = text(page("/services/food-and-play-training/"))
@@ -358,6 +365,52 @@ class Plan(unittest.TestCase):
         self.assertLess(ea.find("Why we use it"), ea.find("How I use pressure"))
         self.assertLess(ea.find("Why it becomes rewarding"), ea.find("Why we layer food and play back in"))
         self.assertIn("Premack principle", ea)
+
+
+class Services(unittest.TestCase):
+    def test_lineup_starts_with_the_consult(self):
+        html = page("/services/")
+        titles = re.findall(r"<strong>(.*?)</strong>", html)
+        self.assertEqual(titles, ["In-Home/Video Consult", "Zero to Bulletproof Recall", "Master the Leash",
+                                  "Obedience Fundamentals", "Fundamentals with Kids", "Behavior Modification",
+                                  "Group Lessons", "E-Collar Training", "Scent Games",
+                                  "Managing a Good Home for Your Dog"])
+        self.assertIn('href="/book/#in-home-consult"', html[html.find('class="is-first"'):])
+
+    def test_method_pages_kept_but_not_services(self):
+        listing = page("/services/")
+        for slug in ("food-and-play-training", "escape-and-avoidance-training", "capstone"):
+            with self.subTest(slug=slug):
+                self.assertNotIn(f'href="/services/{slug}/"', listing)
+                self.assertIn("<h1", page(f"/services/{slug}/"))
+        for slug in ("food-and-play-training", "escape-and-avoidance-training"):
+            body = text(page(f"/services/{slug}/"))
+            self.assertNotIn("1-2 sessions", body)
+            self.assertNotIn("Requires:", body)
+
+    def test_renamed_services_redirect(self):
+        for old, new in [("fundamentals", "obedience-fundamentals"),
+                         ("training-with-kids", "fundamentals-with-kids"),
+                         ("recall", "zero-to-bulletproof-recall"),
+                         ("heeling", "master-the-leash")]:
+            with self.subTest(old=old):
+                self.assertIn(f'url=https://k9-communication.com/services/{new}/"', page(f"/services/{old}/"))
+
+    def test_obedience_fundamentals_is_leash_recall_capstone(self):
+        t = text(page("/services/obedience-fundamentals/"))
+        self.assertLess(t.find("1. Master the Leash"), t.find("2. Zero to Bulletproof Recall"))
+        self.assertLess(t.find("2. Zero to Bulletproof Recall"), t.find("3. Capstone"))
+
+    def test_recall_layers_and_session_count(self):
+        t = text(page("/services/zero-to-bulletproof-recall/"))
+        for phrase in ("Food and play", "Escape", "Avoidance", "long line", "Finish work",
+                       "leash yielding", "2-4 sessions"):
+            self.assertIn(phrase, t)
+
+    def test_virtual_home_audit_prices(self):
+        t = text(page("/services/managing-a-good-home/"))
+        for price in ("$30", "$40", "$60"):
+            self.assertIn(price, t)
 
 
 class Pricing(unittest.TestCase):
