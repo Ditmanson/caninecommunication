@@ -3,18 +3,18 @@
   <div class="container">
     <h1 class="k9-display">{{ .Title }}</h1>
     {{ with .Content }}<div class="k9-lead">{{ . }}</div>{{ end }}
-    <p class="k9-lead">Every client starts with an <a class="k9-textlink" href="{{ "/book/#in-home-consult" | relURL }}">in-home consult</a>. Some services build on others, so your plan fits your dog.</p>
+    <p class="k9-lead">Every client starts with a free <a class="k9-textlink" href="{{ "/book/#phone-consult" | relURL }}">phone consult</a>. Then we pick the lesson plan that fits your dog. Each plan uses belts, named after the colored belts in martial arts, to describe where your dog is and what to work on next.</p>
 
     <ul class="k9-ratecard">
-      {{- /* The consult lives on the Book page, not as a service page, but every client starts there. */}}
+      {{- /* Private lessons have no page of their own: the card explains the pricing every lesson plan is built on. */}}
       <li class="is-first">
-        <a href="{{ "/book/#in-home-consult" | relURL }}">
+        <a href="{{ "/faq/pricing/" | relURL }}">
           <span class="k9-rc-main">
-            <strong>In-Home/Video Consult</strong>
+            <strong>Private Lessons</strong>
             <span class="k9-start">Start here</span>
-            Video and phone consults are free. At the in-home consult, I meet your dog and we build your plan.
+            Start with a free phone consult. Then a 60-90 minute first lesson at your home, with a handbook to keep us on track, and weekly lessons after.
           </span>
-          <span class="k9-rc-price">$30 in-home, video free<small>In-home deposit credited toward training</small></span>
+          <span class="k9-rc-price">$100 first lesson<small>$50 each lesson after. Phone consult free</small></span>
         </a>
       </li>
       {{ range .Pages.ByParam "weight" }}
@@ -23,6 +23,7 @@
             <span class="k9-rc-main">
               <strong>{{ .Title }}</strong>
               {{ if .Params.start }}<span class="k9-start">Start here</span>{{ end }}
+              {{ partial "belts.html" . }}
               {{ .Params.summary }}
               {{ partial "requires.html" (dict "page" . "link" false) }}
             </span>

@@ -49,7 +49,7 @@ The commands your dog learned with food and play (*sit*, *down*, *place*, *here*
 
 ### Recall
 
-[Food and play](/services/food-and-play-training/#recall) makes recall fast and fun. This is where we bulletproof it. We need an environment stimulating enough to call for some negative reinforcement or a correction. Neither of us wants your dog to ignore a recall in a dangerous situation. The aversives I use are controlled and won't harm your dog. The aversives the world uses to enforce a recall can be fatal, so we do this right. See [Zero to Bulletproof Recall](/services/zero-to-bulletproof-recall/).
+[Food and play](/services/food-and-play-training/#recall) makes recall fast and fun. This is where we bulletproof it. We need an environment stimulating enough to call for some negative reinforcement or a correction. Neither of us wants your dog to ignore a recall in a dangerous situation. The aversives I use are controlled and won't harm your dog. The aversives the world uses to enforce a recall can be fatal, so we do this right. See [Bulletproof Recall](/services/bulletproof-recall/).
 
 ### Leash pulling and heeling
 

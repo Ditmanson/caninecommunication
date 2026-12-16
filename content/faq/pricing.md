@@ -4,25 +4,40 @@ weight: 5
 outputs: ["html", "fragment"]
 ---
 
-## Sessions
+## Start with a free phone consult
 
-Training sessions are **$100 each**. Sessions are designed to run about an hour, sometimes a little longer or shorter. You're charged by the session, not by the hour. Because every plan is built around your dog, the total depends on which services you need. For example, [Zero to Bulletproof Recall](/services/zero-to-bulletproof-recall/) takes two to four sessions, and a full [Obedience Fundamentals](/services/obedience-fundamentals/) build is about seven to eleven.
+Every new client starts with a free [phone consult](/book/#phone-consult). We talk through what's going on with your dog and what you want out of training, and I'll tell you which lesson plan fits.
 
-[Group Lessons](/services/group-lessons/) are $30 per dog. Virtual [Managing a Good Home for Your Dog](/services/managing-a-good-home/) sessions are $30 for 30 minutes, $40 for 60, and $60 for 90; in person, it's a regular session. [E-Collar Training](/services/e-collar-bootcamp/) is billed per session, plus the cost of the collar.
+## Lesson plans
 
-## The consult deposit
+| Lesson plan | Price | After the plan |
+| -- | -- | -- |
+| [Bulletproof Recall](/services/bulletproof-recall/) | **$300** for 5 private sessions | $30 a lesson |
+| [Bulletproof: Sit, Down, Stand, Place, Stay](/services/bulletproof-positions/) | **$200** for 3 private sessions | $30 a lesson |
 
-Every client starts with an [In-Home Consult](/book/#in-home-consult), booked with a **$30 deposit**. The In-Home Consult runs about 30 minutes. Optional video or phone consults beforehand are free. The deposit:
+Every plan is built the same way: one longer first lesson, then shorter weekly lessons.
 
-- is paid at the consult
-- is credited toward your first training session if you book within 60 days
-- is non-refundable
-- is waived if I decide at the consult that I can't help your dog
+## The first lesson: $100
 
-## Equipment buyback
+The first lesson is the longest. We'll spend 60-90 minutes going over the handbook and doing the first lesson with your dog.
 
-None of my [recommended gear](/faq/collars/#what-each-piece-of-gear-is-for) is required. Equipment I buy for you can be sold back to me at 90% of its value when training ends. That gear goes to future clients who need to save money. Do the math: if I buy back the same piece of gear 10 times, some lucky handler gets it free.
+- **A physical handbook** to assist in our training together.
+- **Gear that's vital to training,** like a long line for recall. I'll provide a resource for where to get it.
+
+Because of all that, the first lesson costs more, to cover the extra time and material.
+
+## Every lesson after: $50
+
+Each lesson includes:
+
+- **An evaluation** of how your dog did since last time
+- **The lesson** itself
+- **Homework** to practice until I see you next week
+
+## After the plan: $30 a lesson
+
+If we run through a full lesson plan and want to keep working together, private lessons on that behavior are $30 each. Or [join me at group lessons](/group-classes/), $30 per dog.
 
 ## Payment
 
-Cash, check, Venmo, or Zelle, paid at the consult and at each session. See [How do I pay, and what if I cancel late?](/faq/payment/)
+Cash, check, Venmo, or Zelle, paid at each lesson. See [How do I pay, and what if I cancel late?](/faq/payment/)

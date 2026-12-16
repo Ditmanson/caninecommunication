@@ -6,7 +6,7 @@ outputs: ["html", "fragment"]
 
 ## Payment
 
-I accept cash, check, Venmo, or Zelle, paid at the consult and at each session. See [Pricing](/faq/pricing/) for rates.
+I accept cash, check, Venmo, or Zelle, paid at each lesson. See [Pricing](/faq/pricing/) for rates.
 
 ## Late cancellations
 

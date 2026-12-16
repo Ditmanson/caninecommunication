@@ -49,7 +49,7 @@ Taught with food and play, commands bring out drive and excitement. Your dog wan
 
 ### Recall
 
-Recall is the most important skill a dog needs, so we don't wait until the end. We play a variety of recall games with lots of [positive reinforcement](https://en.wikipedia.org/wiki/Reinforcement#Positive_reinforcement), building speed and excitement so your dog wants to come to you. Every session also builds engagement through distractions, which makes recall easier when we [bulletproof it](/services/escape-and-avoidance-training/#recall). See [Zero to Bulletproof Recall](/services/zero-to-bulletproof-recall/).
+Recall is the most important skill a dog needs, so we don't wait until the end. We play a variety of recall games with lots of [positive reinforcement](https://en.wikipedia.org/wiki/Reinforcement#Positive_reinforcement), building speed and excitement so your dog wants to come to you. Every session also builds engagement through distractions, which makes recall easier when we [bulletproof it](/services/escape-and-avoidance-training/#recall). See [Bulletproof Recall](/services/bulletproof-recall/).
 
 ### Heeling
 

@@ -1,17 +1,15 @@
 ---
 title: "Book a Session"
-description: "Book an in-home dog training consult in Colorado Springs, Fountain, Pueblo, and surrounding areas. Video and phone consults are free."
+description: "Book in-home dog training in Colorado Springs, Fountain, Pueblo, and surrounding areas. Start with a free phone consult."
 type: "book"
 aliases: ["/services/in-home-consult/"]
 ---
 
-## Video/Phone Consult {#video-consult}
+## Phone Consult {#phone-consult}
 
-Phone and video consults are free. The point is to see whether I'm a good fit as your dog trainer. We'll talk through the general ways to reach your goals, and I'll offer general advice and estimates. Every dog and human is different, though, so at the end I'll ask you to schedule an In-Home Consult, where I can get the specific information I need to build your training plan.
+Every new client starts here, and it's free. The point is to see whether I'm a good fit as your dog trainer. We talk through what's going on with your dog, what you want out of training, and which lesson plan fits. I'll offer general advice and an estimate.
 
-## In-Home Consult {#in-home-consult}
-
-Every new client starts here. I meet you and your dog where you live. We talk through what's going on, what you want out of training, and which services fit. Then we [make your plan](#how-we-make-your-plan). Expect it to take about 30 minutes.
+Then we book your first lesson. It's the longest one: 60-90 minutes at your home, where we go over the handbook, [make your plan](#how-we-make-your-plan), and start training. See [pricing](/faq/pricing/).
 
 For dangerously reactive dogs, we'll discuss how many desensitization sessions are needed before training can start. I need to be able to work safely around you and your dog, so an overly reactive dog may need [Behavior Modification](/services/behavior-consult/) first.
 
@@ -25,9 +23,9 @@ A **stimulus** is whatever your dog struggles to behave around. It can be a plac
 
 {{< steps >}}
 1. **Pick the stimulus.** We choose the environments and events you want your dog to behave around and through. That gives every behavior we train a goal.
-2. **Find the threshold.** I watch how close your dog can get to the stimulus and still behave appropriately. That's where we start.
+2. **Find the threshold.** At the first lesson, I watch how close your dog can get to the stimulus and still behave appropriately. That's where we start.
 3. **Choose how we cross it.** We can use only [food and play](/services/food-and-play-training/), only [escape and avoidance](/services/escape-and-avoidance-training/), or layer both. I'll give you the pros and cons of each for your dog. For most behaviors I suggest both, but you decide with me.
-4. **I write the plan.** It lists the [services](/services/), the sessions, and the homework that get us across the threshold.
+4. **I write the plan.** It lists the [lesson plan](/services/), the sessions, and the homework that get us across the threshold.
 5. **You approve it.** Then we get started.
 {{< /steps >}}
 
@@ -39,8 +37,4 @@ A layered plan typically goes like this:
 2. **Then escape and avoidance.** We make the behavior reliable, so it holds [even when something more exciting than you shows up](/services/escape-and-avoidance-training/#why-we-use-it).
 3. **Then we move toward the stimulus.** We take both into the real world and close the distance a little at a time, leaning on whichever your dog needs that day.
 
-[Zero to Bulletproof Recall](/services/zero-to-bulletproof-recall/) is a layered plan for one behavior. [Obedience Fundamentals](/services/obedience-fundamentals/) is an example of a full one.
-
-## The deposit
-
-Video and phone consults are free. The In-Home Consult takes a small deposit, credited toward your first training session if you book within 60 days. It's non-refundable, unless I decide at the consult that I can't help your dog, in which case it's waived. See [Pricing](/faq/pricing/) for details.
+[Bulletproof Recall](/services/bulletproof-recall/) is a layered plan for one behavior.

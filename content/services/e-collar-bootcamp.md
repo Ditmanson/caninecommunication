@@ -1,14 +1,25 @@
 ---
 title: "E-Collar Training"
+# Hidden for now: reachable by URL only. Off the services list, sitemap, and chat index; noindex.
+build:
+  list: never
+unlisted: true
+sitemap:
+  disable: true
 requires: ["master-the-leash"]
 weight: 7
 duration: "1-3 sessions"
+belts: ["blue", "brown"]
 summary: "The safe way to ditch the leash."
 ---
 
 ## Why an e-collar?
 
 An e-collar is an invisible leash. It lets us use [escape and avoidance training](/services/escape-and-avoidance-training/) at a distance with a single tool. I use it for negative reinforcement, the same way I use a [prong collar](/faq/prong-collar/). With it, we can work on recall, heeling, barking, and reactivity, and give your dog off-leash freedom.
+
+## When your dog is ready
+
+The e-collar is a blue belt tool. Your dog already comes, heels, and holds a position on leash, kind of. The e-collar carries that off leash, toward a brown belt dog who works for any handler, in any place.
 
 ## Leash pressure first
 

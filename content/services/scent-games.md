@@ -1,7 +1,14 @@
 ---
 title: "Scent Games"
+# Hidden for now: reachable by URL only. Off the services list, sitemap, and chat index; noindex.
+build:
+  list: never
+unlisted: true
+sitemap:
+  disable: true
 weight: 8
 duration: "1 session, come back anytime"
+belts: ["white", "blue"]
 summary: "Nose games that relieve stress and boredom, and that the whole family can play."
 ---
 
@@ -15,6 +22,10 @@ Scent games can help a dog with stress and boredom, and they're fun for the whol
 - **Tracking.** Follow a track footstep by footstep, nose down.
 - **Trailing.** Follow a specific person's scent to find them.
 - **Air scent.** Find a person or article by scent in the air, not on the ground.
+
+## Belts for noses
+
+Tracking and trailing have belts, too. A session gets a white belt dog playing the game; blue belt is a dog who follows a short, simple track or trail on their own. From there the ladder runs all the way to a search and rescue certification.
 
 ## No requirements
 

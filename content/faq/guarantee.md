@@ -11,5 +11,3 @@ What I do guarantee: you'll see results, and you'll leave with a clear understan
 ## If you're not satisfied
 
 If a session doesn't meet your expectations, tell me and I'll refund it, minus $30 to cover travel. Then we'll talk about what isn't working. If we can't get aligned, I'll help you find a better fit.
-
-Equipment I buy for you can be sold back to me at 90% of its value. See [Pricing](/faq/pricing/#equipment-buyback).

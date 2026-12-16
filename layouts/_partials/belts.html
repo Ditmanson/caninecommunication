@@ -1,0 +1,9 @@
+{{- /* "⚪ White → 🟣 Purple belt" for a service with belts: [from, to] in front matter. */ -}}
+{{- $emoji := dict "white" "⚪" "blue" "🔵" "purple" "🟣" "brown" "🟤" "black" "⚫" -}}
+{{- with .Params.belts -}}
+  {{- $from := index . 0 -}}{{- $to := index . 1 -}}
+  {{- range slice $from $to -}}
+    {{- if not (index $emoji .) }}{{ errorf "service %q has unknown belt %q" $.Path . }}{{ end -}}
+  {{- end -}}
+  <span class="k9-belts">{{ index $emoji $from }} {{ $from | title }} &rarr; {{ index $emoji $to }} {{ $to | title }} belt</span>
+{{- end -}}

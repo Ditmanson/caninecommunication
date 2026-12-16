@@ -1,5 +1,11 @@
 ---
 title: "Managing a Good Home for Your Dog"
+# Hidden for now: reachable by URL only. Off the services list, sitemap, and chat index; noindex.
+build:
+  list: never
+unlisted: true
+sitemap:
+  disable: true
 weight: 9
 deposit: "Virtual from $30"
 duration: "In person or virtual"

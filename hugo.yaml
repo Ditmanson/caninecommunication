@@ -30,7 +30,7 @@ params:
   # Home page <title> and default search snippet. The home page title is what
   # Google shows for "dog trainer colorado springs", so keep the city in it.
   homeTitle: "Dog Trainer in Colorado Springs, CO"
-  description: "In-home dog training in Colorado Springs, Fountain, Pueblo, and surrounding areas. Obedience, recall, reactive dogs, e-collar, and kids. $100/session."
+  description: "In-home dog training in Colorado Springs, Fountain, Pueblo, and surrounding areas. Recall and obedience lesson plans. Free phone consult."
 
   # Booking hours, shown on Book, Home, and Contact. Must match data/schedule.yaml
   # and BUSINESS_FACTS in lambda/chat-agent/handler.py.

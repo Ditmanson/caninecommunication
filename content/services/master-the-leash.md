@@ -1,12 +1,31 @@
 ---
 title: "Master the Leash"
+# Hidden for now: reachable by URL only. Off the services list, sitemap, and chat index; noindex.
+build:
+  list: never
+unlisted: true
+sitemap:
+  disable: true
 weight: 2
 duration: "Typically 4-6 sessions"
+belts: ["white", "purple"]
 aliases: ["/services/heeling/"]
 summary: "A dog who doesn't pull, plus the leash skills that make every walk easier: positions, place, leave it, turn around, and heel."
 ---
 
 A dog who doesn't pull on the leash is vital to your sanity. But on top of that, the leash is a communication tool. With it, we can teach a whole set of skills that make life with your dog easier.
+
+## Where your dog starts, and where we finish
+
+I grade positions and heeling like jiu jitsu belts. This service takes your dog from white belt to purple belt in both.
+
+| Belt | Positions | Heel |
+| -- | -- | -- |
+| ⚪ White | Lured into *sit*, *down*, *stand*. Nothing named yet. | Pulls, sniffs, zigzags. Learns where heel is, a few steps at a time. |
+| 🔵 Blue | Sits and downs for food or leash pressure. *Sit* means sit until released: no separate *stay*. | Heels in straight lines, little distraction. Wide turns. |
+| 🟣 Purple | Distance and duration solid. Positions out of a heel while you keep moving. | Holds heel past dogs and traffic. In and out on cue. |
+
+Brown and black belt are yours to chase after: pristine positions, any heel with any handler, and a competition title if you want one. More on the Blog: [Sit, Down, Stand: White Belt to Black Belt](https://griz.sh/posts/obedience-positions-white-belt-to-black-belt/).
 
 ## Relationship first
 
@@ -20,7 +39,7 @@ Light [leash pressure](/services/escape-and-avoidance-training/#how-i-use-pressu
 
 ### Positions
 
-*Sit*, *down*, backwards, and forwards. *Stand* is optional.
+*Sit*, *down*, backwards, and forwards. *Stand* is optional. We lure them first, then layer in leash yielding. *Down*, *sit*, forward, and backward are beginner yielding; *stand* is more advanced.
 
 ### Load and place
 
@@ -48,7 +67,7 @@ Go over an obstacle, and navigate back around it the right way, so the leash doe
 
 ### Heel
 
-From a casual heel on the daily walk to a [focused heel](/services/food-and-play-training/#heeling) around other dogs and traffic.
+Casual heels go on the right, competition heels on the left. We start with a few steps standing still, then walking, then turns, pivots, and a finish. From a casual heel on the daily walk to a [focused heel](/services/food-and-play-training/#heeling) around other dogs and traffic.
 
 ## How many sessions?
 
