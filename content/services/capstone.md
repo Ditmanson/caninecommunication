@@ -8,7 +8,7 @@ duration: "Set together"
 summary: "A custom goal we design together, recorded as a training record of where you and your dog are today."
 ---
 
-A capstone is whatever you and I decide your dog should show off. It might wrap up a full [Obedience Fundamentals](/services/obedience-fundamentals/) build, or be a single goal you care about. We design it together at the level your dog is ready for: as stimulating an environment and as fast and precise as they can handle. The better you did with your homework, the better it can be.
+A capstone is whatever you and I decide your dog should show off. It might wrap up a [lesson plan](/services/), or be a single goal you care about. We design it together at the level your dog is ready for: as stimulating an environment and as fast and precise as they can handle. The better you did with your homework, the better it can be.
 
 ## Show both sides
 

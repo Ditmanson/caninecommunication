@@ -13,7 +13,7 @@ Every case starts with a [phone consult](/book/#phone-consult). I'll ask for an 
 ## The safety plan
 
 - **Muzzle training first.** Your dog will be comfortable in a [muzzle](/faq/muzzle/) before we work around people or other dogs.
-- **Find the cause.** Fear-based and predatory aggression need very different approaches. See [Behavior Modification](/services/behavior-consult/).
+- **Find the cause.** Fear-based and predatory aggression need very different approaches. See [Behavior Modification](/services/behavior-modification/).
 - **Controlled steps.** We work at a distance and intensity your dog can handle, and only move closer when they're ready.
 - **Clear communication.** Your dog learns reward and correction markers so they always know what's expected and what comes next.
 - **Management at home.** We set up routines and equipment that prevent bites while training is in progress.

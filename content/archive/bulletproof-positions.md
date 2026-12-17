@@ -1,5 +1,5 @@
 ---
-title: "Bulletproof: Sit, Down, Stand, Place, Stay"
+title: "Bulletproof Stay Through Positions: Stand, Sit, Down, and Place"
 weight: 2
 deposit: "$200"
 duration: "3 private sessions, weekly"
@@ -15,12 +15,19 @@ It's built for learning the positions iteratively. We don't try to fix everythin
 | Belt | Your dog |
 | -- | -- |
 | ⚪ White | Fresh off the street. No expectations. |
-| 🔵 Blue | Sits and downs, for food or leash pressure. Still thinks *stay* is a separate command. |
-| 🟣 Purple | Distance and duration solid. Drops into a position while you keep moving. |
-| 🟤 Brown | Pristine. Stops dead in their tracks, and looks good doing it. |
+| 🔵 Blue | Sits and downs on cue. Still thinks *stay* is a separate command. |
+| 🟣 Purple | Holds a position in the real world: a restaurant, a store, an unruly dog walking by. |
+| 🟤 Brown | Pristine. Drops into a position while you keep moving. Stops dead in their tracks, and looks good doing it. |
 | ⚫ Black | Brown belt, plus a competition title. |
 
-In our first session, we find your dog's belt, and we check it again every week. The full belt breakdown is on the Blog: [Sit, Down, Stand: White Belt to Black Belt](https://griz.sh/posts/obedience-positions-white-belt-to-black-belt/).
+How your dog moves up:
+
+- **⚪ to 🔵:** Luring and reward first. Then we train under stress: leash pressure, then a reward, so your dog learns to handle stress by doing something goal oriented.
+- **🔵 to 🟣:** Out into the world. Leash pressure around distractions, and a reward when their attention is on you, not on the environment, other dogs, or people.
+- **🟣 to 🟤:** Finish work. When it looks as good as we want it to, we take it back out into the real world.
+- **🟤 to ⚫:** Find a trial, review the criteria it asks for, and train for that.
+
+In our first session, we find your dog's belt, and we check it again every week. The full belt breakdown: [Sit, Down, Stand: White Belt to Black Belt](/belts/positions/).
 
 ## What we train
 
@@ -48,7 +55,7 @@ We follow up all training under stress with food and play. Do the hard thing, th
 
 ## 3. Bulletproof: style, speed, and reliability
 
-This is where the positions start to look good. **Reliability** comes from accountability: you ask once, and your dog holds it until you release them. If they break, we calmly put them back. **Speed** comes from the payoff: when they nail it, we celebrate with their favorite food, a game of tug, a party, so dropping into a *down* becomes the best bet your dog can make. **Style** comes from reps that look right: a tucked sit, a sphinx down, a square stand, every time.
+This is where the positions start to look good. **Reliability** comes from accountability out in the world: you ask once, and your dog holds it until you release them, around other dogs and people. If they break, we calmly put them back. **Speed** comes from the payoff: when they nail it, we celebrate with their favorite food, a game of tug, a party, so dropping into a *down* becomes the best bet your dog can make. **Style** comes from reps that look right: a tucked sit, a sphinx down, a square stand, every time.
 
 Put the three together and you get a dog who snaps into position on one word, from across the yard, with something exciting going on.
 
@@ -74,13 +81,13 @@ Your dog sits and downs. Now we make them hold it:
 
 - **Duration.** How long your dog holds a *sit*, *down*, or *place*.
 - **Distance.** Space between you and your dog.
-- **The real world.** A *down* at a restaurant. A *sit* while someone walks an unruly dog past. Setting the leash down at the store while you check out. A *place* while you answer the door.
+- **The real world.** A *down* at a restaurant. A *sit* while someone walks an unruly dog past. Setting the leash down at the store while you check out. A *place* while you answer the door. Leash pressure around the distractions, and a reward when their attention is on you.
 
 ### 🟣 Bulletproof and snappy
 
 Each week, we evaluate how your dog is doing, then train in the most efficient way for your dog: accountability, enthusiastic rewards, new places, real distractions.
 
-Then we make it dynamic. Your dog drops into a position while you keep walking. They *down* while chasing a ball that's rolling the wrong way, or *sit* while you run for it. Positions out of motion take a lot of practice to get right. But a dog who stops dead on one word is something else.
+Then, the step toward brown belt: finish work. We make it dynamic. Your dog drops into a position while you keep walking. They *down* while chasing a ball that's rolling the wrong way, or *sit* while you run for it. Positions out of motion take a lot of practice to get right. When it looks as good as you want it to, we take it back out into the real world. A dog who stops dead on one word is something else.
 
 ## What to expect
 

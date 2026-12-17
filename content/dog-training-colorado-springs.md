@@ -14,7 +14,7 @@ Once the foundation is solid, we take it on the road: parks, trailheads, stores,
 
 ## What I help Colorado Springs dog owners with
 
-- **A recall you can trust** with [Bulletproof Recall](/services/bulletproof-recall/)
+- **A recall you can trust** with [Recall: White Belt to Black Belt](/services/recall-white-belt-to-black-belt/)
 - **Anything else your dog needs** with [private lessons](/faq/pricing/), built around your dog
 - **Reactive dogs** (see the [reactive dogs FAQ](/faq/reactive-dogs/))
 

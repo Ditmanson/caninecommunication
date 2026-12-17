@@ -1,15 +1,11 @@
 ---
 title: "Managing a Good Home for Your Dog"
-# Hidden for now: reachable by URL only. Off the services list, sitemap, and chat index; noindex.
-build:
-  list: never
-unlisted: true
-sitemap:
-  disable: true
 weight: 9
 deposit: "Virtual from $30"
 duration: "In person or virtual"
 summary: "An in-person or virtual audit of your home routine, to find ways to keep you and your dog happy."
+aliases: ["/services/managing-a-good-home/"]
+
 ---
 
 A well-trained dog still needs a home routine that works. This is an in-person or virtual audit to help find ways to keep you and your dog happy at home.

@@ -45,15 +45,15 @@ The commands your dog learned with food and play (*sit*, *down*, *place*, *here*
 
 ### Obedience
 
-**Basic:** *sit*, *down*, *place*, and *here* that your dog does every time, not just when there's a reward on the table. **Advanced:** commands that hold at a distance, for longer, and in highly stimulating places, through stress and distraction. See [Obedience Fundamentals](/services/obedience-fundamentals/).
+**Basic:** *sit*, *down*, *place*, and *here* that your dog does every time, not just when there's a reward on the table. **Advanced:** commands that hold at a distance, for longer, and in highly stimulating places, through stress and distraction. See [Stay in Sit, Down, Stand, and Place](/services/stay-white-belt-to-black-belt/).
 
 ### Recall
 
-[Food and play](/services/food-and-play-training/#recall) makes recall fast and fun. This is where we bulletproof it. We need an environment stimulating enough to call for some negative reinforcement or a correction. Neither of us wants your dog to ignore a recall in a dangerous situation. The aversives I use are controlled and won't harm your dog. The aversives the world uses to enforce a recall can be fatal, so we do this right. See [Bulletproof Recall](/services/bulletproof-recall/).
+[Food and play](/services/food-and-play-training/#recall) makes recall fast and fun. This is where we bulletproof it. We need an environment stimulating enough to call for some negative reinforcement or a correction. Neither of us wants your dog to ignore a recall in a dangerous situation. The aversives I use are controlled and won't harm your dog. The aversives the world uses to enforce a recall can be fatal, so we do this right. See [Recall: White Belt to Black Belt](/services/recall-white-belt-to-black-belt/).
 
 ### Leash pulling and heeling
 
-Leash pressure is how we fix leash pulling. It also turns a [heel](/services/food-and-play-training/#heeling) into something your dog holds around other dogs, traffic, and distractions, not just when the treats come out. See [Master the Leash](/services/master-the-leash/).
+Leash pressure is how we fix leash pulling. It also turns a [heel](/services/food-and-play-training/#heeling) into something your dog holds around other dogs, traffic, and distractions, not just when the treats come out. See [Heeling: White Belt to Black Belt](/services/heeling-white-belt-to-black-belt/).
 
 ### Settling
 
@@ -72,7 +72,7 @@ These are lab studies in rodents, not dogs, but the takeaway carries over: once 
 Escape and avoidance training is fueled by two things: removing a threat, and having access to safety.
 
 - **We enrich the safety.** If safety comes with food or play, the brain switches faster from flooding the system with cortisol to using dopamine to avoid the stress completely.
-- **Grandma's rule.** Eat your vegetables, then you get dessert. There's a reason it works on so many kids. It's called the [Premack principle](https://en.wikipedia.org/wiki/Premack%27s_principle): a behavior your dog loves can reward one they don't. We take advantage of it here, and it's how I order [Group Lessons](/services/group-lessons/#the-premack-principle).
+- **Grandma's rule.** Eat your vegetables, then you get dessert. There's a reason it works on so many kids. It's called the [Premack principle](https://en.wikipedia.org/wiki/Premack%27s_principle): a behavior your dog loves can reward one they don't. We take advantage of it here, and it's how I order [group classes](/group-classes/).
 
 ## What to expect
 

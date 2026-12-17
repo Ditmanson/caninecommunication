@@ -919,3 +919,104 @@ h1, h2, h3, h4, h5, h6,
 .k9-on-gold :is(.k9-num, .k9r-count) { color: var(--k9-accent); }
 .k9-on-gold :is(.k9-num, .k9r-count) { opacity: 0.5; }
 .k9-on-pine .k9r-arrow:hover { background: var(--k9-gold); border-color: var(--k9-gold); color: var(--k9-pine); }
+
+// Belt pages (/belts/): each belt, and each title's requirements, collapse under their headings
+// (layouts/_shortcodes/belt.html, rules.html)
+.k9-belt {
+  margin-block: 0.75rem;
+  border: 1px solid var(--bulma-scheme-main-ter);
+  border-left: 4px solid var(--k9-gold);
+  border-radius: 6px;
+}
+.k9-belt > summary,
+.k9-rules > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  list-style: none;
+}
+.k9-belt > summary::-webkit-details-marker,
+.k9-rules > summary::-webkit-details-marker { display: none; }
+.k9-belt > summary::after,
+.k9-rules > summary::after {
+  content: "+";
+  margin-left: auto;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.k9-belt[open] > summary::after,
+.k9-rules[open] > summary::after { content: "−"; }
+.k9-belt > summary { padding: 0.75rem 1rem; }
+.content .k9-belt > summary h2 { margin: 0; }
+.k9-belt-body { padding: 0 1rem 0.5rem; }
+.k9-rules {
+  margin-block: 0.5rem;
+  border-top: 1px solid var(--bulma-scheme-main-ter);
+}
+.k9-rules > summary { padding-block: 0.5rem; }
+.content .k9-rules > summary h3 { margin: 0; }
+// Wide requirement tables scroll on their own at phone width, not the page
+.k9-belt-body table { display: block; max-width: 100%; overflow-x: auto; }
+
+// Group class sign-ups (_partials/classSignups.html): the same look as griz.sh Comments
+.k9-comments { margin-block: 2rem; }
+.k9-comment {
+  padding-block: 0.6rem;
+  border-bottom: 1px solid var(--bulma-scheme-main-ter);
+}
+.k9-comment-name { display: block; }
+.k9-comment p { white-space: pre-line; margin: 0; }
+.k9-comment-form { margin-top: 2rem; }
+.k9-comment-form .input,
+.k9-comment-form select { font-size: 1rem; } // under 16px, iOS zooms the page on focus
+
+// Group class map (group-classes/page.html)
+.k9-map iframe { display: block; width: 100%; aspect-ratio: 16 / 9; max-width: 100%; border: 1px solid var(--bulma-scheme-main-ter); border-radius: 6px; }
+.k9-map figcaption { margin-top: 0.35rem; }
+
+// Group class day, time, and price (group-classes/page.html): the same gold as "Start here"
+.k9-when {
+  display: grid;
+  gap: 0.1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+  background: var(--k9-gold);
+  color: hsl(166, 31%, 14%);
+}
+.k9-when p { margin: 0; }
+.k9-when-day { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.9rem; line-height: 1.1; }
+.k9-when-time { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
+.k9-when-price { font-weight: 600; }
+.k9-when a { color: inherit; text-decoration: underline; }
+
+// One-line belt summary on the sign-up form, with belts like the lesson plan's
+.k9-belt-key { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.35rem; }
+.k9-belt-key li { display: grid; grid-template-columns: 3.5rem 3.6rem minmax(0, 1fr); align-items: baseline; gap: 0.6rem; font-size: 0.95rem; line-height: 1.35; }
+.k9-belt-key .k9-beltbar { align-self: center; }
+.k9-beltbar {
+  flex: none;
+  width: 3.5rem;
+  height: 0.7rem;
+  border: 1px solid #111;
+  border-radius: 2px;
+  background: linear-gradient(to right, var(--k9-belt) 72%, var(--k9-tab, #111) 72% 86%, var(--k9-belt) 86%);
+}
+.k9-beltbar.is-white { --k9-belt: #fff; }
+.k9-beltbar.is-blue { --k9-belt: #2f6fd6; }
+.k9-beltbar.is-purple { --k9-belt: #8a3fc0; }
+.k9-beltbar.is-brown { --k9-belt: #8a5a35; }
+.k9-beltbar.is-black { --k9-belt: #111; --k9-tab: #c62828; }
+// Keep the sign-up fields tight: name boxes, then the two dropdowns right under them
+#signupForm .columns { margin-bottom: 0; }
+#signupForm .columns .column { padding-bottom: 0; }
+#signupForm .field:not(:last-child) { margin-bottom: 0.6rem; }
+#signupForm .select, #signupForm select { width: 100%; }
+#signupForm select {
+  height: 2.5em;
+  padding-inline: 0.6em;
+  border: 1px solid var(--bulma-border, #dbdbdb);
+  border-radius: var(--bulma-radius, 6px);
+  background: var(--bulma-scheme-main, #fff);
+  color: inherit;
+}

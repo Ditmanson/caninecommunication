@@ -1,0 +1,15 @@
+{{ define "main" }}
+<section class="k9-hero">
+  <div class="container" style="max-width: 44rem;">
+    <h1 class="k9-display">{{ .Title }}</h1>
+    {{ with .Params.summary }}<p class="k9-lead">{{ . }}</p>{{ end }}
+    <div class="content k9-prose">{{ .Content }}</div>
+    {{- /* The ladders are the service pages themselves (front matter `ladder: true`). */}}
+    <ul class="k9-ratecard">
+      {{ range (where site.RegularPages "Params.ladder" true).ByWeight }}
+        <li><a href="{{ .RelPermalink }}"><span class="k9-rc-main"><strong>{{ .Title }}</strong>{{ .Params.summary }}</span></a></li>
+      {{ end }}
+    </ul>
+  </div>
+</section>
+{{ end }}

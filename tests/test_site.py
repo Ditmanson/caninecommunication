@@ -244,12 +244,11 @@ class DogsResume(unittest.TestCase):
         html = page(self.RECORD)
         for vid in RESUME_VIDEOS:
             self.assertIn(vid, html, vid)
-        for service in ["food-and-play-training", "escape-and-avoidance-training",
-                        "e-collar-bootcamp", "fundamentals-with-kids", "group-lessons"]:
-            self.assertIn(f'href="/services/{service}/', html, service)
+        for href in ["/services/food-and-play-training/", "/services/escape-and-avoidance-training/", "/group-classes/"]:
+            self.assertIn(f'href="{href}', html, href)
 
     def test_fundamentals_with_kids_service(self):
-        t = text(page("/services/fundamentals-with-kids/"))
+        t = text(page("/archive/fundamentals-with-kids/"))
         self.assertIn("Fundamentals with Kids", t)
         self.assertIn("adult, can do it reliably first", t)
 
@@ -369,31 +368,43 @@ class Plan(unittest.TestCase):
         self.assertIn("Premack principle", ea)
 
 
+LADDERS = {"recall": "Recall: White Belt to Black Belt",
+           "stay": "Stay in Sit, Down, Stand, and Place: White Belt to Black Belt",
+           "fetch": "Fetch: White Belt to Black Belt",
+           "heeling": "Heeling: White Belt to Black Belt",
+           "tracking": "Tracking: White Belt to Black Belt",
+           "trailing": "Trailing: White Belt to Black Belt"}
+
+
+def ladder(skill):
+    return f"/services/{skill}-white-belt-to-black-belt/"
+
+
 class Services(unittest.TestCase):
     def test_lineup_starts_with_the_consult(self):
         html = page("/services/")
         titles = re.findall(r"<strong>(.*?)</strong>", html)
-        self.assertEqual(titles, ["Private Lessons", "Bulletproof Recall",
-                                  "Bulletproof: Sit, Down, Stand, Place, Stay"])
+        self.assertEqual(titles, ["Private Lessons"] + list(LADDERS.values()) + ["Behavior Modification"])
         card = text(html[html.find('class="is-first"'):])
         for fact in ("free phone consult", "$100 first lesson", "$50"):
             self.assertIn(fact, card)
 
-    HIDDEN = ("master-the-leash", "obedience-fundamentals", "fundamentals-with-kids", "behavior-consult",
-              "group-lessons", "e-collar-bootcamp", "scent-games", "managing-a-good-home")
+    ARCHIVED = ("master-the-leash", "obedience-fundamentals", "fundamentals-with-kids",
+                "group-lessons", "e-collar-bootcamp", "scent-games", "managing-a-good-home",
+                "bulletproof-recall", "bulletproof-positions", "bulletproof-fetch")
 
-    def test_hidden_services_reachable_by_url_only(self):
+    def test_old_services_are_archived(self):
         listing, home = page("/services/"), page("/")
         with open(os.path.join(PUBLIC, "sitemap.xml"), encoding="utf-8") as f:
             sitemap = f.read()
-        for slug in self.HIDDEN:
+        for slug in self.ARCHIVED:
             with self.subTest(slug=slug):
-                html = page(f"/services/{slug}/")
-                self.assertIn("<h1", html)
+                html = page(f"/archive/{slug}/")
+                self.assertIn("this service is retired", text(html))
                 self.assertIn('content="noindex, nofollow"', html)
-                self.assertNotIn(f'href="/services/{slug}/"', listing)
-                self.assertNotIn(f'href="/services/{slug}/"', home)
-                self.assertNotIn(f"/services/{slug}/", sitemap)
+                self.assertNotIn(f"/archive/{slug}/", listing + home + sitemap)
+                self.assertFalse(os.path.exists(os.path.join(PUBLIC, "services", slug, "index.html"))
+                                 and "http-equiv" not in page(f"/services/{slug}/"))
 
     def test_method_pages_kept_but_not_services(self):
         listing = page("/services/")
@@ -406,44 +417,118 @@ class Services(unittest.TestCase):
             self.assertNotIn("1-2 sessions", body)
             self.assertNotIn("Requires:", body)
 
-    def test_renamed_services_redirect(self):
-        for old, new in [("fundamentals", "obedience-fundamentals"),
-                         ("training-with-kids", "fundamentals-with-kids"),
-                         ("recall", "bulletproof-recall"),
-                         ("zero-to-bulletproof-recall", "bulletproof-recall"),
-                         ("heeling", "master-the-leash")]:
+    def test_old_urls_redirect(self):
+        for old, new in [("recall", ladder("recall")),
+                         ("zero-to-bulletproof-recall", ladder("recall")),
+                         ("bulletproof-recall", ladder("recall")),
+                         ("bulletproof-positions", ladder("stay")),
+                         ("bulletproof-fetch", ladder("fetch")),
+                         ("behavior-consult", "/services/behavior-modification/"),
+                         ("master-the-leash", "/archive/master-the-leash/"),
+                         ("heeling", "/archive/master-the-leash/"),
+                         ("fundamentals", "/archive/obedience-fundamentals/"),
+                         ("training-with-kids", "/archive/fundamentals-with-kids/")]:
             with self.subTest(old=old):
-                self.assertIn(f'url=https://k9-communication.com/services/{new}/"', page(f"/services/{old}/"))
+                self.assertIn(f'url=https://k9-communication.com{new}"', page(f"/services/{old}/"))
 
-    def test_obedience_fundamentals_is_leash_recall_capstone(self):
-        t = text(page("/services/obedience-fundamentals/"))
-        self.assertLess(t.find("1. Master the Leash"), t.find("2. Bulletproof Recall"))
-        self.assertLess(t.find("2. Bulletproof Recall"), t.find("3. Capstone"))
-
-    def test_positions_layers_and_stay(self):
-        t = text(page("/services/bulletproof-positions/"))
-        for phrase in ("Food and play", "Train under stress", "style, speed, and reliability", "Place",
-                       "$200 for 3 private sessions",
-                       "a separate command", "Duration", "Distance"):
+    def test_fetch_priorities_and_package(self):
+        t = text(page(ladder("fetch")))
+        for phrase in ("wants the ball", "brings it back", "drops it", "Chase and reward first", "force fetching",
+                       "a reward we can use in the real world", "finish work", "Scent retrieves",
+                       "$200 for 3 private sessions", "long line for the toy", "New food and play tactics",
+                       "New tactics under stress"):
             self.assertIn(phrase, t)
+        self.assertNotIn("Luring and reward", t)
+        self.assertNotIn("Leash pressure around distractions", t)
+        self.assertNotIn("bulletproof that fetch", t)
+        self.assertLess(t.find("wants the ball"), t.find("The dog brings it back"))
+        self.assertLess(t.find("The dog brings it back"), t.find("The dog drops it"))
+
+    def test_stay_brown_is_in_motion(self):
+        t = text(page(ladder("stay")))
+        for phrase in ("Place", "$200 for 3 private sessions", "a separate command", "Duration", "Distance",
+                       "out of a heel", "another command"):
+            self.assertIn(phrase, t)
+        purple = t.split("Purple belt")[-1].split("Brown belt")[0]
+        self.assertIn("To earn brown, we put the positions in motion", purple)
+        self.assertNotIn("finish work", purple.lower())
 
     def test_pricing_is_lesson_plans_without_deposit(self):
-        t = text(page("/faq/pricing/"))
+        html = page("/faq/pricing/")
+        t = text(html)
         for fact in ("free phone consult", "$300", "$200", "60-90 minutes", "handbook", "long line",
-                     "$100", "$50", "An evaluation", "Homework", "$30 a lesson"):
+                     "$100", "$50", "An evaluation", "Homework", "$30 a lesson", *LADDERS.values()):
             self.assertIn(fact, t)
-        for gone in ("deposit", "buyback", "In-Home Consult", "90% of its value"):
+        for skill in LADDERS:
+            self.assertIn(f'href="{ladder(skill)}"', html)
+        for gone in ("deposit", "buyback", "In-Home Consult", "90% of its value", "Bulletproof"):
             self.assertNotIn(gone, t)
 
-    def test_recall_layers_and_package(self):
-        t = text(page("/services/bulletproof-recall/"))
-        for phrase in ("Food and play", "Train under stress", "Bulletproof", "accountable", "long line", "$300 for 5 private sessions", "$30 each"):
+    def test_recall_package(self):
+        t = text(page(ladder("recall")))
+        for phrase in ("Food and play first", "Then, train under stress", "long line",
+                       "$300 for 5 private sessions", "$30 each", "New food and play tactics"):
             self.assertIn(phrase, t)
 
+    def test_heeling_tracking_trailing_packages(self):
+        for skill, price, gear in (("heeling", "$300 for 5 private sessions", ("handbook", "leash", "training collar")),
+                                   ("tracking", "$250 for 4 private sessions", ("long line", "booklet", "article")),
+                                   ("trailing", "$250 for 4 private sessions", ("long line", "booklet", "article"))):
+            with self.subTest(skill=skill):
+                t = text(page(ladder(skill)))
+                self.assertIn(price, t)
+                expect = t[t.index("Our first lesson is the longest"):]
+                for item in gear:
+                    self.assertIn(item, expect)
+
+    def test_behavior_modification_uses_a_purple_belt_tool(self):
+        html = page("/services/behavior-modification/")
+        t = text(html)
+        for phrase in ("interrupt the bad habit", "instill our new habit", "purple belt", "free phone consult"):
+            self.assertIn(phrase, t)
+        for skill in ("heeling", "stay"):
+            self.assertIn(f'href="{ladder(skill)}"', html)
+        self.assertNotIn("$400", t)
+
     def test_virtual_home_audit_prices(self):
-        t = text(page("/services/managing-a-good-home/"))
+        t = text(page("/archive/managing-a-good-home/"))
         for price in ("$30", "$40", "$60"):
             self.assertIn(price, t)
+
+
+class Belts(unittest.TestCase):
+    """Each skill's white-to-black ladder is its service page; /belts/ explains the model."""
+
+    def test_index_explains_model_exceptions_and_lists_ladders(self):
+        html = page("/belts/")
+        t = text(html)
+        for step in ("on a cue, every time, in a distraction-free environment",
+                     "Bulletproofed in the real world, under distractions", "Finish work", "Find a trial",
+                     "Chase replaces luring", "force fetching replaces leash pressure",
+                     "out of a heel, or in the middle of another command", "Tracking and trailing"):
+            self.assertIn(step, t)
+        for skill in LADDERS:
+            self.assertIn(f'href="{ladder(skill)}"', html)
+
+    def test_each_ladder_goes_white_to_black(self):
+        for skill in LADDERS:
+            with self.subTest(skill=skill):
+                html = page(ladder(skill))
+                belts = re.findall(r'<summary><h2 id="?([a-z]+)-belt"?>', html)
+                self.assertEqual(belts, ["white", "blue", "purple", "brown", "black"])
+                t = text(html).lower()
+                if skill not in ("tracking", "trailing"):  # the exception: no leash pressure ladder
+                    self.assertIn("how a dog moves up", t)
+                for gone in ("jiu jitsu", "comments", "tricks"):
+                    self.assertNotIn(gone, t)
+                self.assertNotRegex(html, r"griz\.sh/posts/[a-z-]*white-belt")
+
+    def test_finish_work_is_the_step_to_brown(self):
+        for skill in ("recall", "fetch"):
+            with self.subTest(skill=skill):
+                t = text(page(ladder(skill)))
+                purple = t.split("Purple belt")[-1].split("Brown belt")[0]
+                self.assertIn("To earn brown, it\u2019s time for finish work", purple)
 
 
 class Pricing(unittest.TestCase):
@@ -478,7 +563,7 @@ class Search(unittest.TestCase):
             self.assertIn("K9-Communication LLC", f.read())
 
     def test_every_page_has_description_and_canonical(self):
-        for path in ["/", "/about/", "/services/", "/services/e-collar-bootcamp/",
+        for path in ["/", "/about/", "/services/", "/services/recall-white-belt-to-black-belt/",
                      "/faq/puppies/", "/dog-training-colorado-springs/"]:
             html = page(path)
             desc = re.search(r'<meta name="description" content="([^"]*)"', html)
@@ -576,7 +661,7 @@ class ECollars(unittest.TestCase):
         self.assertIn("15%", body)
 
     def test_training_page_is_negative_reinforcement_only(self):
-        body = text(page("/services/e-collar-bootcamp/"))
+        body = text(page("/archive/e-collar-bootcamp/"))
         self.assertNotRegex(body, r"(?i)punish|high stimulation")
         for expected in ("invisible leash", "negative reinforcement", "15%", "neutralization"):
             self.assertIn(expected, body)
@@ -585,17 +670,86 @@ class ECollars(unittest.TestCase):
 class GroupClasses(unittest.TestCase):
     def test_schedule_in_main_menu_and_linked_from_group_lessons(self):
         self.assertIn('href="/group-classes/"', page("/"))
-        self.assertIn('href="/group-classes/"', page("/services/group-lessons/"))
+        self.assertIn('href="/group-classes/"', page("/archive/group-lessons/"))
 
     def test_upcoming_class_is_listed_before_its_date(self):
         url = "/group-classes/2026-12-11-recall/"
         self.assertIn(url, page("/group-classes/"))
         body = text(page(url))
-        self.assertIn("Friday, December 11, 2026 · 1pm", body)
+        self.assertIn("Friday, December 11, 2026 1pm", body)
         self.assertIn("google.com/maps?q=38.974978,-104.575311", page(url))
         for dog in ["denali", "donar", "artemis"]:
             self.assertIn(f'href="/training-records/{dog}/"', page(url))
             self.assertNotIn(url, [r[0] for r in record_rows(dog)])
+
+
+    NEXT = "/group-classes/2026-12-18-recall/"
+
+    def test_next_class_has_time_place_and_map(self):
+        html = page(self.NEXT)
+        self.assertIn(self.NEXT, page("/group-classes/"))
+        when = html[html.index('class="k9-when '):html.index("</div>", html.index('class="k9-when '))]
+        for fact in ("Friday, December 18, 2026", "1–2pm", "Free for the first 6 people, then $30", "Lambert Rd"):
+            self.assertIn(fact, text(when))
+        self.assertIn("1 dog at a time", text(html))
+        self.assertIn("teams of 2", text(html))
+        self.assertIn("google.com/maps?q=38.980255,-104.577887", html)
+        self.assertRegex(html, r'<iframe[^>]+openstreetmap\.org/export/embed\.html\?bbox=[^"]*marker=38\.980255(,|%2c)-104\.577887')
+
+    def test_sign_up_form_uses_the_blog_comments_api(self):
+        html = page(self.NEXT)
+        form = html[html.index('id="signupForm"'):html.index("</form>", html.index('id="signupForm"'))]
+        for field in ("signupHandler", "signupDog"):
+            self.assertRegex(form, rf'id="{field}"[^>]*maxlength="15"[^>]*required|id="{field}"[^>]*required[^>]*maxlength="15"')
+        belts = re.search(r'<select[^>]*id="signupBelt"[^>]*>(.*?)</select>', form, re.S).group(1)
+        self.assertEqual([text(o) for o in re.findall(r"<option[^>]*>(.*?)</option>", belts)],
+                         ["White", "Blue", "Purple", "Brown", "Black"])
+        self.assertRegex(belts, r"<option[^>]*selected[^>]*>White</option>")
+        key = text(html[html.index('class="k9-belt-key"'):])
+        for line in ("Does it on a cue, every time, with no distractions", "Bulletproof in the real world"):
+            self.assertIn(line, key)
+        self.assertIn("Recall belt", text(form))
+        moods = re.search(r'<select[^>]*id="signupReactivity"[^>]*>(.*?)</select>', form, re.S).group(1)
+        self.assertEqual([text(o) for o in re.findall(r"<option[^>]*>(.*?)</option>", moods)],
+                         ["Too friendly", "Grumpy", "Dog hater", "People hater", "Not reactive"])
+        self.assertRegex(moods, r"<option[^>]*selected[^>]*>Not reactive</option>")
+        self.assertIn("appsync-api.us-east-2.amazonaws.com/graphql", html)
+        self.assertIn("cf-turnstile", form)
+        self.assertIn('id="signups"', html)
+        self.assertIn("mustache", html)
+
+    def test_past_classes_keep_the_list_but_not_the_form(self):
+        html = page("/group-classes/2026-12-11-recall/")
+        self.assertNotIn('id="signupForm"', html)
+
+
+
+class Testimonials(unittest.TestCase):
+    def test_google_reviews_link_and_qr(self):
+        html = page("/testimonials/")
+        self.assertIn('href="https://g.page/r/CTvtm8mzbKl-EBM/review"', html)
+        self.assertIn('src="/images/google-review-qr.png"', html)
+        self.assertIn("Google reviews", text(html))
+        self.assertIn('href="https://www.google.com/maps?cid=9126945639280405819"', html)
+        self.assertNotIn("PLACEHOLDER", html)
+
+
+class NoOldLinks(unittest.TestCase):
+    def test_live_pages_do_not_link_to_archived_services(self):
+        bad = set()
+        for root, _, files in os.walk(PUBLIC):
+            rel = os.path.relpath(root, PUBLIC)
+            if rel.startswith("archive"):
+                continue
+            for name in files:
+                if name.endswith(".html"):
+                    with open(os.path.join(root, name), encoding="utf-8") as f:
+                        html = f.read()
+                    if 'http-equiv="refresh"' in html:
+                        continue  # alias redirects
+                    for href in re.findall(r'href="(/archive/[^"]+)"', html):
+                        bad.add((rel, href))
+        self.assertEqual(bad, set())
 
 
 class Links(unittest.TestCase):

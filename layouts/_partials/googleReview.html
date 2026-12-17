@@ -1,0 +1,11 @@
+{{- /* The Google review button and QR code. Used on /testimonials/ and the unlisted /review/ page. */ -}}
+<div class="columns is-8-tablet is-vcentered">
+  <div class="column">
+    <a class="button is-primary is-medium" href="{{ site.Params.googleReview }}" target="_blank" rel="noopener">Leave a Google review</a>
+    <p class="k9-caption mt-3">Or scan the code with your phone&rsquo;s camera.</p>
+    <p class="mt-3"><a class="k9-textlink" href="{{ site.Params.googleReviews }}" target="_blank" rel="noopener">Read our Google reviews</a></p>
+  </div>
+  <div class="column is-narrow">
+    <img src="{{ "/images/google-review-qr.png" | relURL }}" alt="QR code linking to the K9-Communication Google review form" width="220" height="220">
+  </div>
+</div>

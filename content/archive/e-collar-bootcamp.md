@@ -1,16 +1,12 @@
 ---
 title: "E-Collar Training"
-# Hidden for now: reachable by URL only. Off the services list, sitemap, and chat index; noindex.
-build:
-  list: never
-unlisted: true
-sitemap:
-  disable: true
 requires: ["master-the-leash"]
 weight: 7
 duration: "1-3 sessions"
-belts: ["blue", "brown"]
+belts: ["blue", "purple"]
 summary: "The safe way to ditch the leash."
+aliases: ["/services/e-collar-bootcamp/"]
+
 ---
 
 ## Why an e-collar?
@@ -19,11 +15,11 @@ An e-collar is an invisible leash. It lets us use [escape and avoidance training
 
 ## When your dog is ready
 
-The e-collar is a blue belt tool. Your dog already comes, heels, and holds a position on leash, kind of. The e-collar carries that off leash, toward a brown belt dog who works for any handler, in any place.
+The e-collar is a blue belt tool. Your dog already comes, heels, and holds a position on leash, kind of. The e-collar carries that off leash and out into the world, toward a purple belt dog who works around real distractions.
 
 ## Leash pressure first
 
-An e-collar works at large distances, but it isn't directional. So your dog learns leash pressure first, in [Master the Leash](/services/master-the-leash/), then we layer the e-collar on top of it.
+An e-collar works at large distances, but it isn't directional. So your dog learns leash pressure first, in [Master the Leash](/archive/master-the-leash/), then we layer the e-collar on top of it.
 
 ## Getting used to the collar
 

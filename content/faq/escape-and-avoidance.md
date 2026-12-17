@@ -23,4 +23,4 @@ Yes, when it's done right. Two rules matter most:
 
 I don't use hitting, alpha rolls, yelling, or social pressure. Those are unclear, too intense, and give the dog no way out.
 
-See [equipment](/faq/collars/#what-each-piece-of-gear-is-for) for the collars we use, and [What training styles do you use?](/faq/training-styles/) for how this fits with force free training. More on [escape and avoidance](/services/escape-and-avoidance-training/). I teach it in [Bulletproof Recall](/services/bulletproof-recall/), [Master the Leash](/services/master-the-leash/), and [Obedience Fundamentals](/services/obedience-fundamentals/).
+See [equipment](/faq/collars/#what-each-piece-of-gear-is-for) for the collars we use, and [What training styles do you use?](/faq/training-styles/) for how this fits with force free training. More on [escape and avoidance](/services/escape-and-avoidance-training/). I teach it in [Recall](/services/recall-white-belt-to-black-belt/), [Stay](/services/stay-white-belt-to-black-belt/), and [Heeling](/services/heeling-white-belt-to-black-belt/), each White Belt to Black Belt.

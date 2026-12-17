@@ -3,19 +3,33 @@
   <div class="container" style="max-width: 44rem;">
     <h1 class="title is-2">{{ .Title }}</h1>
     {{- /* When and where, then who's coming (each dog links to its training records). */ -}}
-    <p class="k9-record-meta mb-2">
-      {{ .Date.Format "Monday, January 2, 2006" }}{{ with .Params.time }} &middot; {{ . }}{{ end }}
-      {{ with .Params.location }} &middot; {{ with $.Params.pin }}<a href="{{ printf "https://www.google.com/maps?q=%s" . | safeURL }}" target="_blank" rel="noopener">{{ $.Params.location }}</a>{{ else }}{{ . }}{{ end }}{{ end }}
-    </p>
+    <div class="k9-when mb-4">
+      <p class="k9-when-day">{{ .Date.Format "Monday, January 2, 2006" }}</p>
+      {{ with .Params.time }}<p class="k9-when-time">{{ . }}</p>{{ end }}
+      {{ with .Params.price }}<p class="k9-when-price">{{ . }}</p>{{ end }}
+      {{ with .Params.location }}<p class="k9-when-place">{{ with $.Params.pin }}<a href="{{ printf "https://www.google.com/maps?q=%s" . | safeURL }}" target="_blank" rel="noopener">{{ $.Params.location }}</a>{{ else }}{{ . }}{{ end }}</p>{{ end }}
+    </div>
     {{ with .Params.attending }}
       <p class="k9-record-meta mb-4">Dogs:
         {{ range $i, $d := . }}{{ if $i }}, {{ end }}{{ with site.GetPage (printf "/training-records/%s" $d) }}<a href="{{ .RelPermalink }}">{{ $d | title }}</a>{{ else }}{{ $d | title }}{{ end }}{{ end }}
       </p>
     {{ end }}
+    {{ with .Params.pin }}
+      {{- /* A small OpenStreetMap of the pin: no API key, no tracking cookies. */ -}}
+      {{- $ll := split . "," -}}
+      {{- $lat := float (index $ll 0) -}}{{- $lon := float (index $ll 1) -}}
+      {{- $bbox := printf "%.6f,%.6f,%.6f,%.6f" (sub $lon 0.006) (sub $lat 0.004) (add $lon 0.006) (add $lat 0.004) -}}
+      <figure class="k9-map mb-5">
+        <iframe title="Map: {{ $.Params.location }}" loading="lazy"
+          src="{{ printf "https://www.openstreetmap.org/export/embed.html?bbox=%s&layer=mapnik&marker=%s" $bbox . | safeURL }}"></iframe>
+        <figcaption class="k9-record-meta"><a href="{{ printf "https://www.google.com/maps?q=%s" . | safeURL }}" target="_blank" rel="noopener">Open in Google Maps</a></figcaption>
+      </figure>
+    {{ end }}
     <div class="content">
       {{ .Content }}
     </div>
-    <a class="button is-primary" href="{{ "/services/group-lessons/" | relURL }}">About group lessons</a>
+    {{ partial "classSignups.html" . }}
+    <a class="button is-primary" href="{{ "/faq/pricing/" | relURL }}">Pricing</a>
     <a class="button is-text" href="{{ "/group-classes/" | relURL }}">&larr; All group classes</a>
   </div>
 </section>

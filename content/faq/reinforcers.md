@@ -25,7 +25,7 @@ To build food drive:
 
 To build toy drive, start with food rewards, then add chase and frustration games.
 
-In [Group Lessons](/services/group-lessons/), we chain these together with the [Premack principle](https://en.wikipedia.org/wiki/Premack%27s_principle), so each activity rewards the one before it.
+In [Group Lessons](/group-classes/), we chain these together with the [Premack principle](https://en.wikipedia.org/wiki/Premack%27s_principle), so each activity rewards the one before it.
 
 ## Which treats I use
 

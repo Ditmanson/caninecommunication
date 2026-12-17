@@ -12,10 +12,16 @@ Every new client starts with a free [phone consult](/book/#phone-consult). We ta
 
 | Lesson plan | Price | After the plan |
 | -- | -- | -- |
-| [Bulletproof Recall](/services/bulletproof-recall/) | **$300** for 5 private sessions | $30 a lesson |
-| [Bulletproof: Sit, Down, Stand, Place, Stay](/services/bulletproof-positions/) | **$200** for 3 private sessions | $30 a lesson |
+| [Recall: White Belt to Black Belt](/services/recall-white-belt-to-black-belt/) | **$300** for 5 private sessions | $30 a lesson |
+| [Stay in Sit, Down, Stand, and Place: White Belt to Black Belt](/services/stay-white-belt-to-black-belt/) | **$200** for 3 private sessions | $30 a lesson |
+| [Fetch: White Belt to Black Belt](/services/fetch-white-belt-to-black-belt/) | **$200** for 3 private sessions | $30 a lesson |
+| [Heeling: White Belt to Black Belt](/services/heeling-white-belt-to-black-belt/) | **$300** for 5 private sessions | $30 a lesson |
+| [Tracking: White Belt to Black Belt](/services/tracking-white-belt-to-black-belt/) | **$250** for 4 private sessions | $30 a lesson |
+| [Trailing: White Belt to Black Belt](/services/trailing-white-belt-to-black-belt/) | **$250** for 4 private sessions | $30 a lesson |
 
 Every plan is built the same way: one longer first lesson, then shorter weekly lessons.
+
+[Behavior Modification](/services/behavior-modification/) starts with the same free phone consult. It needs an obedience tool at purple belt, so we usually start with the Heeling or Stay plan.
 
 ## The first lesson: $100
 

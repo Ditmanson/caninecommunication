@@ -44,7 +44,7 @@ My dogs are my resume. Everything I teach, I train on my own dogs first. These v
 
 My 6 year old Norwegian Viking child walks Griz on leash, takes the leash off, plays fetch, and gets a drop, a heel, and a down out of her. The question to ask yourself: can your six-year-old do that with a working line German Shepherd?
 
-**Service:** [Training with Kids](/services/fundamentals-with-kids/).
+**Service:** Training with Kids.
 
 ## Food and Play Training
 
@@ -64,7 +64,7 @@ This is how Griz and I play. She runs through turns, heel positions, parade, cen
 
 Retriever trials run double and triple blinds, where the dog is sent to bumpers it can't see. This is the search and rescue version. I walk two red balls out into a field, one past a road crossing. Red is hard for a dog to see, so Griz has to use her nose. Then I spin her around and cast her to each ball, one at a time. It's a game, and it's also impulse control, direction at a distance, and nosework in one exercise.
 
-**Services:** [Food and Play Training](/services/food-and-play-training/) builds the drive and the retrieve. We play nosework games like this in [Group Lessons](/services/group-lessons/).
+**Services:** [Food and Play Training](/services/food-and-play-training/) builds the drive and the retrieve. We play nosework games like this in [Group Lessons](/group-classes/).
 
 ### Tracking at 12 months
 
@@ -72,7 +72,7 @@ Retriever trials run double and triple blinds, where the dog is sent to bumpers 
 
 Competition-style tracking with a dog who is still too young to compete. Griz follows a track footstep by footstep with her nose down. It's a lot of mental work for a dog, and if you finish with fetch, it exercises body and mind together. Any dog can learn it, and it's a good outlet for a dog with more energy than a walk can burn.
 
-**Services:** [Food and Play Training](/services/food-and-play-training/) is how tracking is taught: food in the footsteps first. Tracking is part of nosework in [Group Lessons](/services/group-lessons/).
+**Services:** [Food and Play Training](/services/food-and-play-training/) is how tracking is taught: food in the footsteps first. Tracking is part of nosework in [Group Lessons](/group-classes/).
 
 ### Finding a lost kid
 
@@ -80,7 +80,7 @@ Competition-style tracking with a dog who is still too young to compete. Griz fo
 
 Griz at 1 year old, trailing her kid through the woods. This shows she could find her kid if he got lost in the woods. To her it's a game, and the reward at the end is one of her favorite people. To me it's practice for the day one of my kids really does wander off.
 
-**Services:** [Food and Play Training](/services/food-and-play-training/), with the find as the reward. It's also a good look at how I include kids, which is what [Training with Kids](/services/fundamentals-with-kids/) is for.
+**Services:** [Food and Play Training](/services/food-and-play-training/), with the find as the reward. It's also a good look at how I include kids, which is what Training with Kids is for.
 
 ## Escape and Avoidance Training
 
@@ -100,4 +100,4 @@ Four sessions of force fetch, start to finish. Griz learns to *escape* pressure 
 
 A long walk in the woods with two dogs and no leashes. Both dogs wear e-collars and I have the remote ready, but I never use it in this video. That's what e-collar training is for: the dogs get to run, sniff, and explore without a leash. No training is happening here. This is the payoff.
 
-**Service:** [E-Collar Training](/services/e-collar-bootcamp/), the safe way to ditch the leash.
+**Service:** [Escape and Avoidance Training](/services/escape-and-avoidance-training/): the e-collar is the safe way to ditch the leash.

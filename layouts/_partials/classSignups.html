@@ -1,0 +1,193 @@
+{{- /* Group class sign-ups: who's coming, and the form to join. Same model as griz.sh
+       Comments (../k9-blog/docs/comments.md): the same AppSync API and table, keyed by
+       this page's path, with Turnstile on every post. A sign-up is a Comment:
+       name = "Handler & Dog", comment = "<Behavior>: <Belt> belt · <Reactivity>".
+       The form only shows until the class day (as of the last build). */ -}}
+{{- $behavior := .Params.behavior | default "" -}}
+{{- $label := cond (ne $behavior "") (printf "%s belt" (title $behavior)) "Belt" -}}
+<div class="k9-comments">
+<h2 class="title is-4" id="whos-coming">Who's coming</h2>
+
+{{/* Rendered client-side by Mustache: every literal {{ / }} is emitted via {{"{{"}} / {{"}}"}} so Hugo leaves it alone. */}}
+<template id="signups-template">
+{{"{{"}}#errors{{"}}"}}
+<p>Couldn't load sign-ups.</p>
+{{"{{"}}/errors{{"}}"}}
+{{"{{"}}^errors{{"}}"}}
+{{"{{"}}#data.listGrizcomments.items{{"}}"}}
+<div class="k9-comment">
+    <strong class="k9-comment-name">{{"{{"}}name{{"}}"}}</strong>
+    <p>{{"{{"}}comment{{"}}"}}</p>
+</div>
+{{"{{"}}/data.listGrizcomments.items{{"}}"}}
+{{"{{"}}^data.listGrizcomments.items{{"}}"}}
+<p>No sign-ups yet.</p>
+{{"{{"}}/data.listGrizcomments.items{{"}}"}}
+{{"{{"}}/errors{{"}}"}}
+</template>
+
+<div
+    id="signups"
+    hx-post="{{ site.Params.signupsURL }}"
+    hx-trigger="load, refreshSignups from:body"
+    hx-ext="json-enc,client-side-templates"
+    hx-swap="innerHTML"
+    mustache-template="signups-template"
+    hx-headers='{"x-api-key": "{{ site.Params.signupsKey }}"}'
+    hx-vals='js:{query: `query ListComments($filter: TableGrizcommentsFilterInput) { listGrizcomments(filter: $filter) { items { id name comment postSlug createdAt approved } } }`, variables: {filter: {postSlug: {eq: window.location.pathname}, approved: {eq: true}}}}'
+>
+    Loading sign-ups...
+</div>
+
+{{ if .Date.After now }}
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+function signupTurnstileOrNotify() {
+    if (typeof turnstile === "undefined" || !turnstile.getResponse()) {
+        document.body.dispatchEvent(new CustomEvent('signup-captcha-missing'));
+        return false;
+    }
+    return true;
+}
+
+function buildSignupHeaders() {
+    return {
+        "x-api-key": {{ site.Params.signupsKey }},
+        "x-turnstile-token": typeof turnstile !== "undefined" ? turnstile.getResponse() : ""
+    };
+}
+
+function buildSignupVals() {
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    return {
+        query: "mutation CreateComment($input: CreateGrizcommentsInput!) { createGrizcomments(input: $input) { id name comment postSlug createdAt approved } }",
+        variables: {
+            input: {
+                id: crypto.randomUUID(),
+                name: v("signupHandler") + " & " + v("signupDog"),
+                comment: {{ $label }} + ": " + v("signupBelt") + " · " + v("signupReactivity"),
+                url: {{ site.BaseURL }},
+                postSlug: window.location.pathname,
+                approved: true,
+                createdAt: new Date().toISOString()
+            }
+        }
+    };
+}
+
+document.addEventListener('alpine:init', function () {
+    Alpine.data('signupForm', function () {
+        return {
+            showError: false,
+            errorMessage: '',
+            init: function () {
+                document.body.addEventListener('signup-captcha-missing', function () {
+                    this.errorMessage = "Please complete the captcha before signing up.";
+                    this.showError = true;
+                }.bind(this));
+            },
+            handleAfterRequest: function (evt) {
+                if (evt.detail.elt.id !== 'signupForm') {
+                    return;
+                }
+                var body = null;
+                try {
+                    body = JSON.parse(evt.detail.xhr.responseText);
+                } catch (e) {
+                    // leave body null - falls through to the generic error below
+                }
+                if (typeof turnstile !== "undefined") {
+                    turnstile.reset();
+                }
+                if (!body || body.errors || !body.data) {
+                    console.error("Sign-up failed:", evt.detail.xhr.responseText);
+                    var captcha = body && body.errors && body.errors.some(function (e) {
+                        return (e.message || "").includes("Turnstile");
+                    });
+                    this.errorMessage = captcha
+                        ? "Captcha verification failed. Please try again."
+                        : "Something went wrong signing up. Please try again, or text me.";
+                    this.showError = true;
+                    return;
+                }
+                this.showError = false;
+                document.getElementById('signupForm').reset();
+                document.body.dispatchEvent(new Event('refreshSignups'));
+            }
+        };
+    });
+});
+</script>
+<div class="k9-comment-form" x-data="signupForm" x-on:htmx:after-request.window="handleAfterRequest($event)">
+    <h3 class="title is-5">Sign up</h3>
+    <p class="mb-4">So I know who to expect, and where everyone is at.</p>
+    <form
+        id="signupForm"
+        hx-post="{{ site.Params.signupsURL }}"
+        hx-ext="json-enc"
+        hx-trigger="submit[signupTurnstileOrNotify()]"
+        hx-swap="none"
+        hx-headers="js:{...buildSignupHeaders()}"
+        hx-vals="js:{...buildSignupVals()}"
+    >
+        {{- /* The belts in one line each, same wording as the lesson plan questionnaire. */}}
+        <ul class="k9-belt-key">
+          {{ range slice
+              (slice "white" "White" "Doesn't know it yet.")
+              (slice "blue" "Blue" "Does it on a cue, every time, with no distractions.")
+              (slice "purple" "Purple" "Bulletproof in the real world, around distractions.")
+              (slice "brown" "Brown" "Finish work: it looks as good as you want it to.")
+              (slice "black" "Black" "Brown belt, plus a title.") }}
+            <li><span class="k9-beltbar is-{{ index . 0 }}" aria-hidden="true"></span><strong>{{ index . 1 }}</strong><span>{{ index . 2 }}</span></li>
+          {{ end }}
+        </ul>
+
+        <div class="columns is-mobile mb-0">
+            <div class="column field">
+                <label class="label" for="signupHandler">Handler name</label>
+                <div class="control"><input class="input" type="text" id="signupHandler" maxlength="15" required></div>
+            </div>
+            <div class="column field">
+                <label class="label" for="signupDog">Dog name</label>
+                <div class="control"><input class="input" type="text" id="signupDog" maxlength="15" required></div>
+            </div>
+        </div>
+
+        <div class="columns is-mobile">
+            <div class="column field">
+            <label class="label" for="signupBelt">{{ $label }}</label>
+            <div class="control"><div class="select is-fullwidth">
+                <select id="signupBelt" required>
+                    <option selected>White</option>
+                    {{ range slice "Blue" "Purple" "Brown" "Black" }}<option>{{ . }}</option>{{ end }}
+                </select>
+            </div></div>
+            {{ with and $behavior (site.GetPage (printf "/services/%s-white-belt-to-black-belt" $behavior)) }}
+            <p class="help">Not sure? See the <a href="{{ .RelPermalink }}">{{ .Title }}</a>.</p>
+            {{ end }}
+        </div>
+
+            <div class="column field">
+            <label class="label" for="signupReactivity">Reactivity</label>
+            <div class="control"><div class="select is-fullwidth">
+                <select id="signupReactivity">
+                    {{ range slice "Too friendly" "Grumpy" "Dog hater" "People hater" }}<option>{{ . }}</option>{{ end }}
+                    <option selected>Not reactive</option>
+                </select>
+            </div></div>
+        </div>
+        </div>
+
+        <div class="field">
+            <div class="cf-turnstile" data-sitekey="{{ site.Params.signupsTurnstileSiteKey }}" data-size="flexible"></div>
+        </div>
+
+        <p x-show="showError" role="alert" x-text="errorMessage" class="has-text-danger" style="display:none;"></p>
+
+        <div class="field">
+            <div class="control"><button type="submit" class="button is-primary">Sign up</button></div>
+        </div>
+    </form>
+</div>
+{{ end }}
+</div>

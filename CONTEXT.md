@@ -17,7 +17,7 @@ _Avoid_: Griz's training blog
 
 **Booking** — Clients text, call, or email the owner; the owner confirms by hand. No online booking, no prices on the Book page. The Book page shows weekly availability from `data/schedule.yaml`, then the phone consult and how a plan is made (`/services/in-home-consult/` redirects there).
 
-**Service** — One bookable unit of training (e.g. Bulletproof Recall, Master the Leash). Some build on others and list the services they require.
+**Service** — One bookable unit of training (e.g. Recall: White Belt to Black Belt). Some build on others and list the services they require.
 
 **Food and play / Escape and avoidance** — The two training methods, layered in every service. Each has a method page at its old service URL (`/services/food-and-play-training/`, `/services/escape-and-avoidance-training/`): no duration or requirements, off the services list, and the place the site links to for either method. The Blog has the casual versions.
 
@@ -27,7 +27,7 @@ _Avoid_: Post, blog entry
 **Archive** — `/archive/`: retired service pages kept for reference. Unlisted (noindex, out of sitemap and chat index) and linked from nowhere on the site.
 _Avoid_: Class, package, day
 
-**Belt** — A dog's level in one skill, graded like jiu jitsu: white (fresh off the street), blue (does it, kind of), purple (bulletproof, with finish work), brown (any handler, any place), black (brown plus a competition title or certification). Ladders live on the Blog's belts series and the lessonplans master plan. Each service lists the belts it covers (`belts: [from, to]`); Bulletproof Recall is white to purple.
+**Belt** — A dog's level in one skill, graded like martial arts belts: white (knows nothing), blue (does it on a cue every time, distraction free), purple (bulletproofed in the real world, under distractions; the lesson plans' goal), brown (finish work), black (brown plus a competition title). Moving up: luring and reward, then training under stress with leash pressure and reward (white to blue); leash pressure around distractions, rewarding attention (blue to purple); finish work, then back to the real world (purple to brown); find a trial and train to its criteria (brown to black). Exceptions: Stay's brown is the position in motion (out of a heel or another command), not finish work; Fetch uses chase instead of luring and force fetching instead of leash pressure, and at purple fetch becomes a real-world reward; Tracking and trailing use no leash pressure and are graded by distance, age, and SARDOC tests. Each skill's ladder is its service page (`<skill>-white-belt-to-black-belt`, front matter `ladder: true`), indexed at /belts/. The Blog no longer carries the series.
 _Avoid_: Level, grade
 
 **Obedience Fundamentals** — An example full build: Master the Leash, then Bulletproof Recall, then a Capstone. A guideline that gets customized per client, not a requirement. Formerly Fundamentals Bootcamp.
@@ -38,7 +38,7 @@ _Avoid_: Bootcamp, program
 **Phone Consult** — The free entry step every new client starts with. Checks fit, gives general advice and an estimate, and picks a lesson plan. Replaced the In-Home Consult and its $30 deposit (Dec 2026).
 _Avoid_: In-Home Consult, Video Consult, Day 0, Behavior Consult, evaluation
 
-**Lesson plan** — A priced package of private lessons for one behavior: a $100 first lesson (60-90 minutes, with a physical handbook), then $50 lessons that each include evaluation, the lesson, and homework. Bulletproof Recall is $300 for 5; Bulletproof: Sit, Down, Stand, Place, Stay is $200 for 3. After the plan, lessons on that behavior are $30.
+**Lesson plan** — A priced package of private lessons for one behavior: a $100 first lesson (60-90 minutes, with a physical handbook), then $50 lessons that each include evaluation, the lesson, and homework. Recall: White Belt to Black Belt is $300 for 5; Stay in Sit, Down, Stand, and Place and Fetch (both White Belt to Black Belt) are $200 for 3. Heeling is $300 for 5; Tracking and Trailing are $250 for 4. After the plan, lessons on that behavior are $30.
 _Avoid_: Package deal, bootcamp
 
 **Stimulus** — Whatever a client's dog struggles to behave around: a place (the daily walk) or an event (people coming over). Every plan is built around one or more.

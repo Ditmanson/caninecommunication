@@ -1,31 +1,26 @@
 ---
 title: "Master the Leash"
-# Hidden for now: reachable by URL only. Off the services list, sitemap, and chat index; noindex.
-build:
-  list: never
-unlisted: true
-sitemap:
-  disable: true
 weight: 2
 duration: "Typically 4-6 sessions"
 belts: ["white", "purple"]
-aliases: ["/services/heeling/"]
 summary: "A dog who doesn't pull, plus the leash skills that make every walk easier: positions, place, leave it, turn around, and heel."
+aliases: ["/services/master-the-leash/", "/services/heeling/"]
+
 ---
 
 A dog who doesn't pull on the leash is vital to your sanity. But on top of that, the leash is a communication tool. With it, we can teach a whole set of skills that make life with your dog easier.
 
 ## Where your dog starts, and where we finish
 
-I grade positions and heeling like jiu jitsu belts. This service takes your dog from white belt to purple belt in both.
+I grade positions and heeling with belts, like in martial arts. This service takes your dog from white belt to purple belt in both.
 
 | Belt | Positions | Heel |
 | -- | -- | -- |
 | ⚪ White | Lured into *sit*, *down*, *stand*. Nothing named yet. | Pulls, sniffs, zigzags. Learns where heel is, a few steps at a time. |
-| 🔵 Blue | Sits and downs for food or leash pressure. *Sit* means sit until released: no separate *stay*. | Heels in straight lines, little distraction. Wide turns. |
-| 🟣 Purple | Distance and duration solid. Positions out of a heel while you keep moving. | Holds heel past dogs and traffic. In and out on cue. |
+| 🔵 Blue | Sits and downs on cue. *Sit* means sit until released: no separate *stay*. | Heels on cue in straight lines, little distraction. Wide turns. |
+| 🟣 Purple | Holds a position in the real world: a restaurant, a store, an unruly dog walking by. | Holds heel past dogs and traffic. In and out on cue. |
 
-Brown and black belt are yours to chase after: pristine positions, any heel with any handler, and a competition title if you want one. More on the Blog: [Sit, Down, Stand: White Belt to Black Belt](https://griz.sh/posts/obedience-positions-white-belt-to-black-belt/).
+Brown and black belt are yours to chase after: finish work, like positions out of a heel and a focused heel, then a competition title if you want one. More: [Sit, Down, Stand: White Belt to Black Belt](/belts/positions/).
 
 ## Relationship first
 
@@ -75,4 +70,4 @@ We can do it in as little as 1 session, with remote feedback on your homework. T
 
 ## What comes next
 
-Once your dog follows the leash, we can take it off. [E-Collar Training](/services/e-collar-bootcamp/) builds on everything here for off-leash freedom.
+Once your dog follows the leash, we can take it off. [E-Collar Training](/archive/e-collar-bootcamp/) builds on everything here for off-leash freedom.

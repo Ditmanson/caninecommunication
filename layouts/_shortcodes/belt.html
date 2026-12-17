@@ -1,0 +1,6 @@
+{{- /* {{< belt "⚪ White belt" >}} ... {{< belt-end >}}: a belt section on a /belts/ page, collapsed under its heading. Add "open" to start it expanded.
+       Open and close are separate shortcodes so the Markdown between them renders with the page. */ -}}
+{{- $title := .Get 0 -}}
+<details class="k9-belt"{{ if eq (.Get 1) "open" }} open{{ end }}>
+<summary><h2 id="{{ $title | plainify | anchorize | strings.TrimLeft "-" }}">{{ $title }}</h2></summary>
+<div class="k9-belt-body">

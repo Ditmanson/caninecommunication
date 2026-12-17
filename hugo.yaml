@@ -46,9 +46,11 @@ params:
   # /join-the-pack/ page; never link it elsewhere on the site.
   discordInvite: "https://discord.gg/AvS8RRSgJ"
 
-  # Google Business Profile "write a review" link. Only rendered on the
-  # unlisted /review/ page (QR: static/images/google-review-qr.png).
+  # Google Business Profile "write a review" link, on /testimonials/ and the
+  # unlisted /review/ page (_partials/googleReview.html; QR: static/images/google-review-qr.png).
   googleReview: "https://g.page/r/CTvtm8mzbKl-EBM/review"
+  # The Business Profile on Google Maps, where the reviews are read (CID from the review link's redirect).
+  googleReviews: "https://www.google.com/maps?cid=9126945639280405819"
 
   # Owner's phone (call or text): shown on Book, Contact, and the home page.
   phone: "406-533-5127"
@@ -60,6 +62,14 @@ params:
   # Cloudflare Turnstile site key (public) for the chat widget. Empty = no
   # CAPTCHA. Pair with the TURNSTILE_SECRET env var on the chat Lambda.
   turnstileSiteKey: ""
+
+  # Group class sign-ups reuse the Blog's Comments API (../k9-blog/docs/comments.md):
+  # same AppSync API, public key (expires 2027-11-21), and Turnstile widget, keyed by the
+  # class page's path. All three are public; the Turnstile secret is only in AppSync.
+  # The Turnstile widget must allow this site's hostnames (Cloudflare dashboard).
+  signupsURL: "https://z2ujenfjtzhdngdxb7xe5pld3i.appsync-api.us-east-2.amazonaws.com/graphql"
+  signupsKey: "da2-zmx7kmlw7ze4hioupggncn3xtm"
+  signupsTurnstileSiteKey: "0x4AAAAAAEhVn_r1wv8HHNku"
 
   # Function URL printed by lambda/chat-agent/deploy.sh (ticket #6).
   chatAgentURL: "https://oa76rvb2je37eueepkamcibxgq0pwucn.lambda-url.us-east-2.on.aws/"

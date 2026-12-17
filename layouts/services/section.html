@@ -3,7 +3,7 @@
   <div class="container">
     <h1 class="k9-display">{{ .Title }}</h1>
     {{ with .Content }}<div class="k9-lead">{{ . }}</div>{{ end }}
-    <p class="k9-lead">Every client starts with a free <a class="k9-textlink" href="{{ "/book/#phone-consult" | relURL }}">phone consult</a>. Then we pick the lesson plan that fits your dog. Each plan uses belts, named after the colored belts in martial arts, to describe where your dog is and what to work on next.</p>
+    <p class="k9-lead">Every client starts with a free <a class="k9-textlink" href="{{ "/book/#phone-consult" | relURL }}">phone consult</a>. Then we pick the lesson plan that fits your dog. Each plan uses <a class="k9-textlink" href="{{ "/belts/" | relURL }}">belts</a>, named after the colored belts in martial arts, to describe where your dog is and what to work on next.</p>
 
     <ul class="k9-ratecard">
       {{- /* Private lessons have no page of their own: the card explains the pricing every lesson plan is built on. */}}

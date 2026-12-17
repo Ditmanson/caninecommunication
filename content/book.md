@@ -11,7 +11,7 @@ Every new client starts here, and it's free. The point is to see whether I'm a g
 
 Then we book your first lesson. It's the longest one: 60-90 minutes at your home, where we go over the handbook, [make your plan](#how-we-make-your-plan), and start training. See [pricing](/faq/pricing/).
 
-For dangerously reactive dogs, we'll discuss how many desensitization sessions are needed before training can start. I need to be able to work safely around you and your dog, so an overly reactive dog may need [Behavior Modification](/services/behavior-consult/) first.
+For dangerously reactive dogs, we'll discuss how many desensitization sessions are needed before training can start. I need to be able to work safely around you and your dog, so an overly reactive dog may need [Behavior Modification](/services/behavior-modification/) first.
 
 ## How we make your plan
 
@@ -37,4 +37,4 @@ A layered plan typically goes like this:
 2. **Then escape and avoidance.** We make the behavior reliable, so it holds [even when something more exciting than you shows up](/services/escape-and-avoidance-training/#why-we-use-it).
 3. **Then we move toward the stimulus.** We take both into the real world and close the distance a little at a time, leaning on whichever your dog needs that day.
 
-[Bulletproof Recall](/services/bulletproof-recall/) is a layered plan for one behavior.
+[Recall: White Belt to Black Belt](/services/recall-white-belt-to-black-belt/) is a layered plan for one behavior.

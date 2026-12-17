@@ -3,7 +3,6 @@ title: "Bulletproof Recall"
 weight: 1
 deposit: "$300"
 duration: "5 private sessions, weekly"
-aliases: ["/services/recall/", "/services/zero-to-bulletproof-recall/"]
 summary: "Recall is the most important skill a dog needs. It's the one that can save their life. We build it in three layers."
 ---
 
@@ -17,11 +16,18 @@ It's built for learning the recall iteratively. We don't try to fix everything a
 | -- | -- |
 | ⚪ White | Fresh off the street. We can't assume they know *anything*. |
 | 🔵 Blue | Comes on cue. Kind of. Too slow, or not everywhere. |
-| 🟣 Purple | Fast, bulletproof. Comes to a front or heel. The cue wakes them from a nap. |
-| 🟤 Brown | Recall with style. Any family member, any place. |
+| 🟣 Purple | Fast, bulletproof, in the real world. Comes past dogs, people, and distractions. The cue wakes them from a nap. |
+| 🟤 Brown | Recall with style. Comes to a front or heel, and looks good doing it anywhere. |
 | ⚫ Black | Brown belt, plus a competition title. |
 
-In our first session, we find your dog's belt, and we check it again every week. The full belt breakdown is on the Blog: [Recall: White Belt to Black Belt](https://griz.sh/posts/recall-white-belt-to-black-belt/).
+How your dog moves up:
+
+- **⚪ to 🔵:** Food and play first. Then we train under stress: leash pressure, then a reward, so your dog learns to handle stress by doing something goal oriented.
+- **🔵 to 🟣:** Out into the world. Leash pressure around distractions, and a reward when their attention is on you, not on the environment, other dogs, or people.
+- **🟣 to 🟤:** Finish work. When it looks as good as we want it to, we take it back out into the real world.
+- **🟤 to ⚫:** Find a trial, review the criteria it asks for, and train for that.
+
+In our first session, we find your dog's belt, and we check it again every week. The full belt breakdown: [Recall: White Belt to Black Belt](/belts/recall/).
 
 ## 1. Food and play: make coming to you the best thing in the world
 
@@ -45,7 +51,7 @@ We follow up all training under stress with food and play. Do the hard thing, th
 
 ## 3. Bulletproof: accountable, and paid like a champion
 
-Then we bulletproof it. We hold your dog accountable: you call once, and they come, every time. If they don't, the long line follows through, so they learn the call isn't optional. When they get it right, we reward enthusiastically, with their favorite food, a game of tug, a party. Accountability makes the recall reliable; the celebration makes it snappy.
+Then we bulletproof it, out in the world. We hold your dog accountable: you call once, and they come, every time. If they don't, the long line follows through, so they learn the call isn't optional. When their attention is on you instead of the distraction, we reward enthusiastically, with their favorite food, a game of tug, a party. Accountability makes the recall reliable; the celebration makes it snappy.
 
 Soon your dog comes on the first call, before the pressure ever shows up. The long line stays on as our proofing system, our safety net, until we're confident we don't need it.
 
@@ -69,13 +75,13 @@ Then we do our first training session with your dog, focusing on engagement with
 
 ### 🔵 Long line, outside
 
-We meet outside somewhere and put your dog on a long line. We start with recall games, then layer on [training under stress](#2-train-under-stress-the-recall-holds-when-something-better-shows-up) or forced recalls as needed. Every round of stress ends in play.
+We meet outside somewhere and put your dog on a long line. We start with recall games, then layer on [training under stress](#2-train-under-stress-the-recall-holds-when-something-better-shows-up) or forced recalls as needed: leash pressure around distractions, and a reward when their attention is on you, not on other dogs or people. Every round of stress ends in play.
 
 ### 🟣 Bulletproof and snappy
 
 Each week, we evaluate how your dog is doing, then do more recall training in the most efficient way for your dog: accountability, enthusiastic rewards, new places, real distractions. We bulletproof it for your dog and make it as snappy as you want.
 
-Then there's style. I have tiered positions we can work through together: a front, a heel, and finishes. They take a lot of practice to get right. But a snappy recall that looks good is something else.
+Then there's style, the step toward brown belt. I have tiered positions we can work through together: a front, a heel, and finishes. They take a lot of practice to get right. When it looks as good as you want it to, we take it back out into the real world. A snappy recall that looks good is something else.
 
 ## What to expect
 

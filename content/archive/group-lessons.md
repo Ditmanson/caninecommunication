@@ -1,22 +1,18 @@
 ---
 title: "Group Lessons"
-# Hidden for now: reachable by URL only. Off the services list, sitemap, and chat index; noindex.
-build:
-  list: never
-unlisted: true
-sitemap:
-  disable: true
 requires: ["master-the-leash"]
 weight: 6
 rate: "$30/dog"
 duration: "Until every dog has a turn"
-belts: ["purple", "black"]
+belts: ["blue", "black"]
 summary: "Pack walk, nosework, obedience, and ball work. Check the schedule for what we're doing that day."
+aliases: ["/services/group-lessons/"]
+
 ---
 
-## Brown belt and beyond
+## Purple belt and beyond
 
-Group lessons are where a purple belt dog earns brown: the same skills, around other dogs and other handlers, in a new place every time. For teams who want a black belt, competitive obedience works toward the BH.
+Group lessons are where a blue belt dog earns purple: the same skills, around other dogs and other handlers, in a new place every time. Purple belt dogs polish their finish work here on the way to brown. For teams who want a black belt, we find a trial, review its criteria, and train for it. Competitive obedience works toward the BH.
 
 ## How group classes work
 

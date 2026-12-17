@@ -45,17 +45,17 @@ Taught with food and play, commands bring out drive and excitement. Your dog wan
 
 ### Obedience
 
-**Basic:** *sit*, *down*, *place*, and *here*, taught with drive so your dog is excited to do them. **Advanced:** precise positions, position changes, and focus, the kind of movement food and play teaches best. See [Obedience Fundamentals](/services/obedience-fundamentals/).
+**Basic:** *sit*, *down*, *place*, and *here*, taught with drive so your dog is excited to do them. **Advanced:** precise positions, position changes, and focus, the kind of movement food and play teaches best. See [Stay in Sit, Down, Stand, and Place](/services/stay-white-belt-to-black-belt/).
 
 ### Recall
 
-Recall is the most important skill a dog needs, so we don't wait until the end. We play a variety of recall games with lots of [positive reinforcement](https://en.wikipedia.org/wiki/Reinforcement#Positive_reinforcement), building speed and excitement so your dog wants to come to you. Every session also builds engagement through distractions, which makes recall easier when we [bulletproof it](/services/escape-and-avoidance-training/#recall). See [Bulletproof Recall](/services/bulletproof-recall/).
+Recall is the most important skill a dog needs, so we don't wait until the end. We play a variety of recall games with lots of [positive reinforcement](https://en.wikipedia.org/wiki/Reinforcement#Positive_reinforcement), building speed and excitement so your dog wants to come to you. Every session also builds engagement through distractions, which makes recall easier when we [bulletproof it](/services/escape-and-avoidance-training/#recall). See [Recall: White Belt to Black Belt](/services/recall-white-belt-to-black-belt/).
 
 ### Heeling
 
 Heeling is a ton of fun. We tend to think of it as hard work, but it isn't. It's a dynamic skill we can always improve: it helps with reactivity, keeps your dog safe near traffic, holds their attention around other dogs and distractions, charges our markers, and strengthens your bond. You can heel from room to room, before dinner, out in the world, almost anywhere.
 
-Food and play is the best way to teach precise movement. We use it in [Master the Leash](/services/master-the-leash/). Styles we work on:
+Food and play is the best way to teach precise movement. We use it in [Heeling: White Belt to Black Belt](/services/heeling-white-belt-to-black-belt/). Styles we work on:
 
 - Casual heeling
 - Contact heeling

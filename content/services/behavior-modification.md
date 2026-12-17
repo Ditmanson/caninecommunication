@@ -1,15 +1,21 @@
 ---
 title: "Behavior Modification"
-# Hidden for now: reachable by URL only. Off the services list, sitemap, and chat index; noindex.
-build:
-  list: never
-unlisted: true
-sitemap:
-  disable: true
-weight: 5
-duration: "30-120 min"
-summary: "Break a bad habit and replace it with a good habit."
+weight: 7
+duration: "Starts with a free phone consult"
+summary: "Break a bad habit and replace it with a good habit. We interrupt the old habit, and use a purple belt obedience skill to instill the new one."
+aliases: ["/services/behavior-consult/", "/services/behavior-modification/"]
 ---
+
+## Interrupt the bad habit, instill the new one
+
+We modify a behavior in two steps. First, we **interrupt the bad habit**. Then we **instill our new habit** in its place.
+
+To do that, we need an obedience tool at a [purple belt](/belts/) level: something your dog does on cue, bulletproof in the real world, around distractions. It's what gets us through the moment the old habit wants to show up. We're probably going to use one of these:
+
+- **[Heeling](/services/heeling-white-belt-to-black-belt/).** A dog focused on you in a heel can walk past the trigger.
+- **[Staying in a position](/services/stay-white-belt-to-black-belt/).** A *down* or *sit* that holds while the trigger goes by.
+
+If your dog's tool isn't at purple belt yet, that's where we start.
 
 ## Let's look at a model of the decision-making process
 
@@ -29,7 +35,7 @@ We are walking our dog, and as our paths cross another dog, our dog sees this do
 
 In the example above, we were trying to fix the dog's emotional reaction, to calm their fear. But because our dogs don't know English, all they learned is that this response gets them what they want. Our first step is breaking this habit, which means making sure we avoid reinforcing their negative response. When they decide to bark at the approaching dog to make it go away, or to get pets from us, we do not remove the trigger from the board, and we do not give treats or pets.
 
-Instead, we want to give the dog an alternative behavior to get past the trigger. In this case, since we are walking our dog outside, it could be putting the dog in a [focused heel](/services/food-and-play-training/#heeling), or putting the dog in a down and letting the other dog walk by. When our dog starts performing the new, acceptable behavior, we can reinforce it with pets, treats, or play and create a new habit.
+Instead, we want to give the dog an alternative behavior to get past the trigger. In this case, since we are walking our dog outside, it could be putting the dog in a [focused heel](/services/heeling-white-belt-to-black-belt/), or putting the dog in a [down](/services/stay-white-belt-to-black-belt/) and letting the other dog walk by. That's our purple belt tool. When our dog starts performing the new, acceptable behavior, we can reinforce it with pets, treats, or play and create a new habit.
 
 ### Response
 
@@ -64,20 +70,19 @@ Let's expose our friends to the world and teach them how to move through it.
 You may have noticed that we need a few skills before we get started. We can't just go out and start breaking the habit on the first day. First, we need to establish some skills and tools to overcome different situations.
 
 1. First, your dog needs a working relationship with you, me, and anyone else involved. We might need to muzzle or crate train the dog before it's safe for me to work with you and your pet. I'm pretty good at reading dogs, so I can get us through this step, but it might take more than one session just to get started. If your dog is cool with you, they'll be cool with me too. If we need to start with relationship building, I'll show you how I fast-forward through all the steps above so that we can get to a workable state.
-2. Our dog needs behaviors trained with food/play. We want a trusting relationship. We want a place to bring the dog's attention, so we bring the engagement to us. This is required for getting through our dog's emotional reaction.
-3. Our dog needs behaviors trained with leash pressure. Without a proper understanding of [escape and avoidance training](/faq/escape-and-avoidance/), our dog's response will overshadow our engagement every time we cross their threshold. A "_[force-free](/faq/training-styles/)_" trainer will focus on the reaction phase of this process. That's fine, but know that it will take orders of magnitude longer, and the engagement our dogs need to keep their attention will likely be more than you want in most situations. And not all dogs are trainable this way.
+2. Our dog needs an obedience tool at purple belt: a [heel](/services/heeling-white-belt-to-black-belt/) or a [stay](/services/stay-white-belt-to-black-belt/) that holds up in the real world. It's trained with food and play, so we have a place to bring the dog's attention, and with leash pressure, so it holds when the trigger shows up.
+3. That leash pressure matters. Without a proper understanding of [escape and avoidance training](/faq/escape-and-avoidance/), our dog's response will overshadow our engagement every time we cross their threshold. A "_[force-free](/faq/training-styles/)_" trainer will focus on the reaction phase of this process. That's fine, but know that it will take orders of magnitude longer, and the engagement our dogs need to keep their attention will likely be more than you want in most situations. And not all dogs are trainable this way.
 
-## What you can expect at the consult
+## What to expect
 
-I'll judge whether your dog needs special sessions for building a working relationship with me, and I'll have you show me how you interact with your dog on a daily basis. Then I'll suggest:
+Every client starts with a free [phone consult](/book/#phone-consult). We talk through the habit, and I'll tell you which obedience tool fits your dog, and where it is on the belts. Then:
 
-- A lesson on building engagement with food/play training, followed by homework
-- A session of escape/avoidance training with leash pressure, followed by homework
-- A session on dealing with the response to the event
-- A session on dealing with the reaction
+1. **Get the tool to purple belt.** Usually that's the [Heeling](/services/heeling-white-belt-to-black-belt/) or [Stay](/services/stay-white-belt-to-black-belt/) lesson plan. If your dog's already there, we skip it.
+2. **Interrupt the bad habit.** We deal with the response at its earliest point, and put the dog into the tool.
+3. **Instill the new habit.** We reward the new behavior, and work on the reaction below your dog's threshold.
 
-That's an estimated four sessions plus homework. I want to be as transparent as possible: a behavior modification package will cost a minimum of $400 ([four sessions](/faq/pricing/) at $100), if you take on the bulk of the work through homework. You can also hire me to handle the homework for you, and the number of sessions needed to fix a behavior varies from dog to dog.
+The number of sessions needed to fix a behavior varies from dog to dog. See [pricing](/faq/pricing/).
 
 ### After the training
 
-After our dog is trained, we'll have the tools to deal with the reaction and the response. But that doesn't mean we can count on the behavior never resurfacing. If you conquered your fear of heights by desensitizing yourself to a particular situation, another situation could still bring that old fear back to the surface. So let's keep up the work. Ask me about [group classes](/services/group-lessons/), where we expand our canine companions' skills with other dogs in a safe and fun way. We work through socialization, play, and cool stuff using the [Premack principle](https://en.wikipedia.org/wiki/Premack%27s_principle). It's designed to be a fun, cheap way to engage with your dog around other people and dogs who want to do more with their fuzzy friends.
+After our dog is trained, we'll have the tools to deal with the reaction and the response. But that doesn't mean we can count on the behavior never resurfacing. If you conquered your fear of heights by desensitizing yourself to a particular situation, another situation could still bring that old fear back to the surface. So let's keep up the work. Ask me about [group classes](/group-classes/), where we expand our canine companions' skills with other dogs in a safe and fun way. We work through socialization, play, and cool stuff using the [Premack principle](https://en.wikipedia.org/wiki/Premack%27s_principle). It's designed to be a fun, cheap way to engage with your dog around other people and dogs who want to do more with their fuzzy friends.
