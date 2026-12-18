@@ -27,11 +27,11 @@ videos:
   - id: "SnMAGTHxG2Y"
     blurb: "Four sessions of force fetch, teaching a dog to handle stress."
     title: "Stress training"
-    services: ["escape-and-avoidance-training"]
+    services: ["e-collar-training"]
   - id: "cFSE0V6iDTQ"
     blurb: "Two dogs, no leashes, and a remote I never touch."
     title: "Off-leash walk by a lake"
-    services: ["e-collar-bootcamp"]
+    services: ["e-collar-training"]
 ---
 
 My dogs are my resume. Everything I teach, I train on my own dogs first. These videos show Griz, my 1 year old working line German Shepherd, along with my 11 year old husky rescue and my kids. Each one lists the service it comes from, so you can see what that training looks like before you book it.

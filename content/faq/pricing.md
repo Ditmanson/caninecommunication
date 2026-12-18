@@ -18,6 +18,7 @@ Every new client starts with a free [phone consult](/book/#phone-consult). We ta
 | [Heeling: White Belt to Black Belt](/services/heeling-white-belt-to-black-belt/) | **$300** for 5 private sessions | $30 a lesson |
 | [Tracking: White Belt to Black Belt](/services/tracking-white-belt-to-black-belt/) | **$250** for 4 private sessions | $30 a lesson |
 | [Trailing: White Belt to Black Belt](/services/trailing-white-belt-to-black-belt/) | **$250** for 4 private sessions | $30 a lesson |
+| [E-Collar Training](/services/e-collar-training/) | **$200** for 4 private sessions, plus the e-collar: $200–$433 | $30 a lesson |
 
 Every plan is built the same way: one longer first lesson, then shorter weekly lessons.
 

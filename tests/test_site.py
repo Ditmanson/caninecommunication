@@ -384,13 +384,13 @@ class Services(unittest.TestCase):
     def test_lineup_starts_with_the_consult(self):
         html = page("/services/")
         titles = re.findall(r"<strong>(.*?)</strong>", html)
-        self.assertEqual(titles, ["Private Lessons"] + list(LADDERS.values()) + ["Behavior Modification"])
+        self.assertEqual(titles, ["Private Lessons"] + list(LADDERS.values()) + ["Behavior Modification", "E-Collar Training"])
         card = text(html[html.find('class="is-first"'):])
         for fact in ("free phone consult", "$100 first lesson", "$50"):
             self.assertIn(fact, card)
 
     ARCHIVED = ("master-the-leash", "obedience-fundamentals", "fundamentals-with-kids",
-                "group-lessons", "e-collar-bootcamp", "scent-games", "managing-a-good-home",
+                "group-lessons", "scent-games", "managing-a-good-home",
                 "bulletproof-recall", "bulletproof-positions", "bulletproof-fetch")
 
     def test_old_services_are_archived(self):
@@ -658,13 +658,18 @@ class ECollars(unittest.TestCase):
         body = text(page("/faq/e-collar/"))
         self.assertNotRegex(body, r"(?i)punish|superstitio")
         self.assertIn("invisible leash", body)
-        self.assertIn("15%", body)
+        self.assertNotRegex(body, r"(?i)go up if|collar-dumb|collar-savvy")
 
-    def test_training_page_is_negative_reinforcement_only(self):
-        body = text(page("/archive/e-collar-bootcamp/"))
-        self.assertNotRegex(body, r"(?i)punish|high stimulation")
-        for expected in ("invisible leash", "negative reinforcement", "15%", "neutralization"):
+    def test_training_service_needs_a_blue_belt_recall_and_light_stims_only(self):
+        html = page("/services/e-collar-training/")
+        body = text(html)
+        self.assertIn('href="/services/recall-white-belt-to-black-belt/"', html)
+        self.assertIn("blue belt recall", body)
+        self.assertIn("rayallen.com/e-collar-technologies-titanium-wings/", html)
+        for expected in ("invisible leash", "ET-300 Mini", "EZ-900", "neutralization", "off-leash", "$200 for 4", "$433", "$30 each"):
             self.assertIn(expected, body)
+        self.assertNotRegex(body, r"(?i)collar-dumb|collar-savvy|high stimulation|go up if|\d+%")
+        self.assertIn("/services/e-collar-training/", page("/services/"))
 
 
 class GroupClasses(unittest.TestCase):

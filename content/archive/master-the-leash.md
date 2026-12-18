@@ -70,4 +70,4 @@ We can do it in as little as 1 session, with remote feedback on your homework. T
 
 ## What comes next
 
-Once your dog follows the leash, we can take it off. [E-Collar Training](/archive/e-collar-bootcamp/) builds on everything here for off-leash freedom.
+Once your dog follows the leash, we can take it off. [E-Collar Training](/services/e-collar-training/) builds on everything here for off-leash freedom.
