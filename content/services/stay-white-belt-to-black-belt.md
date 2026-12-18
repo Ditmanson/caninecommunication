@@ -175,30 +175,23 @@ Want help earning the next stripe? [Book a session](/book/).
 
 At the end of every lesson, I'll give you something to practice until you see me the next week.
 
-### ⚪ Strategy, luring, and leash yielding
+On the first lesson, you get:
 
-Our first session is the longest. Before we train, we talk:
+- **A handbook** to assist you in your training.
+- **A leash and a [prong collar](/faq/prong-collar/),** if your dog needs them.
 
-- **Your dog's drive.** What they love, what they'll work for, and what to expect from them.
-- **Your life.** Where you need these positions: the front door, the dinner table, the vet, the store.
-- **Our goal.** Which positions you want, and how sharp they should look.
-
-Then we start luring with food and play, and teach your dog to yield to the leash.
-
-### 🔵 Duration, distance, and the real world
-
-Your dog sits and downs. Now we make them hold it:
-
-- **Duration.** How long your dog holds a *sit*, *down*, or *place*.
-- **Distance.** Space between you and your dog.
-- **The real world.** A *down* at a restaurant. A *sit* while someone walks an unruly dog past. Setting the leash down at the store while you check out. A *place* while you answer the door. Leash pressure around the distractions, and a reward when their attention is on you.
-
-### 🟣 Bulletproof and snappy
-
-Each week, we evaluate how your dog is doing, then train in the most efficient way for your dog: accountability, enthusiastic rewards, new places, real distractions.
-
-Then, the step toward brown belt: finish work. We make it dynamic. Your dog drops into a position while you keep walking. They *down* while chasing a ball that's rolling the wrong way, or *sit* while you run for it. Positions out of motion take a lot of practice to get right. When it looks as good as you want it to, we take it back out into the real world. A dog who stops dead on one word is something else.
+The gear is included in the price. That's why the first lesson costs more than the rest.
 
 ## What to expect
 
-On the first lesson, I'll bring you a handbook to assist you in your training. We'll discuss how gear, such as a [prong collar](/faq/prong-collar/) or a [harness](/faq/harness/), could help us, and decide if we want to bring in additional tools.
+**Lesson 1** is the longest:
+
+- **Strategy.** Before we train, we talk about your dog's drive (what they love and what they'll work for), where you need these positions (the front door, the dinner table, the vet, the store), and which positions you want.
+- **Luring.** Your dog learns the positions with food and play.
+- **Leash yielding.** Your dog learns to follow light [leash pressure](/services/escape-and-avoidance-training/#how-i-use-pressure) into position.
+
+**Lessons 2-3: practice and progression.** Each lesson starts with an evaluation of your homework. We add **duration** (how long your dog holds a *sit*, *down*, or *place*), **distance** (space between you and your dog), and **the real world**: a *down* at a restaurant, a *sit* while an unruly dog walks past, a *place* while you answer the door. Leash pressure around the distractions, and a reward when their attention is on you. Then, the step toward brown belt: positions out of motion, while you keep walking.
+
+### Gear
+
+We'll discuss how other gear, such as a [harness](/faq/harness/), could help us, and decide if we want to bring in additional tools.

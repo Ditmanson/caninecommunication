@@ -175,26 +175,24 @@ Want help earning the next stripe? [Book a session](/book/), or come play recall
 
 At the end of every lesson, I'll give you something to practice until you see me the next week.
 
-### ⚪ Strategy, engagement, and leash work
+On the first lesson, you get:
 
-Our first session is the longest. Before we train, we talk:
+- **A handbook** to assist you in your training.
+- **A long line.** That's the leash for recall, and it's vital.
+- **A [prong collar](/faq/prong-collar/),** if your dog needs one.
 
-- **Your dog's drive.** What they love, what they'll work for, and what to expect from them.
-- **Your environment.** Where you want this recall to work: the backyard, the trail, the dog park.
-- **Our goal.** How snappy you want the recall, and what it should look like.
-
-Then we do our first training session with your dog, focusing on engagement with [food and play](/services/food-and-play-training/) and [leash work](/services/escape-and-avoidance-training/#how-i-use-pressure).
-
-### 🔵 Long line, outside
-
-We meet outside somewhere and put your dog on a long line. We start with recall games, then layer on [training under stress](/services/escape-and-avoidance-training/) or forced recalls as needed: leash pressure around distractions, and a reward when their attention is on you, not on other dogs or people. Every round of stress ends in play.
-
-### 🟣 Bulletproof and snappy
-
-Each week, we evaluate how your dog is doing, then do more recall training in the most efficient way for your dog: accountability, enthusiastic rewards, new places, real distractions. We bulletproof it for your dog and make it as snappy as you want.
-
-Then there's style, the step toward brown belt. I have tiered positions we can work through together: a front, a heel, and finishes. They take a lot of practice to get right. When it looks as good as you want it to, we take it back out into the real world. A snappy recall that looks good is something else.
+The gear is included in the price. That's why the first lesson costs more than the rest.
 
 ## What to expect
 
-On the first lesson, I'll bring you a handbook to assist you in your training. A long line is vital for recall, and I'll provide a resource for where to get one. We'll also discuss how additional gear, such as an [agitation collar](/faq/agitation-collar/), a [prong collar](/faq/prong-collar/), or a [harness](/faq/harness/), could help us, and decide if we want to bring in additional tools.
+**Lesson 1** is the longest:
+
+- **Strategy.** Before we train, we talk about your dog's drive (what they love and what they'll work for), where you want this recall to work (the backyard, the trail, the dog park), and how snappy you want it.
+- **Engagement.** Our first training session, with [food and play](/services/food-and-play-training/).
+- **Leash work.** Your dog learns to follow light [leash pressure](/services/escape-and-avoidance-training/#how-i-use-pressure).
+
+**Lessons 2-5: practice and progression.** Each lesson starts with an evaluation of your homework. We meet outside and put your dog on the long line. We start with recall games, then layer on [training under stress](/services/escape-and-avoidance-training/) or forced recalls as needed: leash pressure around distractions, and a reward when their attention is on you. Every round of stress ends in play. Week by week we add new places and real distractions, until the recall is bulletproof and as snappy as you want. Then there's style, the step toward brown belt: a front, a heel, and finishes.
+
+### Gear
+
+We'll discuss how additional gear, such as an [agitation collar](/faq/agitation-collar/) or a [harness](/faq/harness/), could help us, and decide if we want to bring in additional tools.

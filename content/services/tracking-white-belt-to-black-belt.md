@@ -140,10 +140,21 @@ Want help earning the next stripe? [Book a session](/book/).
 
 At the end of every lesson, I'll give you something to practice until you see me the next week.
 
-## What to expect
-
-Our first lesson is the longest. I'll provide:
+On the first lesson, you get:
 
 - **A long line.**
 - **A booklet.**
 - **An article.**
+
+The gear is included in the price. That's why the first lesson costs more than the rest.
+
+## What to expect
+
+**Lesson 1** is the longest:
+
+- **The gear.** Your dog gets used to the long line and the collar that mean tracking.
+- **Food on every step.** We lay short, fresh, straight tracks with food in every footstep, so your dog learns to keep their nose down.
+- **Article indication.** Your dog learns to show you when they find an article.
+- **How to lay a track.** You learn to lay one yourself, so you can practice all week.
+
+**Lessons 2-4: practice and progression.** Each lesson starts with an evaluation of your homework. We move from tracks your dog saw you lay to blind tracks, then add turns, more articles, and age, as fast as your dog is ready.

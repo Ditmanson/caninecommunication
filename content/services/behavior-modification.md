@@ -1,6 +1,6 @@
 ---
 title: "Behavior Modification"
-weight: 7
+weight: 8
 duration: "Starts with a free phone consult"
 summary: "Break a bad habit and replace it with a good habit. We interrupt the old habit, and use a purple belt obedience skill to instill the new one."
 aliases: ["/services/behavior-consult/", "/services/behavior-modification/"]

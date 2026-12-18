@@ -5,6 +5,7 @@ summary: "Heeling isn't one skill. It's engagement between you and your dog as a
 deposit: "$300"
 duration: "5 private sessions, weekly"
 ladder: true
+aliases: ["/services/heeling/"]
 ---
 
 *In martial arts, nobody hands you a belt. You earn it, one stripe at a time. A heel works the same way.*
@@ -227,10 +228,20 @@ Want help earning the next stripe? [Book a session](/book/).
 
 At the end of every lesson, I'll give you something to practice until you see me the next week.
 
-## What to expect
-
-Our first lesson is the longest. It comes with:
+On the first lesson, you get:
 
 - **A handbook** to assist you in your training.
 - **A leash.**
-- **A training collar.**
+- **A [prong collar](/faq/prong-collar/).**
+
+The gear is included in the price. That's why the first lesson costs more than the rest.
+
+## What to expect
+
+**Lesson 1** is the longest:
+
+- **Collar neutralization.** Your dog gets used to wearing the prong collar.
+- **Luring into heel.** Food and play show your dog where heel is.
+- **Positions and types of heeling.** We go over competition, casual, and center heels, and the kinds of heeling you want: casual on the trail, focused, running, riding a bike.
+
+**Lessons 2-5: practice and progression.** Each lesson starts with an evaluation of your homework. We start with heeling through [leash pressure](/services/escape-and-avoidance-training/#how-i-use-pressure), and end with heeling through luring, following [Granny's rule](/services/escape-and-avoidance-training/#why-we-layer-food-and-play-back-in): work first, then the fun part. Each week we move up the belts as fast as your dog is ready.

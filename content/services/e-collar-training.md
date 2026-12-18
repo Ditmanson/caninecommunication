@@ -1,6 +1,6 @@
 ---
 title: "E-Collar Training"
-weight: 8
+weight: 9
 requires: ["recall-white-belt-to-black-belt"]
 deposit: "$200–$433"
 duration: "4 private sessions, weekly. $200 with your own e-collar, $433 with the collar and titanium points."

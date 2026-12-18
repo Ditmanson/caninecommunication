@@ -173,38 +173,24 @@ Want help earning the next stripe? [Book a session](/book/). Or build the drive 
 
 At the end of every lesson, I'll give you something to practice until you see me the next week.
 
-### ⚪ Strategy, drive, and the hold
+On the first lesson, you get:
 
-Our first session is the longest. Before we train, we talk:
-
-- **Your dog's drive.** What they love, what they'll work for, and what to expect from them.
-- **Your environment.** Where you want to play: the backyard, the park, the lake.
-- **Our goal.** A dog who just brings it back, or one who looks like a champion doing it.
-
-Then we start building the want with food and play, and introduce the hold.
-
-### 🔵 Fix one piece
-
-Your dog brings it back, kind of. Now we **pick one piece and fix it**: too slow, drops it early, doesn't come back, or won't let go. More tug, back pressure, paying the drop, and a long line as needed. Then we take the game somewhere with other dogs and people, and pay it when their attention stays on you. Kids can join in here: fun fetch is their job.
-
-### 🟣 Reliable anywhere, then finish work
-
-Each week, we evaluate how your dog is doing, then make the fetch snappy and reliable, anywhere. Then, the step toward brown belt: finish work brings it back to a front or heel. Finish work improves the drop, but it can cost some enthusiasm on the return, so we keep the back pressure in.
-
-Then we level it up:
-
-- **Obstacles.** Over a jump, around a tree.
-- **Blind retrieves.** Your dog finds something they didn't see you throw.
-- **Scent retrieves.** Your dog stays while we hide one or more objects, then follows the scent to bring them back.
-
-When it looks as good as you want it to, we take it back out into the real world.
-
-## What to expect
-
-On the first lesson, I'll bring you a handbook to assist you in your training. Here's the gear:
-
-- **Something to chase.** A toy or food. I'll bring stuff to try, but if your dog already loves something, that might be better.
+- **A handbook** to assist you in your training.
 - **A long line for your dog,** so the game stays under control.
 - **A long line for the toy,** if your dog doesn't bring it back. Long enough to play with.
 
-I'll supply the long lines. No prong collar needed for fetch. If your dog needs more drive, we'll discuss an [agitation collar](/faq/agitation-collar/) or a [harness](/faq/harness/).
+The gear is included in the price. That's why the first lesson costs more than the rest.
+
+## What to expect
+
+**Lesson 1** is the longest:
+
+- **Strategy.** Before we train, we talk about your dog's drive (what they love and what they'll work for), where you want to play (the backyard, the park, the lake), and whether you want a dog who just brings it back or one who looks like a champion doing it.
+- **Building the want.** Chase, food, and play.
+- **The hold.** We introduce holding the toy.
+
+**Lessons 2-3: practice and progression.** Each lesson starts with an evaluation of your homework. We **pick one piece and fix it**: too slow, drops it early, doesn't come back, or won't let go. More tug, back pressure, paying the drop, and a long line as needed. Then we take the game somewhere with other dogs and people, and pay it when their attention stays on you. Kids can join in here: fun fetch is their job. Then, the step toward brown belt: finish work to a front or heel, obstacles, blind retrieves, and scent retrieves.
+
+### Gear
+
+**Something to chase.** A toy or food. I'll bring stuff to try, but if your dog already loves something, that might be better. No prong collar needed for fetch. If your dog needs more drive, we'll discuss an [agitation collar](/faq/agitation-collar/) or a [harness](/faq/harness/).

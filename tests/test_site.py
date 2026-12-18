@@ -384,12 +384,12 @@ class Services(unittest.TestCase):
     def test_lineup_starts_with_the_consult(self):
         html = page("/services/")
         titles = re.findall(r"<strong>(.*?)</strong>", html)
-        self.assertEqual(titles, ["Private Lessons"] + list(LADDERS.values()) + ["Behavior Modification", "E-Collar Training"])
+        self.assertEqual(titles, ["Private Lessons"] + list(LADDERS.values()) + ["Mastering the Leash", "Behavior Modification", "E-Collar Training"])
         card = text(html[html.find('class="is-first"'):])
         for fact in ("free phone consult", "$100 first lesson", "$50"):
             self.assertIn(fact, card)
 
-    ARCHIVED = ("master-the-leash", "obedience-fundamentals", "fundamentals-with-kids",
+    ARCHIVED = ("obedience-fundamentals", "fundamentals-with-kids",
                 "group-lessons", "scent-games", "managing-a-good-home",
                 "bulletproof-recall", "bulletproof-positions", "bulletproof-fetch")
 
@@ -424,8 +424,8 @@ class Services(unittest.TestCase):
                          ("bulletproof-positions", ladder("stay")),
                          ("bulletproof-fetch", ladder("fetch")),
                          ("behavior-consult", "/services/behavior-modification/"),
-                         ("master-the-leash", "/archive/master-the-leash/"),
-                         ("heeling", "/archive/master-the-leash/"),
+                         ("master-the-leash", "/services/mastering-the-leash/"),
+                         ("heeling", "/services/heeling-white-belt-to-black-belt/"),
                          ("fundamentals", "/archive/obedience-fundamentals/"),
                          ("training-with-kids", "/archive/fundamentals-with-kids/")]:
             with self.subTest(old=old):
@@ -471,15 +471,23 @@ class Services(unittest.TestCase):
             self.assertIn(phrase, t)
 
     def test_heeling_tracking_trailing_packages(self):
-        for skill, price, gear in (("heeling", "$300 for 5 private sessions", ("handbook", "leash", "training collar")),
+        for skill, price, gear in (("heeling", "$300 for 5 private sessions", ("handbook", "leash", "prong collar")),
                                    ("tracking", "$250 for 4 private sessions", ("long line", "booklet", "article")),
                                    ("trailing", "$250 for 4 private sessions", ("long line", "booklet", "article"))):
             with self.subTest(skill=skill):
                 t = text(page(ladder(skill)))
                 self.assertIn(price, t)
-                expect = t[t.index("Our first lesson is the longest"):]
+                package = t[t.index("The package"):t.index("What to expect")]
+                self.assertIn("On the first lesson, you get", package)
                 for item in gear:
-                    self.assertIn(item, expect)
+                    self.assertIn(item, package)
+
+    def test_every_lesson_plan_lists_first_lesson_gear_in_the_package(self):
+        for url in [ladder(s) for s in LADDERS] + ["/services/mastering-the-leash/"]:
+            with self.subTest(url=url):
+                t = text(page(url))
+                self.assertLess(t.index("The package"), t.index("On the first lesson, you get"))
+                self.assertLess(t.index("On the first lesson, you get"), t.index("What to expect"))
 
     def test_behavior_modification_uses_a_purple_belt_tool(self):
         html = page("/services/behavior-modification/")
@@ -659,6 +667,15 @@ class ECollars(unittest.TestCase):
         self.assertNotRegex(body, r"(?i)punish|superstitio")
         self.assertIn("invisible leash", body)
         self.assertNotRegex(body, r"(?i)go up if|collar-dumb|collar-savvy")
+
+    def test_mastering_the_leash_is_a_prong_collar_and_four_lessons(self):
+        html = page("/services/mastering-the-leash/")
+        body = text(html)
+        self.assertNotIn("Requires:", body)
+        self.assertIn("c-bvRYEpFLs", html)  # the prong collar video
+        for expected in ("No prerequisites", "prong collar", "$250 for 4", "A booklet", "8-12",
+                         "Leash yielding", "check if you still need me"):
+            self.assertIn(expected, body)
 
     def test_training_service_needs_a_blue_belt_recall_and_light_stims_only(self):
         html = page("/services/e-collar-training/")

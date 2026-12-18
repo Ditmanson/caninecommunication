@@ -124,10 +124,21 @@ It's practice for the day one of your kids really does wander off. Want help ear
 
 At the end of every lesson, I'll give you something to practice until you see me the next week.
 
-## What to expect
-
-Our first lesson is the longest. I'll provide:
+On the first lesson, you get:
 
 - **A long line.**
 - **A booklet.**
 - **An article.**
+
+The gear is included in the price. That's why the first lesson costs more than the rest.
+
+## What to expect
+
+**Lesson 1** is the longest:
+
+- **The gear.** Your dog gets used to the harness and long line that mean trailing.
+- **Runaways.** Your dog watches someone they love run off and hide, then goes to find them. Short, straight, fresh, and easy, with a big reward at the end.
+- **Article indication.** Your dog learns to show you when they find an article.
+- **How to lay a trail.** You learn to set up runaways yourself, so you can practice all week.
+
+**Lessons 2-4: practice and progression.** Each lesson starts with an evaluation of your homework. We move from runaways to blind starts, then add turns, age, more articles, and contamination, as fast as your dog is ready.

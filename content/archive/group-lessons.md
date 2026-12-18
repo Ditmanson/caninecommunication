@@ -1,6 +1,6 @@
 ---
 title: "Group Lessons"
-requires: ["master-the-leash"]
+requires: ["mastering-the-leash"]
 weight: 6
 rate: "$30/dog"
 duration: "Until every dog has a turn"

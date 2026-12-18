@@ -17,7 +17,7 @@ That's my six-year-old with Griz, my 1 year old working line German Shepherd. Se
 
 ## You first, then your kid
 
-Working with kids always requires that you, the adult, can do it reliably first. Whatever your kid will ask for, you learn and practice it first, whether that's in [Obedience Fundamentals](/archive/obedience-fundamentals/), [Master the Leash](/archive/master-the-leash/), or [Bulletproof Recall](/services/bulletproof-recall/).
+Working with kids always requires that you, the adult, can do it reliably first. Whatever your kid will ask for, you learn and practice it first, whether that's in [Obedience Fundamentals](/archive/obedience-fundamentals/), [Mastering the Leash](/services/mastering-the-leash/), or [Bulletproof Recall](/services/bulletproof-recall/).
 
 Your dog needs to know the behaviors before your kid asks for them. [Food and play](/services/food-and-play-training/) gives your dog the markers and commands, and makes working with people fun. [Escape and avoidance](/services/escape-and-avoidance-training/) makes those commands reliable, so they hold when a kid's timing is off or the reward is late. Then we hand the leash to your kid.
 

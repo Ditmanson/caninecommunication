@@ -11,13 +11,13 @@ aliases: ["/services/obedience-fundamentals/", "/services/fundamentals/"]
 
 Obedience Fundamentals links my core services into one complete build. Most clients don't follow it exactly. We pick the pieces your dog needs at the [consult](/book/#how-we-make-your-plan), and each piece builds on the one before it. See [Pricing](/faq/pricing/) for session costs.
 
-The goal is a purple belt dog: [positions, heel](/archive/master-the-leash/#where-your-dog-starts-and-where-we-finish), and [recall](/services/recall-white-belt-to-black-belt/) that hold up around real distractions. At the first lesson, we find your dog's belt in each, and skip what they already know.
+The goal is a purple belt dog: [positions, heel](/services/mastering-the-leash/), and [recall](/services/recall-white-belt-to-black-belt/) that hold up around real distractions. At the first lesson, we find your dog's belt in each, and skip what they already know.
 
 Every piece layers [food and play](/services/food-and-play-training/) for drive with [training under stress](/services/escape-and-avoidance-training/) for reliability.
 
 ## 1. Master the Leash (typically 4-6 sessions, ⚪ → 🟣)
 
-We build the relationship, then teach your dog to follow the leash: positions, *load* and *place*, *no*, duration, *leave it*, turning around, obstacles, and heel. Leash yielding is the foundation for everything after it. [Details &rarr;](/archive/master-the-leash/)
+We build the relationship, then teach your dog to follow the leash: positions, *load* and *place*, *no*, duration, *leave it*, turning around, obstacles, and heel. Leash yielding is the foundation for everything after it. [Details &rarr;](/services/mastering-the-leash/)
 
 ## 2. Bulletproof Recall (5 sessions, ⚪ → 🟣)
 
