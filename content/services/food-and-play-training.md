@@ -27,7 +27,7 @@ It's possible to train a dog with only food and play. I've done it, but it takes
 
 ## Where we use it
 
-We decide which stimuli you want your dog to behave around: your daily walk, guests at the door, other dogs. Then we find your dog's [threshold](/book/#how-we-make-your-plan), the point where they can still perform the behavior, and extend it until the behavior is reliable for your lifestyle.
+We decide which stimuli you want your dog to behave around: your daily walk, guests at the door, other dogs. Then we find your dog's [threshold](/book/#how-we-make-custom-plans), the point where they can still perform the behavior, and extend it until the behavior is reliable for your lifestyle.
 
 ## Reward markers
 

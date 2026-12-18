@@ -332,7 +332,7 @@ class DogRecords(unittest.TestCase):
 
 
 class Plan(unittest.TestCase):
-    ANCHOR = "/book/#how-we-make-your-plan"
+    ANCHOR = "/book/#how-we-make-custom-plans"
 
     def test_book_page_explains_the_plan(self):
         html = page("/book/")
@@ -341,7 +341,7 @@ class Plan(unittest.TestCase):
         self.assertEqual(len(re.findall(r"<li>", steps)), 5)
         t = text(html)
         self.assertLess(t.find("Where I train"), t.find("Phone Consult"))
-        self.assertLess(t.find("Phone Consult"), t.find("How we make your plan"))
+        self.assertLess(t.find("Phone Consult"), t.find("How we make custom plans"))
         self.assertNotIn("In-Home Consult", t)
         self.assertNotIn("deposit", t)
 

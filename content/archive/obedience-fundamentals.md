@@ -9,7 +9,7 @@ aliases: ["/services/obedience-fundamentals/", "/services/fundamentals/"]
 
 ---
 
-Obedience Fundamentals links my core services into one complete build. Most clients don't follow it exactly. We pick the pieces your dog needs at the [consult](/book/#how-we-make-your-plan), and each piece builds on the one before it. See [Pricing](/faq/pricing/) for session costs.
+Obedience Fundamentals links my core services into one complete build. Most clients don't follow it exactly. We pick the pieces your dog needs at the [consult](/book/#how-we-make-custom-plans), and each piece builds on the one before it. See [Pricing](/faq/pricing/) for session costs.
 
 The goal is a purple belt dog: [positions, heel](/services/mastering-the-leash/), and [recall](/services/recall-white-belt-to-black-belt/) that hold up around real distractions. At the first lesson, we find your dog's belt in each, and skip what they already know.
 

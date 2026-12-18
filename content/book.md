@@ -9,11 +9,11 @@ aliases: ["/services/in-home-consult/"]
 
 Every new client starts here, and it's free. The point is to see whether I'm a good fit as your dog trainer. We talk through what's going on with your dog, what you want out of training, and which lesson plan fits. I'll offer general advice and an estimate.
 
-Then we book your first lesson. It's the longest one: 60-90 minutes at your home, where we go over the handbook, [make your plan](#how-we-make-your-plan), and start training. See [pricing](/faq/pricing/).
+Then we book your first lesson. It's the longest one: 60-90 minutes at your home, where we go over the handbook, [make your plan](#how-we-make-custom-plans), and start training. See [pricing](/faq/pricing/).
 
 For dangerously reactive dogs, we'll discuss how many desensitization sessions are needed before training can start. I need to be able to work safely around you and your dog, so an overly reactive dog may need [Behavior Modification](/services/behavior-modification/) first.
 
-## How we make your plan
+## How we make custom plans
 
 Every plan is built around a stimulus and a threshold.
 
