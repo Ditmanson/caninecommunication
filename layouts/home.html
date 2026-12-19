@@ -27,6 +27,18 @@
 <section class="k9-section" id="how-it-works">
   <div class="container">
     <h2 class="k9-h2">How it works</h2>
+    {{- /* Click-to-play, like the resume stage: no YouTube embed until asked. */}}
+    <figure class="k9-howvid" x-data="{ playing: false }">
+      <a class="k9r-thumb" href="https://www.youtube.com/watch?v=JVEFZkgIzSw" :class="playing && 'is-playing'" @click.prevent="playing = true">
+        <img src="https://i.ytimg.com/vi/JVEFZkgIzSw/hq720.jpg" alt="Video: how dogs learn through operant conditioning" width="1280" height="720" loading="lazy">
+        <span class="k9r-play" aria-hidden="true">{{ partial "resume-icon.html" "play" }}</span>
+        <span class="is-sr-only">Play video</span>
+        <template x-if="playing">
+          <iframe src="https://www.youtube-nocookie.com/embed/JVEFZkgIzSw?autoplay=1&rel=0" title="Operant conditioning" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        </template>
+      </a>
+      <figcaption><strong>Operant conditioning</strong>The four ways dogs learn, and how I use them.</figcaption>
+    </figure>
     <ol class="k9-sessions">
       <li><a href="{{ "/book/#phone-consult" | relURL }}">
         <span class="k9-num">1</span>

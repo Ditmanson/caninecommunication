@@ -14,10 +14,14 @@ from html import unescape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
+# Builds as of a fixed day, so date-gated pages (class sign-up forms) test the same every day.
+CLOCK = "2026-12-17T12:00:00-07:00"
+
+
 def setUpModule():
     global PUBLIC
     PUBLIC = tempfile.mkdtemp(prefix="k9-site-")
-    subprocess.run(["hugo", "--quiet", "-d", PUBLIC], cwd=ROOT, check=True)
+    subprocess.run(["hugo", "--quiet", "--clock", CLOCK, "-d", PUBLIC], cwd=ROOT, check=True)
 
 
 def tearDownModule():
@@ -378,6 +382,16 @@ LADDERS = {"recall": "Recall: White Belt to Black Belt",
 
 def ladder(skill):
     return f"/services/{skill}-white-belt-to-black-belt/"
+
+
+class HowItWorksVideo(unittest.TestCase):
+    def test_operant_conditioning_video_is_click_to_play_under_how_it_works(self):
+        html = page("/")
+        how = html[html.find('id="how-it-works"'):html.find('class="k9-sessions"')]
+        self.assertIn("youtube.com/watch?v=JVEFZkgIzSw", how)
+        self.assertIn("i.ytimg.com/vi/JVEFZkgIzSw/", how)
+        self.assertEqual(how.count("<iframe"), 1)
+        self.assertLess(how.find('<template x-if="playing">'), how.find("<iframe"))  # loads only on click
 
 
 class Services(unittest.TestCase):

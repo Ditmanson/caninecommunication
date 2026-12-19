@@ -360,6 +360,31 @@ h1, h2, h3, h4, h5, h6,
   color: var(--k9-mauve);
 }
 
+// "How it works" video: the resume stage's click-to-play thumbnail, as wide as
+// the steps below it. The play drop sits centered, clear of the webcam inset.
+.k9-howvid { margin: 2rem 0 0; }
+.k9-howvid .k9r-thumb { box-shadow: 0 1.25rem 2.5rem -1.25rem hsla(0, 0%, 0%, 0.45); }
+.k9-howvid .k9r-play {
+  width: 5rem;
+  height: 5rem;
+  left: 50%;
+  top: 50%;
+  bottom: auto;
+  transform: translate(-50%, -50%);
+}
+.k9-howvid figcaption {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  color: var(--bulma-text-weak);
+}
+.k9-howvid figcaption strong {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--bulma-text-strong);
+  margin-right: 0.6rem;
+}
+
 // Services as a rate card
 .k9-ratecard {
   list-style: none;
