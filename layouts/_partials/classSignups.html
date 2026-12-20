@@ -1,7 +1,7 @@
 {{- /* Group class sign-ups: who's coming, and the form to join. Same model as griz.sh
        Comments (../k9-blog/docs/comments.md): the same AppSync API and table, keyed by
        this page's path, with Turnstile on every post. A sign-up is a Comment:
-       name = "Handler & Dog", comment = "<Behavior>: <Belt> belt · <Reactivity>".
+       name = "Handler & Dog", comment = "<Behavior>: <Belt> belt · <Reactivity>[ · <optional note>]".
        The form only shows until the class day (as of the last build). */ -}}
 {{- $behavior := .Params.behavior | default "" -}}
 {{- $label := cond (ne $behavior "") (printf "%s belt" (title $behavior)) "Belt" -}}
@@ -65,7 +65,8 @@ function buildSignupVals() {
             input: {
                 id: crypto.randomUUID(),
                 name: v("signupHandler") + " & " + v("signupDog"),
-                comment: {{ $label }} + ": " + v("signupBelt") + " · " + v("signupReactivity"),
+                comment: {{ $label }} + ": " + v("signupBelt") + " · " + v("signupReactivity")
+                    + (v("signupNote") ? " · " + v("signupNote") : ""),
                 url: {{ site.BaseURL }},
                 postSlug: window.location.pathname,
                 approved: true,
@@ -120,7 +121,9 @@ document.addEventListener('alpine:init', function () {
 </script>
 <div class="k9-comment-form" x-data="signupForm" x-on:htmx:after-request.window="handleAfterRequest($event)">
     <h3 class="title is-5">Sign up</h3>
-    <p class="mb-4">So I know who to expect, and where everyone is at.</p>
+    <p class="mb-4">So I know who to expect, and where everyone is at.
+      Signing up less than 24 hours before class? Please also text me at
+      <a href="tel:{{ site.Params.phoneTel }}">{{ site.Params.phone }}</a>.</p>
     <form
         id="signupForm"
         hx-post="{{ site.Params.signupsURL }}"
@@ -176,6 +179,11 @@ document.addEventListener('alpine:init', function () {
                 </select>
             </div></div>
         </div>
+        </div>
+
+        <div class="field">
+            <label class="label" for="signupNote">Comment <span class="has-text-weight-normal">(optional)</span></label>
+            <div class="control"><textarea class="textarea" id="signupNote" rows="2" maxlength="200"></textarea></div>
         </div>
 
         <div class="field">
