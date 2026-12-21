@@ -7,7 +7,7 @@ aliases: ["/services/verbal-commands/", "/services/chill-training/"]
 summary: "Teach your dog to handle stress and expectations, and bulletproof behaviors in highly stimulating environments competing for your dog's attention."
 ---
 
-Escape and avoidance training covers the other two corners of [operant conditioning](https://www.khanacademy.org/test-prep/mcat/behavior/learning-slug/v/operant-conditioning-positive-and-negative-reinforcement-and-punishment): [negative reinforcement](https://en.wikipedia.org/wiki/Reinforcement#Negative_reinforcement) and [positive punishment](https://en.wikipedia.org/wiki/Punishment_(psychology)#Positive). Sometimes called Traditional dog training, this is where we tell a dog to do something and enforce the rules with some sort of pressure. The pressure I use most is leash pressure with a [pinch collar](/faq/prong-collar/).
+Escape and avoidance training covers the other two corners of [operant conditioning](https://www.youtube.com/watch?v=JVEFZkgIzSw): [negative reinforcement](https://en.wikipedia.org/wiki/Reinforcement#Negative_reinforcement) and [positive punishment](https://en.wikipedia.org/wiki/Punishment_(psychology)#Positive). Sometimes called Traditional dog training, this is where we tell a dog to do something and enforce the rules with some sort of pressure. The pressure I use most is leash pressure with a [pinch collar](/faq/prong-collar/).
 
 {{< quadrant focus="trad" >}}
 
@@ -17,8 +17,8 @@ It's important to point out that new escape and avoidance training is highly str
 
 ## Why we use it
 
-- **It teaches dogs to handle stress.** Stress is part of life. A dog who has practiced working through a little of it copes far better with the rest.
-- **It interrupts a habit.** We stop what your dog is doing, show them a new path to choose, and give them agency over the outcomes in their life.
+- **It teaches dogs to handle stress.** [Stress is part of life.](https://www.youtube.com/watch?v=qUJsWjfZWYE) A dog who has practiced working through a little of it copes far better with the rest.
+- **It interrupts a habit.** We [break the old habit](https://www.youtube.com/watch?v=bg0ODmwBcLA): we stop what your dog is doing, show them a new path to choose, and give them agency over the outcomes in their life.
 - **It's the stronger motivator.** For most dogs and most behaviors, working toward a goal doesn't motivate as powerfully as escaping and avoiding a threat. That's true of most people, too.
 - **It becomes rewarding.** New escape and avoidance training comes with a cortisol dump. After proper [habituation](https://en.wikipedia.org/wiki/Habituation), your dog's brain uses dopamine to reward them for avoiding the stress instead. [Here's why.](#why-it-becomes-rewarding)
 

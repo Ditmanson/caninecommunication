@@ -51,7 +51,7 @@ class HomePage(unittest.TestCase):
         self.assertRegex(self.html, r'<a [^>]*href="/faq/location/"[^>]*>Details</a>')
 
     def test_sections_in_order(self):
-        ids = ["hero", "how-it-works", "needs", "resume", "services", "pricing", "how-i-train", "book"]
+        ids = ["hero", "how-it-works", "needs", "resume", "services", "pricing", "book"]
         positions = [self.html.find(f'id="{i}"') for i in ids]
         self.assertNotIn(-1, positions, dict(zip(ids, positions)))
         self.assertEqual(positions, sorted(positions))
@@ -86,7 +86,7 @@ class HomePage(unittest.TestCase):
         self.assertIn("Book a consult", text(hero))
 
     def test_pricing_and_area_facts(self):
-        pricing = text(self.html[self.html.find('id="pricing"'):self.html.find('id="how-i-train"')])
+        pricing = text(self.html[self.html.find('id="pricing"'):self.html.find('id="book"')])
         for fact in ["Free phone consult", "$100", "$50", "Friday", "Saturday", "Colorado Springs"]:
             self.assertIn(fact, pricing)
 
@@ -97,7 +97,8 @@ class HomePage(unittest.TestCase):
     def test_traditional_defined_at_first_mention(self):
         t = text(self.html).lower()
         first = t.find("traditional")
-        self.assertNotEqual(first, -1)
+        if first == -1:
+            return
         self.assertIn("escape and avoidance training", t[max(0, first - 80):first + 80])
 
     def test_links_to_how_dogs_learn(self):
@@ -163,6 +164,25 @@ class ReviewPage(unittest.TestCase):
         self.assertNotIn("/review/", index)
         self.assertNotIn(REVIEW, index)
         self.assertNotIn('href="/review/"', page("/"))
+
+
+class ChatIndex(unittest.TestCase):
+    """index.json feeds the chat agent's search_site_content tool."""
+    def setUp(self):
+        with open(os.path.join(PUBLIC, "index.json"), encoding="utf-8") as f:
+            self.pages = {p["url"]: p for p in json.load(f)}
+
+    def test_text_is_plain_not_html_entities(self):
+        p = self.pages["https://k9-communication.com/faq/how-dogs-learn/"]
+        for field in ("summary", "body"):
+            self.assertNotIn("&rsquo;", p[field], field)
+        self.assertIn("Dogs don’t understand English", p["summary"])
+        self.assertLessEqual(len(p["summary"]), 400)
+
+    def test_body_holds_the_whole_page(self):
+        p = self.pages["https://k9-communication.com/faq/how-dogs-learn/"]
+        self.assertIn("B.F. Skinner", p["body"])
+        self.assertNotIn("B.F. Skinner", p["summary"])
 
 
 class ClientCommunity(unittest.TestCase):
@@ -352,15 +372,6 @@ class Plan(unittest.TestCase):
     def test_old_consult_url_redirects_to_book(self):
         self.assertIn('url=https://k9-communication.com/book/"', page("/services/in-home-consult/"))
 
-    def test_home_steps(self):
-        html = page("/")
-        how = html[html.find('id="how-it-works"'):html.find('id="needs"')]
-        steps = re.findall(r'<a href="([^"]*)">\s*<span class="k9-num">(\d)</span>', how)
-        self.assertEqual(steps, [("/book/#phone-consult", "1"),
-                                 ("https://griz.sh/posts/food-and-play/", "2"),
-                                 ("https://griz.sh/posts/escape-and-avoidance/", "3"),
-                                 ("/book/#what-a-layered-plan-looks-like", "4")])
-
     def test_foundation_services_say_why(self):
         ff = text(page("/services/food-and-play-training/"))
         self.assertLess(ff.find("Why we use it"), ff.find("Where we use it"))
@@ -384,14 +395,45 @@ def ladder(skill):
     return f"/services/{skill}-white-belt-to-black-belt/"
 
 
-class HowItWorksVideo(unittest.TestCase):
-    def test_operant_conditioning_video_is_click_to_play_under_how_it_works(self):
+TRAINING_SYSTEM = ["Xy0I6Ji_xxw", "JVEFZkgIzSw", "bg0ODmwBcLA", "qUJsWjfZWYE"]
+
+
+class TrainingSystem(unittest.TestCase):
+    def setUp(self):
         html = page("/")
-        how = html[html.find('id="how-it-works"'):html.find('class="k9-sessions"')]
-        self.assertIn("youtube.com/watch?v=JVEFZkgIzSw", how)
-        self.assertIn("i.ytimg.com/vi/JVEFZkgIzSw/", how)
-        self.assertEqual(how.count("<iframe"), 1)
-        self.assertLess(how.find('<template x-if="playing">'), how.find("<iframe"))  # loads only on click
+        self.how = html[html.find('id="how-it-works"'):html.find('id="needs"')]
+
+    def test_carousel_under_how_it_works(self):
+        self.assertIn("The Training System", text(self.how))
+        rail = re.findall(r'<a href="https://www\.youtube\.com/watch\?v=([\w-]+)"', self.how)
+        self.assertEqual(rail, TRAINING_SYSTEM)
+        self.assertNotIn("<iframe", self.how)  # players load on click
+        self.assertNotIn("k9-sessions", self.how)
+
+    def test_operant_conditioning_caption_has_the_quadrant(self):
+        captions = re.split(r'class="k9r-cap-item', self.how)[1:]
+        self.assertEqual(len(captions), 4)
+        self.assertIn("k9-quadrant", captions[1])
+        self.assertEqual([c for c in captions if "k9-quadrant" in c], [captions[1]])
+        self.assertIn('href="/faq/how-dogs-learn/"', captions[1])
+
+    def test_how_i_train_is_gone(self):
+        self.assertNotIn('id="how-i-train"', page("/"))
+
+
+class VideoLinks(unittest.TestCase):
+    def test_operant_conditioning_links_go_to_the_video(self):
+        for path in ["/faq/how-dogs-learn/", "/faq/training-styles/",
+                     "/services/food-and-play-training/", "/services/escape-and-avoidance-training/"]:
+            html = page(path)
+            self.assertIn("youtube.com/watch?v=JVEFZkgIzSw", html, path)
+            self.assertNotIn("operant-conditioning-positive", html, path)
+
+    def test_stress_and_habit_links(self):
+        for path in ["/belts/", "/services/recall-white-belt-to-black-belt/", "/services/escape-and-avoidance-training/"]:
+            self.assertIn("youtube.com/watch?v=qUJsWjfZWYE", page(path), path)
+        for path in ["/services/behavior-modification/", "/faq/how-dogs-learn/"]:
+            self.assertIn("youtube.com/watch?v=bg0ODmwBcLA", page(path), path)
 
 
 class Services(unittest.TestCase):

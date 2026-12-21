@@ -8,7 +8,7 @@ aliases: ["/services/behavior-consult/", "/services/behavior-modification/"]
 
 ## Interrupt the bad habit, instill the new one
 
-We modify a behavior in two steps. First, we **interrupt the bad habit**. Then we **instill our new habit** in its place.
+We modify a behavior in two steps. First, we **interrupt the bad habit**. Then we **instill our new habit** in its place. [Watch how habits form, and how we break them.](https://www.youtube.com/watch?v=bg0ODmwBcLA)
 
 To do that, we need an obedience tool at a [purple belt](/belts/) level: something your dog does on cue, bulletproof in the real world, around distractions. It's what gets us through the moment the old habit wants to show up. We're probably going to use one of these:
 

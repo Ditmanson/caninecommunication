@@ -1,0 +1,18 @@
+{{- /* Home page "The Training System" carousel, under How it works. Videos
+     come from the home page's front matter (content/_index.md); video 2
+     shows the operant conditioning quadrant beside its blurb. */ -}}
+{{- $videos := slice -}}
+{{- range .Params.trainingSystem -}}
+  {{- $v := dict "id" .id "title" .title "blurb" .blurb "links" .links -}}
+  {{- if .quadrant -}}
+    {{- $v = merge $v (dict "extra" (partial "quadrant.html" (dict "focus" ""))) -}}
+  {{- end -}}
+  {{- $videos = $videos | append $v -}}
+{{- end -}}
+{{ partial "video-stage.html" (dict
+  "page" .
+  "videos" $videos
+  "heading" "The Training System"
+  "headingTag" "h3"
+  "wide" true
+) }}

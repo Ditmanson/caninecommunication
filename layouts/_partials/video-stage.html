@@ -1,0 +1,87 @@
+{{- /* A video carousel: one stage player plus a thumbnail rail. Used by the home
+     page's "My dogs are my resume" and "The Training System".
+     Pass (dict "page" . "videos" $videos "heading" "..." "intro" "..."
+     "headingTag" "h2" "wide" false "more" (dict "text" "..." "url" "...")).
+     Each video: id, title, blurb (Markdown), links (title/url dicts), and an
+     optional extra (HTML shown beside the blurb, wide layout only).
+     Without JS every thumbnail is a plain link to YouTube and only the first
+     caption shows; with it, the player loads on click, so the page ships no
+     YouTube embeds up front. */ -}}
+{{- $videos := .videos -}}
+{{- $first := index $videos 0 -}}
+{{- $tag := .headingTag | default "h2" -}}
+{{- $ids := slice -}}
+{{- range $videos }}{{ $ids = $ids | append (dict "id" .id "title" .title) }}{{ end -}}
+<div class="k9r{{ if .wide }} k9r-wide{{ end }}" x-data="k9Stage({{ $ids | jsonify }})">
+  {{ printf "<%s class=%q>%s</%s>" $tag "k9-h2" .heading $tag | safeHTML }}
+  {{- with .intro }}
+  <p class="k9-body">{{ . }}</p>
+  {{- end }}
+  <div class="k9r-stage-grid mt-5">
+    <a class="k9r-thumb" x-ref="frame" href="https://www.youtube.com/watch?v={{ $first.id }}" :href="'https://www.youtube.com/watch?v=' + v.id" @click.prevent="play()">
+      <img src="https://i.ytimg.com/vi/{{ $first.id }}/hq720.jpg" :src="'https://i.ytimg.com/vi/' + v.id + '/hq720.jpg'" alt="Dog training video: {{ $first.title }}" :alt="'Dog training video: ' + v.title" width="1280" height="720">
+      <span class="k9r-play" aria-hidden="true">{{ partial "resume-icon.html" "play" }}</span>
+      <span class="is-sr-only">Play video</span>
+    </a>
+    <div class="k9r-cap" aria-live="polite">
+      {{- range $n, $v := $videos }}
+      <div class="k9r-cap-item{{ with $v.extra }} has-extra{{ end }}" x-show="i === {{ $n }}"{{ if $n }} style="display: none"{{ end }}>
+        <div>
+          <p class="k9r-count">{{ add $n 1 }} of {{ len $videos }}</p>
+          <h3 class="k9r-title is-big">{{ $v.title }}</h3>
+          <div class="k9r-blurb">{{ $v.blurb | markdownify }}</div>
+          {{- with $v.links }}
+          <p class="k9r-svc">
+            {{- range $k, $l := . }}{{ if $k }}, {{ end }}<a class="k9-textlink" href="{{ $l.url }}">{{ $l.title }}</a>{{ end -}}
+          </p>
+          {{- end }}
+        </div>
+        {{- with $v.extra }}
+        <div class="k9r-extra">{{ . }}</div>
+        {{- end }}
+      </div>
+      {{- end }}
+      <div class="k9r-nav mt-4">
+        <button type="button" class="k9r-arrow" aria-label="Previous video" @click="pick((i + videos.length - 1) % videos.length)">{{ partial "resume-icon.html" "prev" }}</button>
+        <button type="button" class="k9r-arrow" aria-label="Next video" @click="pick((i + 1) % videos.length)">{{ partial "resume-icon.html" "next" }}</button>
+      </div>
+    </div>
+  </div>
+  <ul class="k9r-rail">
+    {{ range $n, $v := $videos }}
+    <li>
+      <a href="https://www.youtube.com/watch?v={{ $v.id }}" :class="i === {{ $n }} && 'is-on'" :aria-current="i === {{ $n }} ? 'true' : null" @click.prevent="pick({{ $n }})">
+        <img src="https://i.ytimg.com/vi/{{ $v.id }}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <span>{{ $v.title }}</span>
+      </a>
+    </li>
+    {{ end }}
+  </ul>
+  {{- with .more }}
+  <p class="mt-4"><a class="k9-textlink" href="{{ .url | relURL }}">{{ .text }}</a></p>
+  {{- end }}
+</div>
+{{- if not (.page.Store.Get "k9Stage") }}
+{{- .page.Store.Set "k9Stage" true }}
+<script>
+document.addEventListener('alpine:init', () => {
+  Alpine.data('k9Stage', (videos) => ({
+    videos, i: 0,
+    get v() { return this.videos[this.i]; },
+    play() {
+      const stage = this.$refs.frame;
+      stage.querySelector('iframe')?.remove();
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${this.v.id}?autoplay=1&rel=0`;
+      f.title = this.v.title;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      stage.classList.add('is-playing');
+      stage.append(f);
+    },
+    // Picking a video from the rail or the arrows plays it.
+    pick(n) { this.i = n; this.play(); },
+  }));
+});
+</script>
+{{- end }}

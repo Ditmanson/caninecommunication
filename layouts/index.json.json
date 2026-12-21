@@ -8,15 +8,21 @@
        truncate HTML-escapes its output (so an apostrophe rendered by
        Hugo's smart typography as &rsquo; becomes &amp;rsquo;) - same
        gotcha griz.sh's own index.json.json documents. htmlUnescape
-       after truncate undoes it. */ -}}
+       after truncate undoes it. .Plain itself still carries entities, so
+       body is unescaped first.
+
+       body is the whole page, searched by the agent but never sent to the
+       model; summary (400 characters) is the excerpt it gets back. */ -}}
 {{- $pages := slice -}}
 {{- range .Site.RegularPages -}}
   {{- if not (or .Params.placeholder .Params.unlisted) -}}
+    {{- $body := .Plain | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
     {{- $pages = $pages | append (dict
         "title" .Title
         "url" .Permalink
         "tags" .Params.tags
-        "summary" (.Plain | truncate 400 | htmlUnescape)
+        "summary" ($body | truncate 400 | htmlUnescape)
+        "body" $body
     ) -}}
   {{- end -}}
 {{- end -}}

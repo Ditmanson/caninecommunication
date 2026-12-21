@@ -173,6 +173,8 @@ SYSTEM_PROMPT_INSTRUCTIONS = (
     "approach, the owner's dogs' training records, the blog), use search_site_content. "
     "It searches this site and the blog. Link this site for services, prices, and "
     "policies, and the blog for the owner's stories, gear, and what their dogs eat. "
+    "Blog posts are the owner's own writing, so use them for training-approach "
+    "questions too, and link the post when it goes deeper than this site. "
     "For anything else not covered by a page, try "
     "search_custom_responses.\n"
     "- Keep answers short: two to four sentences.\n"
@@ -477,19 +479,22 @@ def _execute_tool(name, tool_input):
 
 
 def _search_index(index, query, url_field="url", limit=MAX_TOOL_RESULT_ITEMS):
-    query_lower = query.lower().strip()
-    if not query_lower:
+    words = query.lower().split()
+    if not words:
         return []
-    matches = [p for p in index if query_lower in _page_haystack(p)]
+    matches = [p for p in index if all(w in _page_haystack(p) for w in words)]
     return [_page_result(p, url_field) for p in matches[:limit]]
 
 
 def _page_haystack(page):
+    # The blog's full post body is searched, but only its summary goes back
+    # to the model (_page_result), so a match costs no extra tokens.
     return " ".join(
         [
             page.get("title") or "",
             " ".join(page.get("tags") or []),
-            page.get("summary") or page.get("body") or "",
+            page.get("summary") or "",
+            page.get("body") or "",
         ]
     ).lower()
 

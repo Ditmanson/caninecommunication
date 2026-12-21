@@ -31,7 +31,7 @@ A **stimulus** is whatever your dog struggles to behave around. It can be a plac
 
 ### What a layered plan looks like
 
-A layered plan typically goes like this:
+A layered plan typically goes like this (or [watch the whole training system](https://www.youtube.com/watch?v=Xy0I6Ji_xxw)):
 
 1. **Food and play first.** We teach the behavior somewhere quiet, well inside your dog's threshold. This [takes the novelty out](/services/food-and-play-training/#why-we-use-it) of the behavior without stress.
 2. **Then escape and avoidance.** We make the behavior reliable, so it holds [even when something more exciting than you shows up](/services/escape-and-avoidance-training/#why-we-use-it).

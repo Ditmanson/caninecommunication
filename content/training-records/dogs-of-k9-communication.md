@@ -88,7 +88,7 @@ Griz at 1 year old, trailing her kid through the woods. This shows she could fin
 
 {{< youtube SnMAGTHxG2Y >}}
 
-Four sessions of force fetch, start to finish. Griz learns to *escape* pressure by taking the object, then to *avoid* it by taking the object right away. She has learned this way before, so she picks it up fast. The point isn't the fetch. It's teaching a dog to handle stress and to listen when told, even when there's no reward on the table.
+Four sessions of force fetch, start to finish. Griz learns to *escape* pressure by taking the object, then to *avoid* it by taking the object right away. She has learned this way before, so she picks it up fast. The point isn't the fetch. It's [teaching a dog to handle stress](https://www.youtube.com/watch?v=qUJsWjfZWYE) and to listen when told, even when there's no reward on the table.
 
 **Service:** [Escape and Avoidance Training](/services/escape-and-avoidance-training/). See [how I use pressure](/services/escape-and-avoidance-training/#how-i-use-pressure) for the rules that keep it safe.
 

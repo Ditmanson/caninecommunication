@@ -7,7 +7,7 @@ aliases: ["/services/verbal-markers/"]
 summary: "How I use food and play to build drive, engagement, and a relationship your dog loves working in."
 ---
 
-Food and play training covers two corners of [operant conditioning](https://www.khanacademy.org/test-prep/mcat/behavior/learning-slug/v/operant-conditioning-positive-and-negative-reinforcement-and-punishment). We reinforce behaviors by paying the dog with food or play, and we punish behaviors by taking away something the dog wants. If I'm using food to train a sit and the dog downs, they get the *uh-uhhh* and I withhold the food. It works best when a behavior is first being learned, before we start variable reinforcement schedules.
+Food and play training covers two corners of [operant conditioning](https://www.youtube.com/watch?v=JVEFZkgIzSw). We reinforce behaviors by paying the dog with food or play, and we punish behaviors by taking away something the dog wants. If I'm using food to train a sit and the dog downs, they get the *uh-uhhh* and I withhold the food. It works best when a behavior is first being learned, before we start variable reinforcement schedules.
 
 {{< quadrant focus="ff" >}}
 

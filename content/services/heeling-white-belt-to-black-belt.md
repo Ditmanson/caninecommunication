@@ -24,7 +24,7 @@ And it's fun, not hard work. You can do it room to room, before dinner, almost a
 
 ## How a dog moves up
 
-- **⚪ to 🔵:** Luring and reward training first. Then we train under stress: leash pressure, then a reward, so the dog learns to deal with stress by doing something goal oriented.
+- **⚪ to 🔵:** Luring and reward training first. Then we [train under stress](https://www.youtube.com/watch?v=qUJsWjfZWYE): leash pressure, then a reward, so the dog learns to deal with stress by doing something goal oriented.
 - **🔵 to 🟣:** Out into the world. Leash pressure around distractions, and a reward when their attention is where we want it, not on the environment, other dogs, or people.
 - **🟣 to 🟤:** Finish work. When it looks as good as we want it to, we take it back out into the real world.
 - **🟤 to ⚫:** Find a trial, review the criteria it asks for, and train for that.

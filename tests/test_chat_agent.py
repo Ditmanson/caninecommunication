@@ -59,6 +59,23 @@ class BlogIndex(unittest.TestCase):
         self.assertEqual(len(urls), 6)
         self.assertNotIn("long long", json.dumps(results))
 
+    def test_search_reaches_blog_post_bodies(self):
+        post = {"title": "Escape and avoidance", "url": "https://griz.sh/posts/ea/", "tags": [],
+                "summary": "Teaching dogs to handle stress.", "body": "The Premack principle, or Granny's rule."}
+        with fake_web({self.site_url: [], self.blog_url: [post]}):
+            results = self.agent._execute_tool("search_site_content", {"query": "premack"})
+        self.assertEqual([r["url"] for r in results], ["https://griz.sh/posts/ea/"])
+        self.assertEqual(results[0]["excerpt"], "Teaching dogs to handle stress.")
+
+    def test_search_matches_every_word_in_any_order(self):
+        post = {"title": "Dinner with Griz", "url": "https://griz.sh/posts/dinner/", "tags": ["diet"],
+                "summary": "What my dogs eat.", "body": "Raw food, mostly."}
+        with fake_web({self.site_url: [], self.blog_url: [post]}):
+            hit = self.agent._execute_tool("search_site_content", {"query": "griz raw diet"})
+            miss = self.agent._execute_tool("search_site_content", {"query": "griz kibble"})
+        self.assertEqual(len(hit), 1)
+        self.assertEqual(miss, [])
+
     def test_survives_blog_being_down(self):
         with fake_web({self.site_url: SITE, self.blog_url: OSError("down")}):
             self.assertIn("https://k9-communication.com/1/", self.agent._build_system_prompt())
