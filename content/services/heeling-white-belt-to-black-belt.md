@@ -1,5 +1,6 @@
 ---
 title: "Heeling: White Belt to Black Belt"
+seoTitle: "Heel and Loose Leash Training in Colorado Springs"
 weight: 4
 summary: "Heeling isn't one skill. It's engagement between you and your dog as a single unit: casual, focused, running, riding a bike."
 deposit: "$300"

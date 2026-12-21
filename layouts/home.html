@@ -6,8 +6,8 @@
     <circle cx="400" cy="400" r="60"/><circle cx="400" cy="400" r="130"/><circle cx="400" cy="400" r="210"/><circle cx="400" cy="400" r="300"/><circle cx="400" cy="400" r="395"/>
   </svg>
   <div class="container">
-    <p class="k9-kicker">In-home dog training in Colorado Springs, CO</p>
-    <h1 class="k9-display k9-display-xl">Dog. Man&rsquo;s Best Friend.</h1>
+    {{- /* The kicker sits inside the h1 so the heading names the service and the city. */}}
+    <h1 class="k9-display k9-display-xl"><span class="k9-kicker">In-home dog training in Colorado Springs, CO</span> Dog. Man&rsquo;s Best Friend.</h1>
     <div class="columns is-variable is-8">
       <div class="column is-7">
         <div class="k9-pitch">{{ partial "pitch.html" . }}</div>

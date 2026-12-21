@@ -4,7 +4,7 @@
   {{ if .IsHome }}
     {{ site.Params.homeTitle }} | {{ .Site.Title }}
   {{ else }}
-    {{ .Title }} | {{ .Site.Title }}
+    {{ .Params.seoTitle | default .Title }} | {{ .Site.Title }}
   {{ end }}
 </title>
 
@@ -28,6 +28,7 @@
 <meta property="og:image" content="{{ "/images/logo.png" | absURL }}">
 
 {{ if .IsHome }}{{ partial "localBusiness.html" . }}{{ end }}
+{{ if and (eq .Section "services") .IsPage }}{{ partial "serviceSchema.html" . }}{{ end }}
 
 {{ $sassOpts := dict "transpiler" "dartsass" "outputStyle" "compressed" "includePaths" (slice "node_modules") }}
 {{ $style := resources.Get "sass/main.scss" | css.Sass $sassOpts | resources.Fingerprint }}

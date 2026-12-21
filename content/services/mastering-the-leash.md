@@ -1,5 +1,6 @@
 ---
 title: "Mastering the Leash"
+seoTitle: "Leash Training for Dogs in Colorado Springs"
 weight: 7
 deposit: "$250"
 duration: "4 private sessions, weekly"

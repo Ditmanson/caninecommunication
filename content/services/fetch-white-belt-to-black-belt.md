@@ -1,5 +1,6 @@
 ---
 title: "Fetch: White Belt to Black Belt"
+seoTitle: "Dog Fetch Training in Colorado Springs"
 weight: 3
 summary: "The game that makes everything else easier. We build the want, the return, and the drop, then make it fast, good looking, and reliable."
 ladder: true

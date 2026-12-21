@@ -109,8 +109,8 @@ MAX_BLOG_RESULT_ITEMS = 3
 # the site index gives the agent page titles, but excerpts are short and the
 # model tends to answer "see the Book page" without the specifics.
 BUSINESS_FACTS = (
-    "- Training is in-home. Hours: Monday-Thursday 7-8am and 3:30-5:30pm, "
-    "Friday-Saturday 7am-5:30pm.\n"
+    "- Training is in-home. Hours: Monday-Thursday 4-7pm, Friday-Saturday "
+    "7am-7pm, and Sunday noon-5pm.\n"
     "- Every new client starts with a free phone consult: check fit, get "
     "general advice and an estimate, and pick a lesson plan. Ask for it when "
     "you text, call, or email. There is no in-person consult and no deposit.\n"
@@ -134,8 +134,8 @@ BUSINESS_FACTS = (
     "lesson after is $50 and includes evaluation, the lesson, and homework. After "
     "a full plan, more private lessons on that behavior are $30 each. Group "
     "Lessons are $30 per dog.\n"
-    "- Service area: Colorado Springs, Fountain, Pueblo, Hanover, Woodland "
-    "Park, Falcon, Ellicott, Yoder, Calhan, and surrounding areas.\n"
+    "- Service area: Colorado Springs, Fountain, Pueblo, Falcon, Peyton, "
+    "Ellicott, and surrounding areas.\n"
     "- To book: text or call 406-533-5127, or email training@k9-communication.com. "
     "The trainer confirms a time directly; there is no online booking.\n"
     "- Rescheduling: email training@k9-communication.com or reply to the "

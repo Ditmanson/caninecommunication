@@ -1,5 +1,6 @@
 ---
 title: "Stay in Sit, Down, Stand, and Place: White Belt to Black Belt"
+seoTitle: "Stay and Place Training for Dogs in Colorado Springs"
 weight: 2
 summary: "A sit or down that holds is how you keep your dog safe when the door opens, a ball rolls toward the road, or an unruly dog walks by."
 ladder: true

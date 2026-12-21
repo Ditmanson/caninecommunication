@@ -1,5 +1,6 @@
 ---
 title: "Recall: White Belt to Black Belt"
+seoTitle: "Dog Recall Training in Colorado Springs"
 weight: 1
 summary: "Recall is the most important skill a dog needs. It's the one that can save their life."
 ladder: true

@@ -51,7 +51,7 @@ _Avoid_: Trigger (reserved for the Behavior Modification decision-making process
 **Returning client** — Someone who has completed a first lesson and can book any service whose requirements they meet.
 _Avoid_: Member, existing customer
 
-**Service area** — Colorado Springs, Fountain, Pueblo, Hanover, Woodland Park, Falcon, Ellicott, Yoder, Calhan, and surrounding areas (`serviceAreas` in hugo.yaml). Replaces the old home/travel county split; no mileage fee is published.
+**Service area** — Colorado Springs, Fountain, Pueblo, Falcon, Peyton, Ellicott, and surrounding areas (`serviceAreas` in hugo.yaml). Replaces the old home/travel county split; no mileage fee is published.
 _Avoid_: Home area, travel area
 
 **Client community** — The owner's Discord server, for clients and people the owner chooses to invite. Joined through an unlisted invite page, not linked publicly.

@@ -1,0 +1,6 @@
+{{- /* serviceAreas (hugo.yaml) as schema.org City entries, for the business and service structured data. */ -}}
+{{- $areas := slice -}}
+{{- range split (replace site.Params.serviceAreas ", and surrounding areas" "") ", " -}}
+  {{- $areas = $areas | append (dict "@type" "City" "name" (printf "%s, CO" .)) -}}
+{{- end -}}
+{{- return $areas -}}

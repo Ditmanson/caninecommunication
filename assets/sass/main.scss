@@ -180,6 +180,11 @@ h1, h2, h3, h4, h5, h6,
   margin-bottom: 0.75rem;
 }
 .k9-hero-ripple .k9-kicker { color: var(--k9-gold); }
+h1 > .k9-kicker {
+  display: block;
+  font-family: "Barlow", sans-serif;
+  line-height: 1.5;
+}
 
 // Pine hero, the ripple from the pitch drawn behind it
 .k9-hero-ripple {

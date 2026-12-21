@@ -1,5 +1,6 @@
 ---
 title: "E-Collar Training"
+seoTitle: "E-Collar Training in Colorado Springs"
 weight: 9
 requires: ["recall-white-belt-to-black-belt"]
 deposit: "$200–$433"

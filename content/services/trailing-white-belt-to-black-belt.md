@@ -1,5 +1,6 @@
 ---
 title: "Trailing: White Belt to Black Belt"
+seoTitle: "Dog Trailing Training in Colorado Springs"
 weight: 6
 summary: "Could your dog find your kid if they wandered off in the woods? Trailing follows one person's scent, wherever it went."
 deposit: "$250"

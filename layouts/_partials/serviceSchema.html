@@ -1,0 +1,17 @@
+{{/* Service structured data for a lesson plan page, offered by the home page's LocalBusiness (#business). The price is the plan's deposit when it is a single dollar amount. */}}
+{{ $data := dict
+  "@context" "https://schema.org"
+  "@type" "Service"
+  "name" .Title
+  "serviceType" "Dog training"
+  "description" (.Params.summary | default .Summary | plainify | htmlUnescape)
+  "url" .Permalink
+  "provider" (dict "@id" (printf "%s#business" site.BaseURL))
+  "areaServed" (partial "areaServed.html" .)
+}}
+{{ with .Params.deposit }}
+  {{ with findRESubmatch `^\$(\d+)$` . 1 }}
+    {{ $data = merge $data (dict "offers" (dict "@type" "Offer" "price" (index (index . 0) 1) "priceCurrency" "USD")) }}
+  {{ end }}
+{{ end }}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>

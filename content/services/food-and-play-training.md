@@ -1,5 +1,6 @@
 ---
 title: "Food and Play Training"
+seoTitle: "Food and Play Dog Training in Colorado Springs"
 # A training method, not a bookable service: linked from across the site, off the services list.
 build:
   list: never

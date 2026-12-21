@@ -46,7 +46,7 @@ class HomePage(unittest.TestCase):
         h1 = re.search(r"<h1\b[^>]*>(.*?)</h1>", self.html, re.S)
         self.assertIsNotNone(h1)
         self.assertEqual(text(h1.group(1)).strip(),
-                         "Dog. Man’s Best Friend.")
+                         "In-home dog training in Colorado Springs, CO Dog. Man’s Best Friend.")
         self.assertIn("Colorado Springs, Fountain, Pueblo", text(self.html))
         self.assertRegex(self.html, r'<a [^>]*href="/faq/location/"[^>]*>Details</a>')
 
@@ -183,6 +183,48 @@ class ChatIndex(unittest.TestCase):
         p = self.pages["https://k9-communication.com/faq/how-dogs-learn/"]
         self.assertIn("B.F. Skinner", p["body"])
         self.assertNotIn("B.F. Skinner", p["summary"])
+
+
+class LocalFacts(unittest.TestCase):
+    """Hours and service area match the Google Business Profile."""
+    HOURS = "Monday–Thursday 4–7pm, Friday–Saturday 7am–7pm, and Sunday noon–5pm"
+    AREAS = "Colorado Springs, Fountain, Pueblo, Falcon, Peyton, Ellicott"
+
+    def schema(self, path):
+        return [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page(path), re.S)]
+
+    def test_hours_and_areas_on_pages(self):
+        for path in ["/", "/book/", "/dog-training-colorado-springs/", "/faq/booking-rescheduling/"]:
+            t = text(page(path))
+            self.assertNotIn("3:30", t, path)
+            self.assertNotIn("Woodland Park", t, path)
+        self.assertIn(self.HOURS, text(page("/dog-training-colorado-springs/")))
+        self.assertIn(self.HOURS, text(page("/faq/booking-rescheduling/")))
+        self.assertIn(self.AREAS, text(page("/faq/location/")))
+        book = text(page("/book/"))
+        for slot in ("4–7pm", "7am–7pm", "Sunday", "noon–5pm"):
+            self.assertIn(slot, book)
+
+    def test_business_schema(self):
+        biz = self.schema("/")[0]
+        hours = {(tuple(h["dayOfWeek"]) if isinstance(h["dayOfWeek"], list) else (h["dayOfWeek"],), h["opens"], h["closes"])
+                 for h in biz["openingHoursSpecification"]}
+        self.assertEqual(hours, {(("Monday", "Tuesday", "Wednesday", "Thursday"), "16:00", "19:00"),
+                                 (("Friday", "Saturday"), "07:00", "19:00"),
+                                 (("Sunday",), "12:00", "17:00")})
+        self.assertEqual([a["name"] for a in biz["areaServed"]],
+                         [f"{c}, CO" for c in self.AREAS.split(", ")])
+        self.assertIn("https://www.google.com/maps?cid=9126945639280405819", biz["sameAs"])
+        self.assertEqual(biz["address"]["addressLocality"], "Colorado Springs")
+
+    def test_service_pages_have_schema_and_local_titles(self):
+        path = "/services/recall-white-belt-to-black-belt/"
+        svc = self.schema(path)[0]
+        self.assertEqual(svc["@type"], "Service")
+        self.assertEqual(svc["offers"]["price"], "300")
+        self.assertEqual(svc["provider"]["@id"], "https://k9-communication.com/#business")
+        title = text(re.search(r"<title>(.*?)</title>", page(path), re.S).group(1)).strip()
+        self.assertEqual(title, "Dog Recall Training in Colorado Springs | K9-Communication LLC")
 
 
 class ClientCommunity(unittest.TestCase):

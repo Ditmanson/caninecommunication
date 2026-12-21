@@ -1,5 +1,6 @@
 ---
 title: "Escape and Avoidance Training"
+seoTitle: "Escape and Avoidance Dog Training in Colorado Springs"
 # A training method, not a bookable service: linked from across the site, off the services list.
 build:
   list: never

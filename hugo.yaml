@@ -34,13 +34,13 @@ params:
 
   # Booking hours, shown on Book, Home, and Contact. Must match data/schedule.yaml
   # and BUSINESS_FACTS in lambda/chat-agent/handler.py.
-  hours: "Monday&ndash;Thursday 7&ndash;8am and 3:30&ndash;5:30pm, and Friday&ndash;Saturday 7am&ndash;5:30pm"
+  hours: "Monday&ndash;Thursday 4&ndash;7pm, Friday&ndash;Saturday 7am&ndash;7pm, and Sunday noon&ndash;5pm"
 
   # Where booking emails go (Book page).
   bookingEmail: "training@k9-communication.com"
 
   # Cities served, shown on Book, Home, Contact, and the location FAQ.
-  serviceAreas: "Colorado Springs, Fountain, Pueblo, Hanover, Woodland Park, Falcon, Ellicott, Yoder, Calhan, and surrounding areas"
+  serviceAreas: "Colorado Springs, Fountain, Pueblo, Falcon, Peyton, Ellicott, and surrounding areas"
 
   # Client community (Discord) invite. Only rendered on the unlisted
   # /join-the-pack/ page; never link it elsewhere on the site.
@@ -51,6 +51,8 @@ params:
   googleReview: "https://g.page/r/CTvtm8mzbKl-EBM/review"
   # The Business Profile on Google Maps, where the reviews are read (CID from the review link's redirect).
   googleReviews: "https://www.google.com/maps?cid=9126945639280405819"
+  # YouTube channel, linked from the business structured data.
+  youtube: "https://www.youtube.com/@k9-communication"
 
   # Owner's phone (call or text): shown on Book, Contact, and the home page.
   phone: "406-533-5127"

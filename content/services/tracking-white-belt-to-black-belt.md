@@ -1,5 +1,6 @@
 ---
 title: "Tracking: White Belt to Black Belt"
+seoTitle: "Dog Tracking Training in Colorado Springs"
 weight: 5
 summary: "Footstep by footstep, nose down. It's a lot of mental work, and it's all positive reinforcement."
 deposit: "$250"

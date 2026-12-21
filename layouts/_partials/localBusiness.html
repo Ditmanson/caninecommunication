@@ -1,8 +1,4 @@
 {{/* LocalBusiness structured data for Google. Facts come from hugo.yaml params so they stay in sync with the visible site. */}}
-{{ $areas := slice }}
-{{ range split (replace site.Params.serviceAreas ", and surrounding areas" "") ", " }}
-  {{ $areas = $areas | append (dict "@type" "City" "name" (printf "%s, CO" .)) }}
-{{ end }}
 {{ $data := dict
   "@context" "https://schema.org"
   "@type" "LocalBusiness"
@@ -14,13 +10,15 @@
   "image" ("/images/logo.png" | absURL)
   "telephone" site.Params.phoneTel
   "email" site.Params.bookingEmail
-  "priceRange" "$30-$100"
-  "areaServed" $areas
+  "priceRange" "$30-$300"
+  "address" (dict "@type" "PostalAddress" "addressLocality" "Colorado Springs" "addressRegion" "CO" "addressCountry" "US")
+  "areaServed" (partial "areaServed.html" .)
   "openingHoursSpecification" (slice
-    (dict "@type" "OpeningHoursSpecification" "dayOfWeek" (slice "Monday" "Tuesday" "Wednesday" "Thursday") "opens" "07:00" "closes" "08:00")
-    (dict "@type" "OpeningHoursSpecification" "dayOfWeek" (slice "Monday" "Tuesday" "Wednesday" "Thursday") "opens" "15:30" "closes" "17:30")
-    (dict "@type" "OpeningHoursSpecification" "dayOfWeek" (slice "Friday" "Saturday") "opens" "07:00" "closes" "17:30")
+    (dict "@type" "OpeningHoursSpecification" "dayOfWeek" (slice "Monday" "Tuesday" "Wednesday" "Thursday") "opens" "16:00" "closes" "19:00")
+    (dict "@type" "OpeningHoursSpecification" "dayOfWeek" (slice "Friday" "Saturday") "opens" "07:00" "closes" "19:00")
+    (dict "@type" "OpeningHoursSpecification" "dayOfWeek" "Sunday" "opens" "12:00" "closes" "17:00")
   )
-  "sameAs" (slice "https://griz.sh")
+  "hasMap" site.Params.googleReviews
+  "sameAs" (slice site.Params.googleReviews site.Params.youtube "https://griz.sh")
 }}
 <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
