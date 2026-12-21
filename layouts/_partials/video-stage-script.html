@@ -1,0 +1,22 @@
+{{- /* Alpine component behind every video-stage.html carousel on a page. Include once. */ -}}
+<script>
+document.addEventListener('alpine:init', () => {
+  Alpine.data('k9Stage', (videos) => ({
+    videos, i: 0,
+    get v() { return this.videos[this.i]; },
+    play() {
+      const stage = this.$refs.frame;
+      stage.querySelector('iframe')?.remove();
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${this.v.id}?autoplay=1&rel=0`;
+      f.title = this.v.title;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      stage.classList.add('is-playing');
+      stage.append(f);
+    },
+    // Picking a video from the rail or the arrows plays it.
+    pick(n) { this.i = n; this.play(); },
+  }));
+});
+</script>

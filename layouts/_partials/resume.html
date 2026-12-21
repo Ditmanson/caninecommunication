@@ -5,7 +5,6 @@
   {{- $videos = $videos | append (dict "id" .id "title" .title "blurb" .blurb "links" .services) -}}
 {{- end -}}
 {{ partial "video-stage.html" (dict
-  "page" .
   "videos" $videos
   "heading" "My dogs are my resume"
   "intro" "Everything I teach, I train on my own dogs first."

@@ -10,7 +10,6 @@
   {{- $videos = $videos | append $v -}}
 {{- end -}}
 {{ partial "video-stage.html" (dict
-  "page" .
   "videos" $videos
   "heading" "The Training System"
   "headingTag" "h3"

@@ -417,6 +417,9 @@ class TrainingSystem(unittest.TestCase):
         self.assertEqual([c for c in captions if "k9-quadrant" in c], [captions[1]])
         self.assertIn('href="/faq/how-dogs-learn/"', captions[1])
 
+    def test_carousel_component_ships_once(self):
+        self.assertEqual(page("/").count("Alpine.data('k9Stage'"), 1)
+
     def test_how_i_train_is_gone(self):
         self.assertNotIn('id="how-i-train"', page("/"))
 

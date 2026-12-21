@@ -1,12 +1,13 @@
 {{- /* A video carousel: one stage player plus a thumbnail rail. Used by the home
      page's "My dogs are my resume" and "The Training System".
-     Pass (dict "page" . "videos" $videos "heading" "..." "intro" "..."
+     Pass (dict "videos" $videos "heading" "..." "intro" "..."
      "headingTag" "h2" "wide" false "more" (dict "text" "..." "url" "...")).
      Each video: id, title, blurb (Markdown), links (title/url dicts), and an
      optional extra (HTML shown beside the blurb, wide layout only).
      Without JS every thumbnail is a plain link to YouTube and only the first
      caption shows; with it, the player loads on click, so the page ships no
-     YouTube embeds up front. */ -}}
+     YouTube embeds up front. A page using this includes video-stage-script.html
+     once. */ -}}
 {{- $videos := .videos -}}
 {{- $first := index $videos 0 -}}
 {{- $tag := .headingTag | default "h2" -}}
@@ -61,27 +62,3 @@
   <p class="mt-4"><a class="k9-textlink" href="{{ .url | relURL }}">{{ .text }}</a></p>
   {{- end }}
 </div>
-{{- if not (.page.Store.Get "k9Stage") }}
-{{- .page.Store.Set "k9Stage" true }}
-<script>
-document.addEventListener('alpine:init', () => {
-  Alpine.data('k9Stage', (videos) => ({
-    videos, i: 0,
-    get v() { return this.videos[this.i]; },
-    play() {
-      const stage = this.$refs.frame;
-      stage.querySelector('iframe')?.remove();
-      const f = document.createElement('iframe');
-      f.src = `https://www.youtube-nocookie.com/embed/${this.v.id}?autoplay=1&rel=0`;
-      f.title = this.v.title;
-      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-      f.allowFullscreen = true;
-      stage.classList.add('is-playing');
-      stage.append(f);
-    },
-    // Picking a video from the rail or the arrows plays it.
-    pick(n) { this.i = n; this.play(); },
-  }));
-});
-</script>
-{{- end }}
