@@ -7,7 +7,7 @@ time: "2pm"
 location: "Falcon Regional Park, Eastonville Rd, Falcon, CO"
 pin: "38.992088,-104.565126"
 attending: [griz, denali]
-summary: "Leash skills at Falcon Regional Park: heeling, positions through pressure, a senior dog challenge, or pressure as communication."
+summary: "Leash skills at Falcon Regional Park: heeling, positions through pressure, a senior dog challenge, pressure as communication, or down on article."
 ---
 
 This week is all leash skills. Each dog works at their own level. Pick an option:
@@ -21,6 +21,9 @@ This week is all leash skills. Each dog works at their own level. Pick an option
 
    _Requires decent food drive._
 4. **Pressure as communication.** Movement in drive: forward, backward, circle left and right. Focus on a mark. _Requires strong toy drive._
+5. **Down on article.** _Used for tracking and scent games._
+
+**Collars:** Options 1-3 work best on a prong collar. Option 4 works best with a prong collar and an agitation collar. Option 5 works best with an agitation or flat collar. More on [collars](/faq/collars/).
 
 **We'll work the heel unless you tell me otherwise.** Want to work something else? Add a comment when you sign up.
 
