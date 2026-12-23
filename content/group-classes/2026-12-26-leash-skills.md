@@ -7,26 +7,27 @@ time: "2pm"
 location: "Falcon Regional Park, Eastonville Rd, Falcon, CO"
 pin: "38.992088,-104.565126"
 attending: [griz, denali]
-summary: "Leash skills at Falcon Regional Park: heel, positions, or pressure as communication. Griz and Denali go last."
+summary: "Leash skills at Falcon Regional Park: heeling, positions through pressure, a senior dog challenge, or pressure as communication."
 ---
 
-This week is all leash skills. Each dog works at their own level. Pick what you want to work on:
+This week is all leash skills. Each dog works at their own level. Pick an option:
 
-- **Heel.** You and your dog as a single unit.
-- **Positions.** *Sit*, *down*, *stand*, forward, and backward, on leash.
-- **Pressure as communication.** Light [leash pressure](/services/escape-and-avoidance-training/#how-i-use-pressure) guides your dog, and the release is the reward.
+1. **Heeling.** Right side for a utility heel, left side for a sport or focused heel.
+2. **Positions through pressure.** Light [leash pressure](/services/escape-and-avoidance-training/#how-i-use-pressure) guides your dog into position, and the release is the reward. For the *stay*, we build distance and duration, and reward on the return.
+3. **Dr. Melanie's 4-week senior dog challenge.** We use the leash and luring to:
+   - **Sit and stretch on a plank.** Your dog sits on a plank and stretches the shoulders.
+   - **Hind-end awareness.** Knowing where the back feet are.
+   - **Kickback.** From a sit on 1 plank to standing across 2 planks. It works core muscles and rear-foot awareness.
+
+   _Requires decent food drive._
+4. **Pressure as communication.** Movement in drive: forward, backward, circle left and right. Focus on a mark. _Requires strong toy drive._
 
 **We'll work the heel unless you tell me otherwise.** Want to work something else? Add a comment when you sign up.
 
 ## Griz and Denali go last
 
-**Griz: pressure as communication.** We're starting a new leash skill with her: **circling a mark at a distance.** It's a cool way to see how the foundations from leash yielding let us teach new behaviors. More on the leash work in [Mastering the Leash](/services/mastering-the-leash/).
-
-**Denali: senior fitness.** Denali is 11, so we're using the leash and luring to work through Dr. Melanie's 4-week workout challenge for senior dogs:
-
-- **Sit and stretch on a plank.** She sits on a plank and stretches her shoulders.
-- **Hind-end awareness.** Knowing where her back feet are.
-- **Kickback.** From a sit on 1 plank to standing across 2 planks. It works her core muscles and rear-foot awareness.
+- **Griz:** pressure as communication (option 4), circling a mark at a distance. More in [Mastering the Leash](/services/mastering-the-leash/).
+- **Denali:** she's 11, so she's on the senior dog challenge (option 3).
 
 ## Belts
 
