@@ -1020,12 +1020,12 @@ h1 > .k9-kicker {
   color: inherit;
 }
 
-// Gold callout box (layouts/_shortcodes/callout.html)
+// Gold callout box, styled like the class's when-and-where box (layouts/_shortcodes/callout.html)
 .k9-callout {
   margin-block: 0.75rem;
-  padding: 0.75rem 1rem;
-  background: hsl(43 74% 56% / 0.15);
-  border-left: 4px solid var(--k9-gold);
+  padding: 1rem 1.25rem;
   border-radius: 6px;
+  background: var(--k9-gold);
+  color: hsl(166, 31%, 14%);
 }
-.k9-callout-label { display: block; }
+.k9-callout-label { display: block; color: inherit; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
