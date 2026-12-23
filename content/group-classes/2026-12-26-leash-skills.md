@@ -26,8 +26,9 @@ This week is all leash skills. Each dog works at their own level. Pick an option
 
 ## Griz and Denali go last
 
-- **Griz:** pressure as communication (option 4), circling a mark at a distance. More in [Mastering the Leash](/services/mastering-the-leash/).
-- **Denali:** she's 11, so she's on the senior dog challenge (option 3).
+{{< callout "Griz" >}}O4: Pressure as communication{{< /callout >}}
+
+{{< callout "Denali" >}}O3: 4-week Senior Challenge{{< /callout >}}
 
 ## Belts
 

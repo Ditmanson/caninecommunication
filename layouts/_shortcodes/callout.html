@@ -1,0 +1,5 @@
+{{- /* {{< callout "Griz" >}}Markdown{{< /callout >}}: a small gold box with a bold label. */ -}}
+<div class="k9-callout">
+  {{- with .Get 0 }}<strong class="k9-callout-label">{{ . }}</strong>{{ end }}
+  {{ .Inner | .Page.RenderString }}
+</div>

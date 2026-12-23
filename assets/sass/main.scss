@@ -1019,3 +1019,13 @@ h1 > .k9-kicker {
   background: var(--bulma-scheme-main, #fff);
   color: inherit;
 }
+
+// Gold callout box (layouts/_shortcodes/callout.html)
+.k9-callout {
+  margin-block: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: hsl(43 74% 56% / 0.15);
+  border-left: 4px solid var(--k9-gold);
+  border-radius: 6px;
+}
+.k9-callout-label { display: block; }
