@@ -4,8 +4,10 @@ title: "Leash Skills"
 date: 2026-12-26T14:00:00-07:00
 publishDate: 2026-12-20
 time: "2pm"
-location: "Tentatively Vista Park, Colorado Springs"
-summary: "Leash skills: heel, positions, or pressure as communication. Griz goes last and starts a brand new leash skill."
+location: "Falcon Regional Park, Eastonville Rd, Falcon, CO"
+pin: "38.992088,-104.565126"
+attending: [griz, denali]
+summary: "Leash skills at Falcon Regional Park: heel, positions, or pressure as communication. Griz and Denali go last."
 ---
 
 This week is all leash skills. Each dog works at their own level. Pick what you want to work on:
@@ -16,9 +18,15 @@ This week is all leash skills. Each dog works at their own level. Pick what you 
 
 **We'll work the heel unless you tell me otherwise.** Want to work something else? Add a comment when you sign up.
 
-## Pressure as communication: Griz goes last
+## Griz and Denali go last
 
-Last up is Griz, and we're starting a new leash skill with her: **circling a mark at a distance.** It's a cool way to see how the foundations from leash yielding let us teach new behaviors. More on the leash work in [Mastering the Leash](/services/mastering-the-leash/).
+**Griz: pressure as communication.** We're starting a new leash skill with her: **circling a mark at a distance.** It's a cool way to see how the foundations from leash yielding let us teach new behaviors. More on the leash work in [Mastering the Leash](/services/mastering-the-leash/).
+
+**Denali: senior fitness.** Denali is 11, so we're using the leash and luring to work through Dr. Melanie's 4-week workout challenge for senior dogs:
+
+- **Sit and stretch on a plank.** She sits on a plank and stretches her shoulders.
+- **Hind-end awareness.** Knowing where her back feet are.
+- **Kickback.** From a sit on 1 plank to standing across 2 planks. It works her core muscles and rear-foot awareness.
 
 ## Belts
 
