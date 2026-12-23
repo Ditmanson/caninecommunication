@@ -14,7 +14,7 @@ This week is all leash skills. Each dog works at their own level. Pick an option
 
 1. **Heeling.** Right side for a utility heel, left side for a sport or focused heel.
 2. **Positions through pressure.** Light [leash pressure](/services/escape-and-avoidance-training/#how-i-use-pressure) guides your dog into position, and the release is the reward. For the *stay*, we build distance and duration, and reward on the return.
-3. **Dr. Melanie's 4-week senior dog challenge.** We use the leash and luring to:
+3. **[Dr. Melanie's 4-week senior dog challenge](https://www.patreon.com/cw/DrMelanie).** We use the leash and luring to:
    - **Sit and stretch on a plank.** Your dog sits on a plank and stretches the shoulders.
    - **Hind-end awareness.** Knowing where the back feet are.
    - **Kickback.** From a sit on 1 plank to standing across 2 planks. It works core muscles and rear-foot awareness.
