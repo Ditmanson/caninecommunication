@@ -2,7 +2,7 @@
 title: "Group Lessons"
 requires: ["mastering-the-leash"]
 weight: 6
-rate: "$30/dog"
+rate: "$30/visit or $270 for 10"
 duration: "Until every dog has a turn"
 belts: ["blue", "black"]
 summary: "Pack walk, nosework, obedience, and ball work. Check the schedule for what we're doing that day."

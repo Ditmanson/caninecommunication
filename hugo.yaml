@@ -76,6 +76,10 @@ params:
   # Function URL printed by lambda/chat-agent/deploy.sh (ticket #6).
   chatAgentURL: "https://oa76rvb2je37eueepkamcibxgq0pwucn.lambda-url.us-east-2.on.aws/"
 
+  # Function URL printed by lambda/group-credits/deploy.sh: read-only feed for
+  # the unlisted /credits/ page. Empty = the page says it isn't set up yet.
+  groupCreditsURL: ""
+
   # Stripe payment buttons on the Book page. Off until data/payments.yaml
   # holds live-mode Payment Links; the current links are test mode.
   paymentsLive: false

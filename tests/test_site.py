@@ -786,6 +786,19 @@ class ECollars(unittest.TestCase):
 
 
 class GroupClasses(unittest.TestCase):
+    def test_credits_page_is_hidden(self):
+        html = page("/credits/")
+        self.assertIn('content="noindex, nofollow"', html)
+        self.assertIn("k9-credits-rows", html)
+        for name in ["sitemap.xml", "index.json"]:
+            with open(os.path.join(PUBLIC, name), encoding="utf-8") as f:
+                self.assertNotIn("/credits/", f.read(), name)
+        self.assertNotIn('href="/credits/"', page("/"))
+
+    def test_group_prices(self):
+        self.assertIn("$270 for 10 visits", text(page("/group-classes/")))
+        self.assertIn("$270 for 10 visits", text(page("/faq/pricing/")))
+
     def test_requirements_on_schedule_and_every_class(self):
         urls = ["/group-classes/"] + re.findall(r'href="(/group-classes/[^"]+/)"', page("/group-classes/"))
         self.assertGreaterEqual(len(urls), 3)

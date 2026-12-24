@@ -44,7 +44,7 @@ Each lesson includes:
 
 ## After the plan: $30 a lesson
 
-If we run through a full lesson plan and want to keep working together, private lessons on that behavior are $30 each. Or [join me at group lessons](/group-classes/), $30 per dog.
+If we run through a full lesson plan and want to keep working together, private lessons on that behavior are $30 each. Or [join me at group lessons](/group-classes/): $30 a visit, or $270 for 10 visits.
 
 ## Payment
 

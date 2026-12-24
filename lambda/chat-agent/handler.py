@@ -133,7 +133,7 @@ BUSINESS_FACTS = (
     "prong collar if the dog needs them). Each "
     "lesson after is $50 and includes evaluation, the lesson, and homework. After "
     "a full plan, more private lessons on that behavior are $30 each. Group "
-    "Lessons are $30 per dog.\n"
+    "Lessons are $30 a visit, or $270 for 10 visits.\n"
     "- Service area: Colorado Springs, Fountain, Pueblo, Falcon, Peyton, "
     "Ellicott, and surrounding areas.\n"
     "- To book: text or call 406-533-5127, or email training@k9-communication.com. "
