@@ -25,6 +25,7 @@
         <figcaption class="k9-record-meta"><a href="{{ printf "https://www.google.com/maps?q=%s" . | safeURL }}" target="_blank" rel="noopener">Open in Google Maps</a></figcaption>
       </figure>
     {{ end }}
+    {{ partial "groupRequirements.html" . }}
     <div class="content">
       {{ .Content }}
     </div>

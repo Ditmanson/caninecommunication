@@ -786,6 +786,14 @@ class ECollars(unittest.TestCase):
 
 
 class GroupClasses(unittest.TestCase):
+    def test_requirements_on_schedule_and_every_class(self):
+        urls = ["/group-classes/"] + re.findall(r'href="(/group-classes/[^"]+/)"', page("/group-classes/"))
+        self.assertGreater(len(urls), 3)
+        for url in urls:
+            body = text(page(url))
+            self.assertIn("Requirements to join", body, url)
+            self.assertIn("Observe 2 group lessons", body, url)
+
     def test_schedule_in_main_menu_and_linked_from_group_lessons(self):
         self.assertIn('href="/group-classes/"', page("/"))
         self.assertIn('href="/group-classes/"', page("/archive/group-lessons/"))
