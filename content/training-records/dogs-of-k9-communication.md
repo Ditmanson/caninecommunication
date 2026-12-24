@@ -26,7 +26,7 @@ videos:
     services: ["food-and-play-training", "fundamentals-with-kids"]
   - id: "p4kBVAwu5z4"
     blurb: "Grooming your dog's nails is stressful. What to do after, to reduce fallout."
-    title: "Stress after grooming"
+    title: "Stress training"
     services: ["escape-and-avoidance-training"]
   - id: "cFSE0V6iDTQ"
     blurb: "Two dogs, no leashes, and a remote I never touch."
@@ -84,7 +84,7 @@ Griz at 1 year old, trailing her kid through the woods. This shows she could fin
 
 ## Escape and Avoidance Training
 
-### Stress after grooming
+### Stress training
 
 {{< youtube p4kBVAwu5z4 >}}
 
