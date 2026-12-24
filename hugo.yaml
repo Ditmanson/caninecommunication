@@ -78,7 +78,7 @@ params:
 
   # Function URL printed by lambda/group-credits/deploy.sh: read-only feed for
   # the unlisted /credits/ page. Empty = the page says it isn't set up yet.
-  groupCreditsURL: ""
+  groupCreditsURL: "https://t64baepeywxj3bp6msiz7vn4eq0bcfce.lambda-url.us-east-2.on.aws/"
 
   # Stripe payment buttons on the Book page. Off until data/payments.yaml
   # holds live-mode Payment Links; the current links are test mode.
