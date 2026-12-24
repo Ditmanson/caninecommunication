@@ -295,7 +295,7 @@ class Payments(unittest.TestCase):
 
 
 RESUME_VIDEOS = ["nDTvE199qhM", "6xY6tbOXQx8", "ytUBuQI52XQ", "V2qxq1B5FCA",
-                 "SnMAGTHxG2Y", "cFSE0V6iDTQ", "1piLf035sk8"]
+                 "p4kBVAwu5z4", "cFSE0V6iDTQ", "1piLf035sk8"]
 
 
 class DogsResume(unittest.TestCase):
@@ -432,7 +432,7 @@ def ladder(skill):
     return f"/services/{skill}-white-belt-to-black-belt/"
 
 
-TRAINING_SYSTEM = ["Xy0I6Ji_xxw", "JVEFZkgIzSw", "bg0ODmwBcLA", "p4kBVAwu5z4"]
+TRAINING_SYSTEM = ["Xy0I6Ji_xxw", "JVEFZkgIzSw", "bg0ODmwBcLA", "qUJsWjfZWYE"]
 
 
 class TrainingSystem(unittest.TestCase):

@@ -24,10 +24,10 @@ videos:
     blurb: "Griz shows she could find her kid if he got lost in the woods."
     title: "Finding a lost kid"
     services: ["food-and-play-training", "fundamentals-with-kids"]
-  - id: "SnMAGTHxG2Y"
-    blurb: "Four sessions of force fetch, teaching a dog to handle stress."
-    title: "Stress training"
-    services: ["e-collar-training"]
+  - id: "p4kBVAwu5z4"
+    blurb: "Grooming your dog's nails is stressful. What to do after, to reduce fallout."
+    title: "Stress after grooming"
+    services: ["escape-and-avoidance-training"]
   - id: "cFSE0V6iDTQ"
     blurb: "Two dogs, no leashes, and a remote I never touch."
     title: "Off-leash walk by a lake"
@@ -84,11 +84,11 @@ Griz at 1 year old, trailing her kid through the woods. This shows she could fin
 
 ## Escape and Avoidance Training
 
-### Stress training
+### Stress after grooming
 
-{{< youtube SnMAGTHxG2Y >}}
+{{< youtube p4kBVAwu5z4 >}}
 
-Four sessions of force fetch, start to finish. Griz learns to *escape* pressure by taking the object, then to *avoid* it by taking the object right away. She has learned this way before, so she picks it up fast. The point isn't the fetch. It's [teaching a dog to handle stress](https://www.youtube.com/watch?v=qUJsWjfZWYE) and to listen when told, even when there's no reward on the table.
+Grooming your dog's nails is stressful. Here's what to do after, to reduce fallout. It's part of [teaching a dog to handle stress](https://www.youtube.com/watch?v=qUJsWjfZWYE).
 
 **Service:** [Escape and Avoidance Training](/services/escape-and-avoidance-training/). See [how I use pressure](/services/escape-and-avoidance-training/#how-i-use-pressure) for the rules that keep it safe.
 
