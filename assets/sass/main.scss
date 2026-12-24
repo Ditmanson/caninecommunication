@@ -895,36 +895,24 @@ h1 > .k9-kicker {
 .k9-record-meta { font-size: 0.875rem; opacity: 0.75; }
 .k9-records .k9-record-meta { white-space: nowrap; }
 
-// Section colorways: the home page cycles pine, default, gold. Each one
+// Section colorways: the home page alternates pine and default. The pine one
 // rescopes Bulma's own color variables, so links, borders and strong text follow.
-.k9-on-pine, .k9-on-gold { padding: 4.5rem 1.5rem; }
 .k9-on-pine {
+  padding: 4.5rem 1.5rem;
   --k9-ink: #fff;
   --k9-accent: var(--k9-gold);
   --bulma-body-color: hsl(95, 12%, 90%);
   --bulma-border: hsla(95, 12%, 90%, 0.2);
-  background: var(--k9-pine);
-}
-.k9-on-gold {
-  --k9-ink: var(--k9-pine);
-  --k9-accent: var(--k9-pine);
-  --bulma-body-color: var(--k9-pine);
-  --bulma-border: hsla(166, 31%, 18%, 0.25);
-  background: var(--k9-gold);
-}
-.k9-on-pine, .k9-on-gold {
   --bulma-link: var(--k9-ink);
   --bulma-link-text: var(--k9-accent);
   --bulma-strong-color: var(--k9-ink);
   --bulma-text-strong: var(--k9-ink);
   --bulma-content-heading-color: var(--k9-ink);
+  background: var(--k9-pine);
   color: var(--bulma-body-color);
 }
-.k9-on-pine :is(.k9-h2, h2, h3, .k9r-title),
-.k9-on-gold :is(.k9-h2, h2, h3, .k9r-title) { color: var(--k9-ink); }
-.k9-on-pine :is(.k9-num, .k9r-count),
-.k9-on-gold :is(.k9-num, .k9r-count) { color: var(--k9-accent); }
-.k9-on-gold :is(.k9-num, .k9r-count) { opacity: 0.5; }
+.k9-on-pine :is(.k9-h2, h2, h3, .k9r-title) { color: var(--k9-ink); }
+.k9-on-pine :is(.k9-num, .k9r-count) { color: var(--k9-accent); }
 .k9-on-pine .k9r-arrow:hover { background: var(--k9-gold); border-color: var(--k9-gold); color: var(--k9-pine); }
 
 // Belt pages (/belts/): each belt, and each title's requirements, collapse under their headings
