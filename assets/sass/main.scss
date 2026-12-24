@@ -1025,5 +1025,6 @@ h1 > .k9-kicker {
   color: hsl(166, 31%, 14%);
 }
 .k9-requirements ul { margin: 0.35rem 0 0 1.25rem; list-style: disc; }
-.k9-requirements a { color: inherit; text-decoration: underline; }
+.k9-callout :is(a, strong) { color: inherit; }
+.k9-requirements a { text-decoration: underline; }
 .k9-callout-label { display: block; color: inherit; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
