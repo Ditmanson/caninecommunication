@@ -1029,3 +1029,37 @@ h1 > .k9-kicker {
 .k9-requirements a { text-decoration: underline; }
 .k9-requirements .k9-or { list-style: none; margin: 0.2rem 0 0.2rem -1.25rem; }
 .k9-callout-label { display: block; color: inherit; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
+
+// Unlisted /credits/ page (layouts/credits/page.html): one card per handler and dog
+.k9-credits { display: grid; gap: 1rem; }
+.k9-credit {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  padding: 1.25rem;
+  border: 1px solid var(--bulma-border);
+  border-left: 6px solid var(--k9-gold);
+  border-radius: 8px;
+}
+.k9-credit.is-out { border-left-color: var(--bulma-danger); }
+.k9-credit-left { text-align: center; }
+.k9-credit-num {
+  display: block;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 3.5rem;
+  line-height: 1;
+  color: var(--k9-gold);
+}
+.k9-credit.is-out .k9-credit-num { color: var(--bulma-danger); }
+.k9-credit-unit { font-size: 0.85rem; opacity: 0.8; }
+.k9-credit-name { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
+.k9-credit-counts { margin-top: 0.25rem; opacity: 0.85; }
+.k9-credit-notes { margin-top: 0.5rem; font-style: italic; }
+.k9-credit-history { margin: 0.75rem 0 0; padding-top: 0.5rem; border-top: 1px solid var(--bulma-border); list-style: none; font-size: 0.9rem; opacity: 0.85; }
+.k9-credit-history li + li { margin-top: 0.2rem; }
+@media screen and (max-width: 480px) {
+  .k9-credit { grid-template-columns: 5rem minmax(0, 1fr); gap: 1rem; }
+  .k9-credit-num { font-size: 2.75rem; }
+}

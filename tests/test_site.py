@@ -789,7 +789,7 @@ class GroupClasses(unittest.TestCase):
     def test_credits_page_is_hidden(self):
         html = page("/credits/")
         self.assertIn('content="noindex, nofollow"', html)
-        self.assertIn("k9-credits-rows", html)
+        self.assertIn('id="k9-credits"', html)
         for name in ["sitemap.xml", "index.json"]:
             with open(os.path.join(PUBLIC, name), encoding="utf-8") as f:
                 self.assertNotIn("/credits/", f.read(), name)
