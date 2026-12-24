@@ -51,18 +51,13 @@ class HomePage(unittest.TestCase):
         self.assertRegex(self.html, r'<a [^>]*href="/faq/location/"[^>]*>Details</a>')
 
     def test_sections_in_order(self):
-        ids = ["hero", "how-it-works", "needs", "resume", "services", "pricing", "book"]
+        ids = ["hero", "how-it-works", "resume", "services", "pricing", "book"]
         positions = [self.html.find(f'id="{i}"') for i in ids]
         self.assertNotIn(-1, positions, dict(zip(ids, positions)))
         self.assertEqual(positions, sorted(positions))
 
-    def test_what_a_dog_needs(self):
-        post = "https://griz.sh/posts/dogs-need-enrichment/"
-        start = self.html.find('id="needs"')
-        needs = self.html[start:self.html.find('id="resume"')]
-        anchors = re.findall(r'href="' + re.escape(post) + r'#(\d)-[^"]+"', needs)
-        self.assertEqual(anchors, [str(n) for n in range(1, 9)])
-        self.assertIn(f'href="{post}"', needs)
+    def test_no_dog_needs_section(self):
+        self.assertNotIn('id="needs"', self.html)
 
     def test_chat_is_first_and_only_once(self):
         forms = [m.start() for m in re.finditer(r'<form\b[^>]*class="[^"]*k9-chat', self.html)]
@@ -443,7 +438,7 @@ TRAINING_SYSTEM = ["Xy0I6Ji_xxw", "JVEFZkgIzSw", "bg0ODmwBcLA", "qUJsWjfZWYE"]
 class TrainingSystem(unittest.TestCase):
     def setUp(self):
         html = page("/")
-        self.how = html[html.find('id="how-it-works"'):html.find('id="needs"')]
+        self.how = html[html.find('id="how-it-works"'):html.find('id="resume"')]
 
     def test_carousel_under_how_it_works(self):
         self.assertIn("The Training System", text(self.how))

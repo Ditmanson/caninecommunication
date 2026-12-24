@@ -179,6 +179,24 @@ h1, h2, h3, h4, h5, h6,
   line-height: 1.1;
 }
 .k9-pitch .k9-pitch-head + p { margin-top: 0.35em; }
+// The 3 core values: big gold words, each jumping to its section below
+.k9-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0.5rem 0 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+.k9-pitch .k9-values a {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.1;
+  color: var(--k9-gold);
+  text-decoration: none;
+}
+.k9-pitch .k9-values a:hover { text-decoration: underline; }
 .k9-area { margin-top: 1.5rem; font-size: 0.95rem; }
 .k9-kicker {
   font-weight: 600;
@@ -784,8 +802,7 @@ h1 > .k9-kicker {
   .k9r-rail > li { flex: 0 0 8.5rem; }
 }
 
-// Numbered steps ({{< steps >}} around a Markdown ordered list): the same
-// mauve numerals as "What a dog needs" on the home page.
+// Numbered steps ({{< steps >}} around a Markdown ordered list), with mauve numerals.
 .content .k9-steps ol {
   list-style: none;
   margin: 1.75rem 0 2rem;
@@ -877,23 +894,6 @@ h1 > .k9-kicker {
 .k9-records a { font-weight: 600; margin-right: 0.5rem; }
 .k9-record-meta { font-size: 0.875rem; opacity: 0.75; }
 .k9-records .k9-record-meta { white-space: nowrap; }
-
-// What a dog needs: numbered tile grid
-.k9-needs-grid {
-  list-style: none; margin: 2rem 0 0;
-  display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 2rem;
-}
-.k9-needs-grid li { border-top: 2px solid var(--bulma-border); }
-.k9-needs-grid a { display: grid; grid-template-columns: 2.5rem 1fr; gap: 0.5rem; padding: 1rem 0 1.25rem; color: inherit; }
-.k9-needs-grid a:hover strong { text-decoration: underline; }
-.k9-needs-grid .k9-num { font-size: 2.4rem; }
-.k9-needs-grid strong {
-  display: block; font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
-  font-size: 1.35rem; font-weight: 600; color: var(--bulma-link);
-}
-@media screen and (max-width: 768px) {
-  .k9-needs-grid { grid-template-columns: repeat(2, 1fr); column-gap: 1.25rem; }
-}
 
 // Section colorways: the home page cycles pine, default, gold. Each one
 // rescopes Bulma's own color variables, so links, borders and strong text follow.
