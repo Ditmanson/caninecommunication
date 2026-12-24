@@ -21,9 +21,9 @@ trainingSystem:
     blurb: "How a behavior becomes a habit, and how we break an old habit to build a new one in its place."
     links:
       - {title: "Behavior Modification", url: "/services/behavior-modification/#habit"}
-  - id: "qUJsWjfZWYE"
-    title: "Why I train with stress"
-    blurb: "Stress is part of life. Why I teach dogs to work through it, and why that makes behaviors reliable."
+  - id: "p4kBVAwu5z4"
+    title: "Stress after grooming"
+    blurb: "Grooming your dog's nails is stressful. What to do after, to reduce fallout."
     links:
       - {title: "Escape and avoidance training", url: "/services/escape-and-avoidance-training/"}
 ---

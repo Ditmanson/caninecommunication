@@ -432,7 +432,7 @@ def ladder(skill):
     return f"/services/{skill}-white-belt-to-black-belt/"
 
 
-TRAINING_SYSTEM = ["Xy0I6Ji_xxw", "JVEFZkgIzSw", "bg0ODmwBcLA", "qUJsWjfZWYE"]
+TRAINING_SYSTEM = ["Xy0I6Ji_xxw", "JVEFZkgIzSw", "bg0ODmwBcLA", "p4kBVAwu5z4"]
 
 
 class TrainingSystem(unittest.TestCase):
