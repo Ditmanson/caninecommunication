@@ -171,6 +171,14 @@ h1, h2, h3, h4, h5, h6,
   line-height: 1.35;
   font-weight: 600;
 }
+.k9-pitch-head {
+  margin-top: 1.25em;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+.k9-pitch .k9-pitch-head + p { margin-top: 0.35em; }
 .k9-area { margin-top: 1.5rem; font-size: 0.95rem; }
 .k9-kicker {
   font-weight: 600;
@@ -198,7 +206,7 @@ h1 > .k9-kicker {
 .k9-notfound > .container { width: 100%; }
 .k9-notfound .k9-lead { color: hsl(95, 12%, 90%); }
 .k9-hero-ripple .k9-display { color: #fff; }
-.k9-hero-ripple .k9-pitch-open { color: #fff; }
+.k9-hero-ripple .k9-pitch-open, .k9-hero-ripple .k9-pitch-head { color: #fff; }
 .k9-hero-ripple .k9-pitch a, .k9-hero-ripple .k9-area a { color: var(--k9-gold); }
 .k9-ripple {
   position: absolute;

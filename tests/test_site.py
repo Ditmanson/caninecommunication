@@ -46,7 +46,7 @@ class HomePage(unittest.TestCase):
         h1 = re.search(r"<h1\b[^>]*>(.*?)</h1>", self.html, re.S)
         self.assertIsNotNone(h1)
         self.assertEqual(text(h1.group(1)).strip(),
-                         "In-home dog training in Colorado Springs, CO Dog. Man’s Best Friend.")
+                         "In-home dog training in Colorado Springs, CO K9-Training System")
         self.assertIn("Colorado Springs, Fountain, Pueblo", text(self.html))
         self.assertRegex(self.html, r'<a [^>]*href="/faq/location/"[^>]*>Details</a>')
 
