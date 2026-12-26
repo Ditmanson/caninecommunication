@@ -1,19 +1,37 @@
 <p class="k9-pitch-open">Training System built around 4 core values:</p>
-<ul class="k9-values k9-hexes">
-  <li><a href="#how-it-works">Clear<br>Communication</a><p>We reward and correct only when we know how the dog will perceive it.</p></li>
-  <li><a href="#how-it-works">Resiliency</a><p>We use controlled stress to teach dogs to handle a stressful world, not hide from it.</p></li>
-  <li><a href="#how-it-works">Reliability</a><p>When dog and handler disagree, the dog falls back on the handler&rsquo;s judgment.</p></li>
-  <li><a href="#how-it-works">Engagement</a><p>Our dogs want to train, and read us so well they become an extension of ourselves.</p></li>
-</ul>
-<h2 class="k9-pitch-head" id="clear-communication">Clear Communication</h2>
-<p>We reward and correct our dogs only when we know how the dog will perceive it. To explain clear communication, let&rsquo;s talk about a popular form of unclear communication.</p>
-<p>The owner is at work, and the dog is free in the house. During the day, the dog poops in the house or tears something up. When the owner gets home, they greet the dog with enthusiasm, then notice what the dog did while they were away. The owner applies social or physical pressure to tell the dog it was bad, and when the dog appears to apologize, they let it go. The human feels justified, but the message the dog got is unclear.</p>
-<p>The dog likely starts to see the owner coming home as the start of stress, and acts like it did something wrong every time the owner shows up, even when it didn&rsquo;t. And when the owner let off the pressure, what the dog learned is that crying, apologizing, vocalizing, or whatever it was doing shuts the pressure off. Faced with new stress, the dog is likely to fall back on that strategy to get through it.</p>
-<p>For clear communication, we correct inappropriate behaviors when we see them happening by giving the dog an alternative and appropriate behavior instead.</p>
-<h2 class="k9-pitch-head" id="resiliency">Resiliency</h2>
-<p>There are 2 ways to handle the stress the world puts on our dogs: avoid it, or teach them to tackle it head on. After years of trying to shelter my dog from stress, I learned it&rsquo;s not completely possible. Eventually our dogs run into unfriendly dogs and people, go to the vet, get groomed, meet wild animals, and get hurt. We <strong>are NOT</strong> going to stop a behavior by suppressing it with fear or pain, because that doesn&rsquo;t build resiliency. Instead, we use <a href="https://www.youtube.com/watch?v=qUJsWjfZWYE">controlled stress</a> to teach dogs how to handle stressful situations and become more resilient.</p>
-<h2 class="k9-pitch-head" id="reliability">Reliability</h2>
-<p>Of course we want dogs to read the environment and make good decisions. But reliability is more than that, because sometimes a dog&rsquo;s priorities don&rsquo;t match the handler&rsquo;s. When there&rsquo;s a conflict over what behavior is appropriate, we want the dog to reliably fall back on the handler&rsquo;s judgment. For example, if a rabbit runs across the street and the handler calls a recall, we want the dog to trust the handler and come.</p>
-<h2 class="k9-pitch-head" id="engagement">Engagement</h2>
-<p>I measure engagement by a dog&rsquo;s desire to train and the strength of communication between dog and handler. Our dogs want to train, and when we need them to do something, they read our cues, body language, and mood so well that they become an extension of ourselves. It can sound like control, but it&rsquo;s not. It&rsquo;s about connection. Strong engagement means our dogs are in tune with us.</p>
+<div class="k9-cv" x-data="{ i: 0 }" :class="i && 'is-detail'">
+    <ul class="k9-values k9-hexes">
+      <li><a href="#clear-communication" :class="i === 1 && 'is-on'" :aria-current="i === 1 ? 'true' : null" @click.prevent="i = 1">Clear<br>Communication</a><p x-show="!i">We reward and correct only when we know how the dog will perceive it.</p></li>
+      <li><a href="#resiliency" :class="i === 2 && 'is-on'" :aria-current="i === 2 ? 'true' : null" @click.prevent="i = 2">Resiliency</a><p x-show="!i">We use controlled stress to teach dogs to handle a stressful world, not hide from it.</p></li>
+      <li><a href="#reliability" :class="i === 3 && 'is-on'" :aria-current="i === 3 ? 'true' : null" @click.prevent="i = 3">Reliability</a><p x-show="!i">When dog and handler disagree, the dog falls back on the handler&rsquo;s judgment.</p></li>
+      <li><a href="#engagement" :class="i === 4 && 'is-on'" :aria-current="i === 4 ? 'true' : null" @click.prevent="i = 4">Engagement</a><p x-show="!i">Our dogs want to train, and read us so well they become an extension of ourselves.</p></li>
+    </ul>
+  <div class="k9-cv-panel" aria-live="polite">
+  <div class="k9-cv-slide" id="clear-communication" x-show="i === 1" style="display: none">
+    <h2 class="k9-pitch-head">Clear Communication</h2>
+    <p>We reward and correct our dogs only when we know how the dog will perceive it. To explain clear communication, let&rsquo;s talk about a popular form of unclear communication.</p>
+    <p>The owner is at work, and the dog is free in the house. During the day, the dog poops in the house or tears something up. When the owner gets home, they greet the dog with enthusiasm, then notice what the dog did while they were away. The owner applies social or physical pressure to tell the dog it was bad, and when the dog appears to apologize, they let it go. The human feels justified, but the message the dog got is unclear.</p>
+    <p>The dog likely starts to see the owner coming home as the start of stress, and acts like it did something wrong every time the owner shows up, even when it didn&rsquo;t. And when the owner let off the pressure, what the dog learned is that crying, apologizing, vocalizing, or whatever it was doing shuts the pressure off. Faced with new stress, the dog is likely to fall back on that strategy to get through it.</p>
+    <p>For clear communication, we correct inappropriate behaviors when we see them happening by giving the dog an alternative and appropriate behavior instead.</p>
+  </div>
+  <div class="k9-cv-slide" id="resiliency" x-show="i === 2" style="display: none">
+    <h2 class="k9-pitch-head">Resiliency</h2>
+    <p>There are 2 ways to handle the stress the world puts on our dogs: avoid it, or teach them to tackle it head on. After years of trying to shelter my dog from stress, I learned it&rsquo;s not completely possible. Eventually our dogs run into unfriendly dogs and people, go to the vet, get groomed, meet wild animals, and get hurt. We <strong>are NOT</strong> going to stop a behavior by suppressing it with fear or pain, because that doesn&rsquo;t build resiliency. Instead, we use <a href="https://www.youtube.com/watch?v=qUJsWjfZWYE">controlled stress</a> to teach dogs how to handle stressful situations and become more resilient.</p>
+  </div>
+  <div class="k9-cv-slide" id="reliability" x-show="i === 3" style="display: none">
+    <h2 class="k9-pitch-head">Reliability</h2>
+    <p>Of course we want dogs to read the environment and make good decisions. But reliability is more than that, because sometimes a dog&rsquo;s priorities don&rsquo;t match the handler&rsquo;s. When there&rsquo;s a conflict over what behavior is appropriate, we want the dog to reliably fall back on the handler&rsquo;s judgment. For example, if a rabbit runs across the street and the handler calls a recall, we want the dog to trust the handler and come.</p>
+  </div>
+  <div class="k9-cv-slide" id="engagement" x-show="i === 4" style="display: none">
+    <h2 class="k9-pitch-head">Engagement</h2>
+    <p>I measure engagement by a dog&rsquo;s desire to train and the strength of communication between dog and handler. Our dogs want to train, and when we need them to do something, they read our cues, body language, and mood so well that they become an extension of ourselves. It can sound like control, but it&rsquo;s not. It&rsquo;s about connection. Strong engagement means our dogs are in tune with us.</p>
+  </div>
+  </div>
+  <div class="k9-cv-nav">
+    <button type="button" class="k9r-arrow" aria-label="Previous" @click="i = (i + 4) % 5">{{ partial "resume-icon.html" "prev" }}</button>
+    <button type="button" class="k9r-arrow" aria-label="Next" @click="i = (i + 1) % 5">{{ partial "resume-icon.html" "next" }}</button>
+    <span class="k9-cv-count" x-text="(i + 1) + ' of 5'">1 of 5</span>
+    <a class="k9-cv-more" href="#how-it-works">How it works</a>
+  </div>
+</div>
 <p>Please look at <a href="{{ "/training-records/" | relURL }}">Training Records</a>, and feel free to send questions and videos through <a href="mailto:{{ site.Params.bookingEmail }}">email</a> or <a href="sms:{{ site.Params.phoneTel }}">text</a>. There&rsquo;s an AI agent on this site programmed to help you find your way around.</p>
