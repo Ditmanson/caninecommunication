@@ -197,31 +197,43 @@ h1, h2, h3, h4, h5, h6,
   text-decoration: none;
 }
 .k9-pitch .k9-values a:hover { text-decoration: underline; }
-// Home pitch: the 4 core values as touching hexagons, stacked vertically.
-// Clear Communication on top (said first), Engagement at the bottom.
+// Home pitch: the 4 core values as touching hexagons in a zigzag walking path,
+// each with a 1-sentence summary beside it. Each links to How it works.
 .k9-values.k9-hexes {
-  --hex-w: 8.25rem;
+  --hex-w: 7.5rem;
   --hex-h: calc(var(--hex-w) * 1.1547);
   position: relative;
   display: block;
-  width: calc(var(--hex-w) * 2);
-  height: calc(var(--hex-h) * 2.5);
+  height: calc(var(--hex-h) * 3.25);
   margin: 1rem 0 1.25rem;
 }
-.k9-hexes li { position: absolute; width: var(--hex-w); height: var(--hex-h); }
-.k9-hexes li:nth-child(1) { left: calc(var(--hex-w) / 2); top: 0; }
-.k9-hexes li:nth-child(2) { left: 0; top: calc(var(--hex-h) * 0.75); }
-.k9-hexes li:nth-child(3) { left: var(--hex-w); top: calc(var(--hex-h) * 0.75); }
-.k9-hexes li:nth-child(4) { left: calc(var(--hex-w) / 2); top: calc(var(--hex-h) * 1.5); }
+.k9-hexes li {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: var(--hex-h);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+// Path: Clear Communication, down-left to Resiliency, down-right to Reliability, down-left to Engagement.
+.k9-hexes li:nth-child(odd) { padding-left: calc(var(--hex-w) / 2); }
+.k9-hexes li:nth-child(1) { top: 0; }
+.k9-hexes li:nth-child(2) { top: calc(var(--hex-h) * 0.75); }
+.k9-hexes li:nth-child(3) { top: calc(var(--hex-h) * 1.5); }
+.k9-hexes li:nth-child(4) { top: calc(var(--hex-h) * 2.25); }
+.k9-hexes li:nth-child(even) p { margin-left: calc(var(--hex-w) / 2); }
+.k9-hexes p { flex: 1; margin: 0; font-size: 0.95rem; line-height: 1.35; }
 .k9-hero-ripple .k9-pitch .k9-hexes a {
+  flex: none;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  height: 100%;
-  padding: 0 0.5rem;
+  width: var(--hex-w);
+  height: var(--hex-h);
+  padding: 0 0.4rem;
   text-align: center;
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   color: var(--k9-pine);
   clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
   transform: scale(0.97);
@@ -233,6 +245,11 @@ h1, h2, h3, h4, h5, h6,
 .k9-hexes li:nth-child(4) a { background: var(--k9-mauve); }
 .k9-pitch .k9-hexes a:hover,
 .k9-pitch .k9-hexes a:focus-visible { filter: brightness(1.12); text-decoration: underline; }
+@media (max-width: 480px) {
+  .k9-values.k9-hexes { --hex-w: 6rem; }
+  .k9-hero-ripple .k9-pitch .k9-hexes a { font-size: 1rem; }
+  .k9-hexes p { font-size: 0.85rem; }
+}
 .k9-area { margin-top: 1.5rem; font-size: 0.95rem; }
 .k9-kicker {
   font-weight: 600;
