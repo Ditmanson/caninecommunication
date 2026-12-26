@@ -31,10 +31,10 @@ This week is all leash skills. Each dog works at their own level. Pick an option
 
 1. **Set up.** Platforms, leashes, treats, toys, and place beds come out of the car.
 2. **The plan.** Once everything's set up, we go over the plan together.
-3. **My training priorities.** In order:
-   - **Resiliency.** Stress is part of life. Your dog learns to handle it by doing something goal oriented, and bounces back after. Patience over intensity, and play after stress work.
-   - **Reliability.** The behavior happens every time, anywhere, even under stress. [Escape and avoidance](/services/escape-and-avoidance-training/) makes it reliable.
-   - **Engagement.** Your dog *wants* to work with you. Food and play make it fun.
+3. **Core values.** Resiliency, reliability, and engagement. All three are equal. How today builds each one:
+   - **Resiliency.** The pet heel starts under stress, with the leash doing the communicating. We watch stress levels, and when the dog does the right thing, we leave the trigger and reward with movement: play if possible, or high-value, dynamic treats. Positions use leash pressure and food luring, and the reward comes off the platform, away from the stress. Denali shows physical resilience with this week's 2 senior dog exercises.
+   - **Reliability.** We find each dog's threshold for holding position around distractions, and reinforce from both sides: escaping pressure, and food and play. Pressure as communication teaches the dog to listen to verbal cues in drive.
+   - **Engagement.** Nothing is more engaging than a good heel. As we build toward a contact heel, our dogs learn to move as one with us. Strength and conditioning work is a good spot to charge markers and build engagement.
 
    More: [Why I train with stress](https://www.youtube.com/watch?v=qUJsWjfZWYE).
 4. **Pet heel.** Dogs on your right side. Bring them to heel with just the leash. We start walking away from each other, then see how close we can get to each other and to Griz and Denali. If your dog has hit all the stress they can take: mark, turn your dog around, walk backwards, and reward out of position.
@@ -43,10 +43,10 @@ This week is all leash skills. Each dog works at their own level. Pick an option
    - Positions on the platforms.
    - Front-foot awareness, and reward.
    - Rear-foot awareness, and reward.
-   - Denali shows the 4-week senior dog challenge.
-   - Switch to flat collars, and set up a track to an article.
-7. **Pressure with Griz.** Dogs go away, except Griz. 1 handler on back pressure, 1 on left pressure, and 1 on right pressure.
-8. **Wrap-up.** What worked, what didn't, then clean up.
+   - Denali shows this week's 2 senior dog challenge exercises: the shoulder stretch and the kickback.
+7. **Track to article.** Switch to flat collars. 1 track to an article, with the reward at the article.
+8. **Pressure with Griz.** Dogs go away, except Griz. 1 handler on back pressure, 1 on left pressure, and 1 on right pressure.
+9. **Wrap-up.** What worked, what didn't, then clean up.
 
 ## Griz and Denali go last
 
