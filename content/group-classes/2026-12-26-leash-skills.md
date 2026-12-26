@@ -31,7 +31,8 @@ This week is all leash skills. Each dog works at their own level. Pick an option
 
 1. **Set up.** Platforms, leashes, treats, toys, and place beds come out of the car.
 2. **The plan.** Once everything's set up, we go over the plan together.
-3. **Core values.** Resiliency, reliability, and engagement. All three are equal. How today builds each one:
+3. **Core values.** Clear communication, resiliency, reliability, and engagement. All 4 are equal. How today builds each one:
+   - **Clear communication.** We reward and correct our dogs only when we know how the dog will perceive it. [More on clear communication](/#clear-communication).
    - **Resiliency.** The pet heel starts under stress, with the leash doing the communicating. We watch stress levels, and when the dog does the right thing, we leave the trigger and reward with movement: play if possible, or high-value, dynamic treats. Positions use leash pressure and food luring, and the reward comes off the platform, away from the stress. Denali shows physical resilience with this week's 2 senior dog exercises.
    - **Reliability.** We find each dog's threshold for holding position around distractions, and reinforce from both sides: escaping pressure, and food and play. Pressure as communication teaches the dog to listen to verbal cues in drive.
    - **Engagement.** Nothing is more engaging than a good heel. As we build toward a contact heel, our dogs learn to move as one with us. Strength and conditioning work is a good spot to charge markers and build engagement.
