@@ -1,0 +1,24 @@
+{{- $s := "l3.5 7.5 8 1-6 5.5 1.5 8-7-4-7 4 1.5-8-6-5.5 8-1z" -}}
+<svg viewBox="0 0 620 220" role="img" aria-label="Lure and reward, steps 3 to 6: command, behavior, mark Yes, the handler backs up, the dog follows, and the dog gets the reward. Step 5 tosses the reward; step 6 lightly blocks it first.">
+  <defs><marker id="cd-arrow-lr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+  <g class="k9-cd-txt">
+    <path class="k9-cd-h" d="M80 100 L100 110 L80 120z"/>
+    <text x="90" y="150">command,</text>
+    <text x="90" y="168">behavior</text>
+    <circle class="k9-cd-h" cx="190" cy="110" r="11"/>
+    <text x="190" y="80">"Yes"</text>
+    <path class="k9-cd-move" d="M210 110h150" marker-end="url(#cd-arrow-lr)"/>
+    <text x="285" y="98">move backwards</text>
+    <path class="k9-cd-move k9-cd-dash" d="M105 130 Q240 175 365 130" marker-end="url(#cd-arrow-lr)"/>
+    <text x="235" y="188">dog follows, vocal stimulation</text>
+    <circle class="k9-cd-h" cx="380" cy="110" r="11"/>
+    <path class="k9-cd-star k9-cd-gold" d="M380 60{{ $s }}"/>
+    <text x="380" y="50">reward</text>
+    <path class="k9-cd-move k9-cd-dash" d="M395 100 Q460 40 520 90" marker-end="url(#cd-arrow-lr)"/>
+    <path class="k9-cd-star k9-cd-dyn" d="M535 88{{ $s }}"/>
+    <text x="520" y="130">step 5: miss,</text>
+    <text x="520" y="148">then toss</text>
+    <text x="520" y="176" class="k9-cd-sm">step 6: other hand</text>
+    <text x="520" y="192" class="k9-cd-sm">blocks, then dog wins</text>
+  </g>
+</svg>

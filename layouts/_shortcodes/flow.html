@@ -1,0 +1,5 @@
+{{- /* {{< flow >}} ... {{< /flow >}}: a Markdown ordered list drawn as a flow
+       chart, boxes joined by arrows, wrapping on narrow screens. Short items. */ -}}
+<div class="k9-flow">
+{{ .Inner | .Page.RenderString (dict "display" "block") }}
+</div>

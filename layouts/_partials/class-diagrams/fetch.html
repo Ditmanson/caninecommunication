@@ -1,0 +1,21 @@
+{{- $s := "l3.5 7.5 8 1-6 5.5 1.5 8-7-4-7 4 1.5-8-6-5.5 8-1z" -}}
+<svg viewBox="0 0 620 240" role="img" aria-label="Fetch with a food bag: show and toss the bag, the dog chases it, bring the dog in with a 550 cord if needed, mark Yes when dog and bag are at you, reward, close the bag, repeat.">
+  <defs><marker id="cd-arrow-fe" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+  <g class="k9-cd-txt">
+    <circle class="k9-cd-h" cx="90" cy="120" r="11"/>
+    <path class="k9-cd-h" d="M110 135 L130 145 L110 155z"/>
+    <path class="k9-cd-move k9-cd-dash" d="M100 108 Q300 10 505 92" marker-end="url(#cd-arrow-fe)"/>
+    <text x="300" y="48">1 show the bag, toss</text>
+    <rect class="k9-cd-bag" x="510" y="90" width="28" height="20" rx="4"/>
+    <text x="524" y="80" class="k9-cd-sm">food bag</text>
+    <path class="k9-cd-move" d="M140 140 Q320 100 500 112" marker-end="url(#cd-arrow-fe)"/>
+    <text x="320" y="105">2 chase</text>
+    <path class="k9-cd-move" d="M515 125 Q330 225 140 160" marker-end="url(#cd-arrow-fe)"/>
+    <text x="340" y="214">3 bring it in</text>
+    <text x="340" y="232" class="k9-cd-sm">550 cord, if needed</text>
+    <path class="k9-cd-star k9-cd-gold" d="M45 90{{ $s }}"/>
+    <text x="70" y="70">4 "Yes", reward</text>
+    <text x="70" y="200" class="k9-cd-sm">5 close the bag,</text>
+    <text x="70" y="216" class="k9-cd-sm">repeat</text>
+  </g>
+</svg>

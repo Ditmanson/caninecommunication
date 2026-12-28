@@ -1,0 +1,109 @@
+---
+title: "Tracking and Trailing: Beginner"
+# date is the class day; publishDate lets it go live before then.
+date: 2027-01-08T13:00:00-07:00
+publishDate: 2026-12-28
+time: "1pm"
+location: "Falcon Regional Park, Eastonville Rd, Falcon, CO"
+pin: "38.992088,-104.565126"
+behavior: "tracking"
+summary: "Beginner tracking and trailing at Falcon Regional Park: a food toss recall game and front foot awareness to warm up, then the dogs trail a runaway query and work scent pads."
+---
+
+Beginner nose work again, with a new warm-up: front foot awareness. Trailing and tracking aren't the same job: a trailing dog follows a person, and a tracking dog follows the exact path they walked. [More on tracking](/services/tracking-white-belt-to-black-belt/).
+
+- **Handler:** you. You hold your dog's line, give the cues, and praise at the end.
+- **Query:** the person your dog trails. The query shows your dog the food, runs off, and pays your dog when they arrive.
+
+**Bring:** your dog's favorite food, cut small, and lots of it. A flat collar and a long line.
+
+## Class plan
+
+{{< flow >}}
+1. Food toss recall game
+2. Front foot awareness
+3. Dogs to the car
+4. Q&A
+5. Trailing: runaways
+6. Tracking: scent pads
+7. Hotwash
+{{< /flow >}}
+
+{{< class-diagram "legend" >}}
+
+### 1. Warm-up: food toss recall game
+
+When you show up, start with a short, quick food or toy engagement game.
+
+1. Throw a piece of food, and let your dog get it.
+2. Recall your dog. Mark "Yes" as soon as you know they're coming.
+3. Feed while you move away.
+4. Throw a piece of food in the direction you were running.
+
+{{< class-diagram "food-game" "Purple stars are tossed food. The dog chases it, comes back, and gets paid on the move." >}}
+
+### 2. Warm-up: front foot awareness
+
+We use the leash, luring, or both to get the dog to put their front feet on different surfaces.
+
+{{< flow >}}
+1. Lure, no verbal cue
+2. Leash brings the front paws on
+3. Add the verbal cue
+{{< /flow >}}
+
+1. **Lure, no verbal cue.** Lure the dog's front feet onto the item. Don't say anything yet.
+2. **Leash.** Once we can do that, use the leash to bring the front paws onto the item.
+3. **Verbal cue.** Then add the verbal cue to the luring and the leash pressure.
+
+### 3. Dogs to the car
+
+All dogs go back in the car. From here on, **1 dog out at a time.**
+
+The car brings each dog's focus to the task at hand: when they come out, it's time to work. It also gives the dogs a little break, and time to get amped up for the next task.
+
+### 4. Q&A
+
+While the dogs rest, ask anything: about the warm-up, today's plan, or your dog.
+
+### 5. Trailing: runaways
+
+{{< class-diagram "trailing" "The query is the filled circle: helping, not handling." >}}
+
+1. The query shows the dog they have food, then runs away.
+2. The handler tells the dog to trail.
+3. When the dog gets there, the query rewards.
+4. The handler praises or rewards after.
+
+Rotate every dog through trailing.
+
+**Move downwind.** The wind is at your dog's back. We don't want it blowing the smell into their face.
+
+### 6. Tracking: scent pads
+
+{{< class-diagram "scent-pad" "Every pad starts at a flag. Food on every footstep. Nose down, slow, every step." >}}
+
+**Move downwind.** The wind is at your dog's back. We don't want it blowing the smell into their face.
+
+Each scent pad starts at a flag. I'll bring the flags.
+
+1. **Beginner scent pad.** 4 touching footsteps: 2 right and 2 left. The 2 right footsteps touch heel to toe, and so do the 2 left. Left and right touch side by side, like a normal stance. Flood it with food.
+2. **Longer scent pad.** An additional 2 × 6 or 2 × 8 footsteps.
+3. **Straight-line puppy tracks.** After the pads, we go back to straight-line puppy tracks.
+
+The dog works it nose down.
+
+Tracking is all positive reinforcement. The line can stop the dog, but it never corrects them. [Why](/services/tracking-white-belt-to-black-belt/#the-line-the-only-pressure).
+
+### 7. Hotwash
+
+What did we like, and what needs changing? Then clean up.
+
+## Core values
+
+Clear communication, resiliency, reliability, and engagement. All 4 are equal.
+
+- **Clear communication.** Mark and reward only when you know where your dog's head is at. Always make sure your dog has agency over leash pressure. Only apply corrections when we know 100% how the dog will handle them. [More on clear communication](/#clear-communication).
+- **Resiliency.** Resiliency is improved by movement, nose work, and controlled desensitization to stress: through exposure, or through exercises where the dog has full agency over pressure.
+- **Reliability.** The dog's judgment is second to the handler's judgment. Our job is to make sure the dog always chooses our judgment, even when the 2 are in conflict.
+- **Engagement.** We want the dog to enjoy working for us. When possible, rewards are as interactive with the handler as possible.

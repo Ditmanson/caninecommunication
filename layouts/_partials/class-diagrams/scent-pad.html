@@ -1,0 +1,40 @@
+{{- /* Tracking progression: beginner pad (2x2 footsteps), longer pad (2x8),
+       then a straight-line puppy track. Each starts at a flag. */ -}}
+{{- $star := "l2.5 5.3 5.7.7-4.2 3.9 1 5.6-5-2.8-5 2.8 1-5.6-4.2-3.9 5.7-.7z" -}}
+<svg viewBox="0 0 620 300" role="img" aria-label="Tracking for beginners: a 4-footstep scent pad at a flag, a longer 2 by 6 or 2 by 8 pad, then a straight-line puppy track. Food on every footstep.">
+  <g class="k9-cd-txt">
+    <path class="k9-cd-wind" d="M598 50v160" marker-end="url(#cd-wind-sp)"/>
+    <text x="598" y="36" class="k9-cd-sm">wind</text>
+    {{- /* 1 beginner pad: 2 left, 2 right, heel to toe */}}
+    <path class="k9-cd-move" d="M70 40v48"/><path class="k9-cd-flag" d="M70 40l22 8-22 8z"/>
+    {{- range $row := slice 0 1 -}}{{- range $col := slice 0 1 -}}
+      {{- $x := add 92 (mul $col 17) -}}{{- $y := add 76 (mul $row 26) -}}
+      <ellipse class="k9-cd-foot" cx="{{ $x }}" cy="{{ $y }}" rx="7.5" ry="13"/>
+      <path class="k9-cd-star k9-cd-food" d="M{{ $x }} {{ sub $y 8 }}{{ $star }}"/>
+    {{- end -}}{{- end }}
+    <text x="100" y="250">1 beginner pad</text>
+    <text x="100" y="268" class="k9-cd-sm">4 footsteps, 2 × 2</text>
+
+    {{- /* 2 longer pad: 2 wide, 8 long */}}
+    <path class="k9-cd-move" d="M270 20v48"/><path class="k9-cd-flag" d="M270 20l22 8-22 8z"/>
+    {{- range $row := seq 0 7 -}}{{- range $col := slice 0 1 -}}
+      {{- $x := add 292 (mul $col 17) -}}{{- $y := add 46 (mul $row 24) -}}
+      <ellipse class="k9-cd-foot" cx="{{ $x }}" cy="{{ $y }}" rx="7.5" ry="12"/>
+      <path class="k9-cd-star k9-cd-food" d="M{{ $x }} {{ sub $y 8 }}{{ $star }}"/>
+    {{- end -}}{{- end }}
+    <text x="300" y="250">2 longer pad</text>
+    <text x="300" y="268" class="k9-cd-sm">+ 2 × 6 or 2 × 8 footsteps</text>
+
+    {{- /* 3 straight-line puppy track: normal walking steps from the flag */}}
+    <path class="k9-cd-move" d="M470 20v48"/><path class="k9-cd-flag" d="M470 20l22 8-22 8z"/>
+    {{- range $i := seq 0 5 -}}
+      {{- $x := cond (eq (mod $i 2) 0) 493 509 -}}{{- $y := add 50 (mul $i 32) -}}
+      <ellipse class="k9-cd-foot" cx="{{ $x }}" cy="{{ $y }}" rx="7.5" ry="12"/>
+      <path class="k9-cd-star k9-cd-food" d="M{{ $x }} {{ sub $y 8 }}{{ $star }}"/>
+    {{- end }}
+    <path class="k9-cd-move" d="M540 60v150" marker-end="url(#cd-arrow-sp)"/>
+    <text x="500" y="250">3 puppy track</text>
+    <text x="500" y="268" class="k9-cd-sm">straight line, food every step</text>
+  </g>
+  <defs><marker id="cd-arrow-sp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker><marker id="cd-wind-sp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4A9CC0"/></marker></defs>
+</svg>

@@ -1,0 +1,8 @@
+{{- /* {{< class-diagram "name" "Caption" >}}: an inline-SVG class drawing from
+       _partials/class-diagrams/<name>.html. Symbols match the print plans
+       (lessonplans/group/diagrams.sty): white = in the training, filled = helping;
+       gold star any reward, blue food, purple tossed food. */ -}}
+<figure class="k9-cd">
+  {{ partial (printf "class-diagrams/%s.html" (.Get 0)) . }}
+  {{ with .Get 1 }}<figcaption class="k9-caption">{{ . | markdownify }}</figcaption>{{ end }}
+</figure>

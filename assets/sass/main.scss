@@ -1132,3 +1132,41 @@ h1 > .k9-kicker {
   .k9-credit { grid-template-columns: 5rem minmax(0, 1fr); gap: 1rem; }
   .k9-credit-num { font-size: 2.75rem; }
 }
+
+// Group class drawings ({{< class-diagram >}}): same symbols as the print
+// plans. Strokes follow the text color; white fills follow the page
+// background, so both themes read.
+.content figure.k9-cd { margin: 1.75rem 0 2rem; }
+.k9-cd svg { width: 100%; height: auto; display: block; color: var(--bulma-text); }
+.k9-cd-txt text { fill: currentColor; font-size: 15px; text-anchor: middle; font-family: "Barlow", sans-serif; }
+.k9-cd-txt text.k9-cd-sm { font-size: 12px; opacity: 0.75; }
+.k9-cd-h { fill: var(--bulma-scheme-main); stroke: currentColor; stroke-width: 2; }
+.k9-cd-hh { fill: #B9C7C1; stroke: currentColor; stroke-width: 2; }
+.k9-cd-star { stroke: currentColor; stroke-width: 0.75; }
+.k9-cd-gold { fill: #E0A526; }
+.k9-cd-food { fill: #2F6FD0; }
+.k9-cd-dyn { fill: #8A4FC7; }
+.k9-cd-move { fill: none; stroke: currentColor; stroke-width: 2; }
+.k9-cd-press, .k9-cd-dash { fill: none; stroke: currentColor; stroke-width: 2; stroke-dasharray: 6 5; }
+.k9-cd-field { fill: var(--bulma-scheme-main-bis); stroke: none; }
+.k9-cd-lap { fill: none; stroke: currentColor; stroke-width: 2; opacity: 0.6; }
+.k9-cd-pad { fill: var(--bulma-scheme-main-ter); stroke: currentColor; stroke-width: 1.5; stroke-dasharray: 4 4; }
+.k9-cd-legend svg { max-width: 34rem; }
+
+.content .k9-flow ol {
+  list-style: none; margin: 1.5rem 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.9rem;
+}
+.content .k9-flow li {
+  position: relative; margin: 0;
+  padding: 0.45rem 0.8rem; border: 2px solid currentColor; border-radius: 0.6rem;
+  background: var(--bulma-scheme-main-bis); font-weight: 600; line-height: 1.25;
+}
+.content .k9-flow li + li::before {
+  content: "→"; position: absolute; left: -1.55rem; top: 50%; transform: translateY(-50%);
+  font-weight: 700; color: var(--k9-gold);
+}
+.k9-cd-foot { fill: var(--bulma-scheme-main-ter); stroke: currentColor; stroke-width: 1.5; }
+.k9-cd-flag { fill: #E8743B; stroke: currentColor; stroke-width: 1.5; }
+.k9-cd-wind { fill: none; stroke: #4A9CC0; stroke-width: 3; stroke-linecap: round; }
+.k9-cd-bag { fill: #9DBBE8; stroke: currentColor; stroke-width: 1.5; }

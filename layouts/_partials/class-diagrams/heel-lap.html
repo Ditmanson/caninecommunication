@@ -1,0 +1,27 @@
+{{- $s := "l3.5 7.5 8 1-6 5.5 1.5 8-7-4-7 4 1.5-8-6-5.5 8-1z" -}}
+<svg viewBox="0 0 620 260" role="img" aria-label="Heel lap: handler and dog walk one lap of the field. Sport heel is rewarded often, in position. Pet heel breaks position to reward.">
+  <defs><marker id="cd-arrow-hl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+  <rect class="k9-cd-field" x="10" y="10" width="600" height="240" rx="14"/>
+  <rect class="k9-cd-lap" x="90" y="55" width="440" height="150" rx="75"/>
+  <g class="k9-cd-txt">
+    <!-- start: handler + dog on the right side -->
+    <path class="k9-cd-move" d="M180 205h70" marker-end="url(#cd-arrow-hl)"/>
+    <circle class="k9-cd-h" cx="160" cy="205" r="11"/>
+    <path class="k9-cd-h" d="M150 220 L170 228 L150 236z"/>
+    <text x="130" y="240" text-anchor="end">start</text>
+    <!-- sport: frequent rewards along the bottom and right -->
+    <path class="k9-cd-star k9-cd-food" d="M300 197{{ $s }}"/>
+    <path class="k9-cd-star k9-cd-food" d="M370 197{{ $s }}"/>
+    <path class="k9-cd-star k9-cd-food" d="M440 197{{ $s }}"/>
+    <path class="k9-cd-star k9-cd-food" d="M530 120{{ $s }}"/>
+    <text x="370" y="236">sport: Yes, feed, reload</text>
+    <!-- pet: break position, reward out of heel -->
+    <path class="k9-cd-move" d="M330 55 q20 -25 45 -12" marker-end="url(#cd-arrow-hl)"/>
+    <path class="k9-cd-star k9-cd-gold" d="M390 30{{ $s }}"/>
+    <path class="k9-cd-move" d="M180 55 q20 -25 45 -12" marker-end="url(#cd-arrow-hl)"/>
+    <path class="k9-cd-star k9-cd-gold" d="M240 30{{ $s }}"/>
+    <text x="310" y="100">pet: leash holds heel,</text>
+    <text x="310" y="120">break position to reward</text>
+    <path class="k9-cd-move" d="M90 140v-10" marker-end="url(#cd-arrow-hl)"/>
+  </g>
+</svg>
