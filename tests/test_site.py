@@ -396,9 +396,15 @@ class DogRecords(unittest.TestCase):
         self.assertIn("/training-records/donar/", page("/training-records/"))
 
     def test_artemis_dog_page(self):
-        html = page("/training-records/artemis/")
-        self.assertIn("Day 1 plan", text(html))
         self.assertIn("/training-records/artemis/", page("/training-records/"))
+
+    def test_client_dog_pages_go_straight_to_records(self):
+        # Bio and the short version, then the records: no old plan or next steps.
+        for dog in ("donar", "artemis"):
+            t = text(page(f"/training-records/{dog}/"))
+            for gone in ("The plan", "Next steps", "Day 1 plan", "Granny"):
+                self.assertNotIn(gone, t, dog)
+            self.assertLess(t.find("The short version"), t.find("Training records"), dog)
 
     def test_artemis_first_day(self):
         rows = record_rows("artemis")
