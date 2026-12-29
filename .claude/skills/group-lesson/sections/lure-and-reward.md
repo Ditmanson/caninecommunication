@@ -1,7 +1,6 @@
 ---
 flow: Lure and reward
 kind: task
-bring: [food]
 ---
 ### {n}. Lure and reward
 

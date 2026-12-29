@@ -16,7 +16,7 @@ This week is all nose work, for beginners. Trailing and tracking aren't the same
 - **Handler:** you. You hold your dog's line, give the cues, and praise at the end.
 - **Query:** the person your dog trails. The query shows your dog the food, runs off, and pays your dog when they arrive.
 
-**Bring:** your dog's favorite food, cut small, and lots of it. A flat collar and a long line.
+**Bring:** food, toys, leashes, and a tracking collar or harness (not a prong). No tracking gear? Borrow my harness or agitation collar.
 
 ## Class plan
 

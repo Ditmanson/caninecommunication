@@ -3,7 +3,7 @@ flow: "Tracking: scent pads"
 kind: task
 nose-work: true
 behavior: tracking
-bring: [food, flat collar, long line]
+bring: ["a tracking collar or harness (not a prong). No tracking gear? Borrow my harness or agitation collar"]
 ---
 ### {n}. Tracking: scent pads
 

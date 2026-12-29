@@ -17,7 +17,7 @@ summary: "{1 sentence: what we do and where}"
 - **Handler:** you. You hold your dog's line, give the cues, and praise at the end.
 {each section's terms:, in order; drop this whole list if no section has terms}
 
-**Bring:** {merged bring: lists, e.g. "your dog's favorite food, cut small, and lots of it. A flat collar and a long line."; drop if none}
+**Bring:** food, toys, leashes{, then the sections' bring: extras, e.g. ", and a tracking collar or harness (not a prong). No tracking gear? Borrow my harness or agitation collar."}.
 
 ## Class plan
 

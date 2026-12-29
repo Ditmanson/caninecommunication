@@ -2,7 +2,7 @@
 flow: "Fetch: For dogs who don't fetch yet"
 kind: task
 behavior: fetch
-bring: [food, a food bag that closes, 550 cord]
+bring: [a food bag that closes, 550 cord]
 ---
 ### {n}. Fetch: For dogs who don't fetch yet
 
