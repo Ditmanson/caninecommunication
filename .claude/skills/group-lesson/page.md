@@ -6,6 +6,8 @@ publishDate: {today}
 time: "{time as given, e.g. 2pm}"
 location: "{location}"
 pin: "{lat,lon}"
+# Dogs at the class: owner's dogs always; add client dogs (their training-records slug) when they come.
+attending: [griz, denali]
 behavior: "{from a section's behavior:, else omit}"
 summary: "{1 sentence: what we do and where}"
 ---

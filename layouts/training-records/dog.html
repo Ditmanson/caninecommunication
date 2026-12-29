@@ -1,7 +1,9 @@
 {{ define "main" }}
 {{- /* One of the owner's dogs: bio, then every record tagged with this dog
        (front matter `dogs: [griz]`), newest first so puppy work is at the
-       bottom. Records live in content/training-records/records/. */ -}}
+       bottom. Records live in content/training-records/records/. Group classes
+       the dog attended (class front matter `attending: [griz]`) mix in by date,
+       once the class day is over: at build, and re-checked in the browser. */ -}}
 {{ $dog := .Params.dog }}
 {{ $born := time .Params.born }}
 <section class="section">
@@ -13,13 +15,28 @@
 
     <h2 class="title is-4">Training records</h2>
     <ul class="k9-records">
-      {{ range (where site.RegularPages "Params.dogs" "intersect" (slice $dog)).ByDate.Reverse }}
+      {{- $records := where site.RegularPages "Params.dogs" "intersect" (slice $dog) -}}
+      {{- $classes := where (where site.RegularPages "Section" "group-classes") "Params.attending" "intersect" (slice $dog) -}}
+      {{ range ($records | union $classes).ByDate.Reverse }}
+        {{- if eq .Section "group-classes" }}
+        {{- $end := time.AsTime (printf "%sT23:59:59%s" (.Date.Format "2006-01-02") (.Date.Format "-07:00")) }}
+        <li data-class-end="{{ $end.Format "2006-01-02T15:04:05-07:00" }}"{{ if not (now.After $end) }} hidden{{ end }}>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <span class="k9-record-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; Group class &middot; {{ partial "dog-age.html" (dict "born" $born "date" .Date) }}</span>
+        </li>
+        {{- else }}
         <li>
           <a href="{{ .RelPermalink }}">{{ .Title }}</a>
           <span class="k9-record-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ partial "dog-age.html" (dict "born" $born "date" .Date) }}</span>
         </li>
+        {{- end }}
       {{ end }}
     </ul>
+    <script>
+      document.querySelectorAll("li[data-class-end]").forEach(function (li) {
+        li.hidden = Date.now() <= Date.parse(li.dataset.classEnd);
+      });
+    </script>
 
     <a class="button is-text" href="{{ "/training-records/" | relURL }}">&larr; All training records</a>
   </div>

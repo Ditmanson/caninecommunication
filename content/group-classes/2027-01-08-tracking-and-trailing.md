@@ -6,6 +6,7 @@ publishDate: 2026-12-28
 time: "1pm"
 location: "Falcon Regional Park, Eastonville Rd, Falcon, CO"
 pin: "38.992088,-104.565126"
+attending: [griz, denali]
 behavior: "tracking"
 summary: "Beginner tracking and trailing at Falcon Regional Park: a food toss recall game and front foot awareness to warm up, then the dogs trail a runaway query and work scent pads."
 ---

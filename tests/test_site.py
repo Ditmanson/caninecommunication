@@ -335,6 +335,31 @@ def record_rows(dog):
     return re.findall(r'<li>\s*<a href="([^"]+)">.*?</a>\s*<span class="k9-record-meta">(.*?)</span>', html, re.S)
 
 
+def class_rows_for(dog):
+    """(href, hidden) for each group class listed on a dog's record page."""
+    html = page(f"/training-records/{dog}/")
+    return [(href, bool(hid)) for hid, href in
+            re.findall(r'<li data-class-end="[^"]+"( hidden)?>\s*<a href="([^"]+)"', html)]
+
+
+class DogClasses(unittest.TestCase):
+    # CLOCK is Dec 17: Dec 11 is past, Dec 18 is upcoming.
+    def test_every_dog_lists_the_classes_it_attended(self):
+        for dog in ("griz", "denali", "donar", "artemis"):
+            rows = dict(class_rows_for(dog))
+            self.assertIn("/group-classes/2026-12-11-recall/", rows, dog)
+            self.assertFalse(rows["/group-classes/2026-12-11-recall/"], dog)
+
+    def test_a_class_shows_on_records_only_after_its_day(self):
+        rows = dict(class_rows_for("donar"))
+        self.assertTrue(rows["/group-classes/2026-12-18-recall/"])
+
+    def test_class_rows_say_group_class(self):
+        html = page("/training-records/donar/")
+        li = html[html.index('href="/group-classes/2026-12-11-recall/"'):]
+        self.assertIn("Group class", text(li[:li.index("</li>")]))
+
+
 class DogRecords(unittest.TestCase):
     def test_my_dogs_pinned_first_on_index(self):
         cards = re.findall(r'class="title is-5"><a href="([^"]+)"', page("/training-records/"))

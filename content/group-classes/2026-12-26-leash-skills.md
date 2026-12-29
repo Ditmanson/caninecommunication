@@ -6,7 +6,7 @@ publishDate: 2026-12-20
 time: "2pm"
 location: "Falcon Regional Park, Eastonville Rd, Falcon, CO"
 pin: "38.992088,-104.565126"
-attending: [griz, denali]
+attending: [griz, denali, donar, artemis]
 summary: "Leash skills at Falcon Regional Park: heeling, positions through pressure, a senior dog challenge, pressure as communication, or down on article."
 ---
 

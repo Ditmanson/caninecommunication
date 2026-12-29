@@ -26,6 +26,8 @@ Business/booking site of K9-Communication LLC — the professional, conversion-f
 
 `/group-classes/` lists only upcoming classes, soonest first; `/group-classes/archive/` lists past ones. Nothing is moved by hand: `_partials/classList.html` splits at the end of the class day (Mountain time) at build, and a small script re-checks in the browser, so the split stays right between deploys. Class URLs never change. New plans: the `group-lesson` skill.
 
+A class's `attending: [griz, denali, donar]` (training-records slugs) puts it on each dog's record page as a "Group class" row, once the class day is over (same build + browser check). Griz and Denali are at every class; add client dogs when the owner says who came.
+
 ## New content inbox
 
 `newcontent.md` (repo root, untracked) is the owner's scratch inbox for new material (notes, video links, rough copy). When told to "review the new content":
