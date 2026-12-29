@@ -35,7 +35,7 @@ Output: `content/group-classes/<yyyy-mm-dd>-<title-slug>.md`. `2027-01-02-traili
 The owner describes it; ask (AskUserQuestion) only what's needed to write it. Then:
 
 1. Write `sections/<name>.md`: front matter `flow:` (the flow-box label), `kind:` (`warm-up`, `task`, or `step`), and any of `terms:`, `bring:`, `behavior:` (a service slug: `<behavior>-white-belt-to-black-belt`), `nose-work:`. Body starts `### {n}. <Heading>`.
-2. If it moves dogs or people, draw `layouts/_partials/class-diagrams/<name>.html` and use `{{< class-diagram "<name>" "caption" >}}`. Symbols and meanings are the print plans' (`../lessonplans/.claude/skills/group-diagram/SKILL.md`): white = in the training, filled = helping; gold star any reward, blue food, purple tossed food; flag; blue `k9-cd-wind` arrow for wind. Copy an existing partial for the `k9-cd-*` classes and marker; give each marker a unique id. A new symbol goes in `legend.html` too.
+2. If it moves dogs or people, draw `layouts/_partials/class-diagrams/<name>.html` and use `{{< class-diagram "<name>" "caption" >}}`. Symbols and meanings are the print plans' (`../lessonplans/.claude/skills/group-diagram/SKILL.md`): white = in the training, filled = helping; gold star any reward, blue food, purple tossed food; flag; blue `k9-cd-wind` arrow for wind; dotted `k9-cd-toss` for anything thrown; dashed `k9-cd-press` only for leash pressure. Copy an existing partial for the `k9-cd-*` classes and marker; give each marker a unique id. A new symbol goes in `legend.html` too.
 3. Owner's later edits to a section on a page: copy them back to its template, so the next plan gets them.
 
 ## Check

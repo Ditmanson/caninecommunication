@@ -1147,7 +1147,9 @@ h1 > .k9-kicker {
 .k9-cd-food { fill: #2F6FD0; }
 .k9-cd-dyn { fill: #8A4FC7; }
 .k9-cd-move { fill: none; stroke: currentColor; stroke-width: 2; }
-.k9-cd-press, .k9-cd-dash { fill: none; stroke: currentColor; stroke-width: 2; stroke-dasharray: 6 5; }
+.k9-cd-press { fill: none; stroke: currentColor; stroke-width: 2; stroke-dasharray: 6 5; }
+// Toss: something thrown (food, a food bag). Dotted, like the print plans.
+.k9-cd-toss { fill: none; stroke: currentColor; stroke-width: 2; stroke-dasharray: 1 5; stroke-linecap: round; }
 .k9-cd-field { fill: var(--bulma-scheme-main-bis); stroke: none; }
 .k9-cd-lap { fill: none; stroke: currentColor; stroke-width: 2; opacity: 0.6; }
 .k9-cd-pad { fill: var(--bulma-scheme-main-ter); stroke: currentColor; stroke-width: 1.5; stroke-dasharray: 4 4; }
