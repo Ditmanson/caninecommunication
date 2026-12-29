@@ -849,6 +849,16 @@ class GroupClasses(unittest.TestCase):
                          "optional", "Griz and Denali go last"):
                 self.assertIn(line, body, url)
 
+    def test_class_page_bands(self):
+        # Like the home page: a pine top, then from the class plan on, black and pine take turns.
+        html = page("/group-classes/2026-12-18-recall/")
+        bands = re.findall(r'<section class="k9-(on-pine|on-black)[ "]', html)
+        self.assertEqual(bands[0], "on-pine")
+        self.assertGreaterEqual(len(bands), 3)
+        self.assertEqual(bands[1:], [("on-black", "on-pine")[i % 2] for i in range(len(bands) - 1)])
+        first = html.split('<section class="k9-on-black')[1]
+        self.assertIn("<h2", first.split("</section>")[0])
+
     def test_hotwash_is_optional(self):
         # Class pages after CLOCK aren't built in tests; check the template every plan copies.
         with open(os.path.join(ROOT, ".claude/skills/group-lesson/sections/hotwash.md"), encoding="utf-8") as f:

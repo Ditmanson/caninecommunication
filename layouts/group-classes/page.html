@@ -1,5 +1,19 @@
 {{ define "main" }}
-<section class="section">
+{{- /* Bands like the home page: pine up top, then from the first heading (the class plan) each
+       section takes a turn, black then pine. A heading with nothing under it (## Belts, then
+       ### Heel) shares its band with the next one. */ -}}
+{{- $parts := split (replaceRE `(<h[23][\s>])` "\x1e$1" .Content) "\x1e" -}}
+{{- $bands := slice -}}{{- $carry := "" -}}
+{{- range after 1 $parts -}}
+  {{- $c := printf "%s%s" $carry . -}}
+  {{- if eq (trim (replaceRE `(?s)<h[23][^>]*>.*?</h[23]>` "" $c) " \n") "" -}}
+    {{- $carry = $c -}}
+  {{- else -}}
+    {{- $bands = $bands | append $c -}}{{- $carry = "" -}}
+  {{- end -}}
+{{- end -}}
+{{- with $carry }}{{ $bands = $bands | append . }}{{ end -}}
+<section class="k9-on-pine k9-band">
   <div class="container" style="max-width: 44rem;">
     <h1 class="title is-2">{{ .Title }}</h1>
     {{- /* When and where, then who's coming (each dog links to its training records). */ -}}
@@ -28,8 +42,19 @@
     {{ partial "groupRequirements.html" . }}
     {{ partial "groupTiming.html" . }}
     <div class="content">
-      {{ .Content }}
+      {{ index $parts 0 | safeHTML }}
     </div>
+  </div>
+</section>
+{{ range $i, $b := $bands }}
+<section class="{{ cond (eq (mod $i 2) 0) "k9-on-black" "k9-on-pine" }} k9-band">
+  <div class="container content" style="max-width: 44rem;">
+    {{ $b | safeHTML }}
+  </div>
+</section>
+{{ end }}
+<section class="{{ cond (eq (mod (len $bands) 2) 0) "k9-on-black" "k9-on-pine" }} k9-band">
+  <div class="container" style="max-width: 44rem;">
     {{ partial "classSignups.html" . }}
     <a class="button is-primary" href="{{ "/faq/pricing/" | relURL }}">Pricing</a>
     <a class="button is-text" href="{{ "/group-classes/" | relURL }}">&larr; All group classes</a>

@@ -984,6 +984,39 @@ h1 > .k9-kicker {
 .k9-on-pine :is(.k9-num, .k9r-count) { color: var(--k9-accent); }
 .k9-on-pine .k9r-arrow:hover { background: var(--k9-gold); border-color: var(--k9-gold); color: var(--k9-pine); }
 
+// Black takes turns with pine on group class pages (group-classes/page.html).
+.k9-on-black {
+  padding: 4.5rem 1.5rem;
+  --k9-ink: #fff;
+  --k9-accent: var(--k9-gold);
+  --bulma-body-color: hsl(95, 12%, 90%);
+  --bulma-border: hsla(95, 12%, 90%, 0.2);
+  --bulma-link: var(--k9-ink);
+  --bulma-link-text: var(--k9-accent);
+  --bulma-strong-color: var(--k9-ink);
+  --bulma-text-strong: var(--k9-ink);
+  --bulma-content-heading-color: var(--k9-ink);
+  background: hsl(166, 12%, 7%);
+  color: var(--bulma-body-color);
+}
+.k9-on-black :is(.k9-h2, h2, h3) { color: var(--k9-ink); }
+// Class bands: tighter than the home page, and the drawings and flow boxes
+// take their fills from the band, not the page.
+.k9-band { padding: 2.5rem 1.5rem; }
+.k9-band.k9-on-pine {
+  --bulma-scheme-main: var(--k9-pine);
+  --bulma-scheme-main-bis: hsl(166, 31%, 23%);
+  --bulma-scheme-main-ter: hsl(166, 31%, 28%);
+  --bulma-text: hsl(95, 12%, 90%);
+}
+.k9-band.k9-on-black {
+  --bulma-scheme-main: hsl(166, 12%, 7%);
+  --bulma-scheme-main-bis: hsl(166, 12%, 13%);
+  --bulma-scheme-main-ter: hsl(166, 12%, 19%);
+  --bulma-text: hsl(95, 12%, 90%);
+}
+.k9-band .k9-cd svg { color: var(--bulma-text); }
+
 // Belt pages (/belts/): each belt, and each title's requirements, collapse under their headings
 // (layouts/_shortcodes/belt.html, rules.html)
 .k9-belt {
