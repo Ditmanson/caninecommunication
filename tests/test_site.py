@@ -833,6 +833,21 @@ class GroupClasses(unittest.TestCase):
             self.assertIn("Requirements to join", body, url)
             self.assertIn("Observe 2 group lessons", body, url)
 
+    def test_class_structure_on_schedule_and_every_class(self):
+        urls = ["/group-classes/"] + [u for u in re.findall(r'href="(/group-classes/[^"]+/)"', page("/group-classes/"))
+                                      if u != "/group-classes/archive/"]
+        for url in urls:
+            body = text(page(url))
+            self.assertIn("Class structure", body, url)
+            for line in ("5 minutes per warm-up", "10 minutes max", "10 minutes per task, per dog",
+                         "optional", "Griz and Denali go last"):
+                self.assertIn(line, body, url)
+
+    def test_hotwash_is_optional(self):
+        # Class pages after CLOCK aren't built in tests; check the template every plan copies.
+        with open(os.path.join(ROOT, ".claude/skills/group-lesson/sections/hotwash.md"), encoding="utf-8") as f:
+            self.assertIn("Hotwash (optional)", f.read())
+
     def test_schedule_in_main_menu_and_linked_from_group_lessons(self):
         self.assertIn('href="/group-classes/"', page("/"))
         self.assertIn('href="/group-classes/"', page("/archive/group-lessons/"))

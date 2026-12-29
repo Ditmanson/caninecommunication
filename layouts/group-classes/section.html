@@ -4,6 +4,7 @@
     <h1 class="title is-2">{{ .Title }}</h1>
     <div class="content">{{ .Content }}</div>
     {{ partial "groupRequirements.html" . }}
+    {{ partial "groupTiming.html" . }}
     {{ partial "classList.html" (dict "page" . "archive" false) }}
     <p><a class="button is-text" href="{{ "/group-classes/archive/" | relURL }}">Past classes &rarr;</a></p>
   </div>

@@ -27,7 +27,7 @@ Beginner nose work again, with a new warm-up: front foot awareness. Trailing and
 4. Q&A
 5. Trailing: runaways
 6. Tracking: scent pads
-7. Hotwash
+7. Hotwash (optional)
 {{< /flow >}}
 
 {{< class-diagram "legend" >}}
@@ -96,9 +96,11 @@ The dog works it nose down.
 
 Tracking is all positive reinforcement. The line can stop the dog, but it never corrects them. [Why](/services/tracking-white-belt-to-black-belt/#the-line-the-only-pressure).
 
-### 7. Hotwash
+### 7. Hotwash (optional)
 
-What did we like, and what needs changing? Then clean up.
+What did we like, and what needs changing? More questions are welcome here. Then clean up.
+
+Griz and Denali go last, with anyone who wants to stick around.
 
 ## Core values
 
