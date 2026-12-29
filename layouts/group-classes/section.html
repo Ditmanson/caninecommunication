@@ -5,6 +5,11 @@
     <div class="content">{{ .Content }}</div>
     {{ partial "groupRequirements.html" . }}
     {{ partial "groupTiming.html" . }}
+  </div>
+</section>
+<section class="k9-on-black k9-band">
+  <div class="container" style="max-width: 44rem;">
+    <h2 class="title is-4">Upcoming classes</h2>
     {{ partial "classList.html" (dict "page" . "archive" false) }}
     <p><a class="button is-text" href="{{ "/group-classes/archive/" | relURL }}">Past classes &rarr;</a></p>
   </div>
