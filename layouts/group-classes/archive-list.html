@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="section">
+  <div class="container" style="max-width: 44rem;">
+    <h1 class="title is-2">{{ .Title }}</h1>
+    <div class="content">{{ .Content }}</div>
+    {{ partial "classList.html" (dict "page" .Parent "archive" true) }}
+    <p><a class="button is-text" href="{{ "/group-classes/" | relURL }}">&larr; Upcoming classes</a></p>
+  </div>
+</section>
+{{ end }}

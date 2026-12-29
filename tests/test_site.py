@@ -800,7 +800,8 @@ class GroupClasses(unittest.TestCase):
         self.assertIn("$270 for 10 visits", text(page("/faq/pricing/")))
 
     def test_requirements_on_schedule_and_every_class(self):
-        urls = ["/group-classes/"] + re.findall(r'href="(/group-classes/[^"]+/)"', page("/group-classes/"))
+        urls = ["/group-classes/"] + [u for u in re.findall(r'href="(/group-classes/[^"]+/)"', page("/group-classes/"))
+                                      if u != "/group-classes/archive/"]
         self.assertGreaterEqual(len(urls), 3)
         for url in urls:
             body = text(page(url))
@@ -813,7 +814,7 @@ class GroupClasses(unittest.TestCase):
 
     def test_upcoming_class_is_listed_before_its_date(self):
         url = "/group-classes/2026-12-11-recall/"
-        self.assertIn(url, page("/group-classes/"))
+        self.assertIn(url, page("/group-classes/archive/"))
         body = text(page(url))
         self.assertIn("Friday, December 11, 2026 1pm", body)
         self.assertIn("google.com/maps?q=38.974978,-104.575311", page(url))
@@ -856,6 +857,34 @@ class GroupClasses(unittest.TestCase):
         self.assertIn("cf-turnstile", form)
         self.assertIn('id="signups"', html)
         self.assertIn("mustache", html)
+
+    @staticmethod
+    def class_rows(path):
+        """(href, hidden) for each class in a schedule list."""
+        html = page(path)
+        ul = html[html.index('class="k9-records k9-classes"'):]
+        ul = ul[:ul.index("</ul>")]
+        return [(re.search(r'href="([^"]+)"', li).group(1), " hidden" in li.split(">", 1)[0])
+                for li in re.findall(r"<li[^>]*>.*?</li>", ul, re.S)]
+
+    def test_schedule_shows_only_upcoming_classes(self):
+        # CLOCK is Dec 17: Dec 11 is past, Dec 18 is upcoming.
+        rows = dict(self.class_rows("/group-classes/"))
+        self.assertFalse(rows["/group-classes/2026-12-18-recall/"])
+        self.assertTrue(rows["/group-classes/2026-12-11-recall/"])
+
+    def test_archive_shows_only_past_classes(self):
+        rows = dict(self.class_rows("/group-classes/archive/"))
+        self.assertFalse(rows["/group-classes/2026-12-11-recall/"])
+        self.assertTrue(rows["/group-classes/2026-12-18-recall/"])
+
+    def test_schedule_and_archive_link_each_other(self):
+        self.assertIn('href="/group-classes/archive/"', page("/group-classes/"))
+        self.assertIn('href="/group-classes/"', page("/group-classes/archive/"))
+
+    def test_archive_is_not_a_class(self):
+        hrefs = [h for h, _ in self.class_rows("/group-classes/")]
+        self.assertNotIn("/group-classes/archive/", hrefs)
 
     def test_past_classes_keep_the_list_but_not_the_form(self):
         html = page("/group-classes/2026-12-11-recall/")
