@@ -22,6 +22,10 @@ Business/booking site of K9-Communication LLC — the professional, conversion-f
 - **Keep the chat agent in sync:** `BUSINESS_FACTS` in `lambda/chat-agent/handler.py` repeats prices, policies, booking paths, and contact info. When those change on the site, update it and redeploy.
 - **Still off:** Stripe (`paymentsLive: false`, see #7) and the Turnstile CAPTCHA (needs owner-created Cloudflare keys). Don't enable either without the owner.
 
+## Page colors
+
+Like the home page: every page's first section is pine (CSS: `main > section:first-child`), then each `##` section of the content takes a turn, black then pine (`_partials/bandedContent.html`, in place of `.Content`). Group class pages band at `###` too, from the class plan on. Buttons and links on dark bands are gold.
+
 ## Group classes
 
 `/group-classes/` lists only upcoming classes, soonest first; `/group-classes/archive/` lists past ones. Nothing is moved by hand: `_partials/classList.html` splits at the end of the class day (Mountain time) at build, and a small script re-checks in the browser, so the split stays right between deploys. Class URLs never change. New plans: the `group-lesson` skill.

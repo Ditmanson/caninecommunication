@@ -1,0 +1,7 @@
+{{- /* Page content with each ## section on its own full-width band, black then pine,
+       under the page's pine top. Use in place of {{ .Content }}: partial "bandedContent.html" .Content */ -}}
+{{- $b := partial "bands.html" (dict "content" .) -}}
+{{ $b.intro | safeHTML }}
+{{- range $i, $c := $b.bands }}
+<div class="k9-bleed {{ cond (eq (mod $i 2) 0) "k9-on-black" "k9-on-pine" }}">{{ $c | safeHTML }}</div>
+{{- end }}

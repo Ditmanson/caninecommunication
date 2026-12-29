@@ -1,18 +1,7 @@
 {{ define "main" }}
-{{- /* Bands like the home page: pine up top, then from the first heading (the class plan) each
-       section takes a turn, black then pine. A heading with nothing under it (## Belts, then
-       ### Heel) shares its band with the next one. */ -}}
-{{- $parts := split (replaceRE `(<h[23][\s>])` "\x1e$1" .Content) "\x1e" -}}
-{{- $bands := slice -}}{{- $carry := "" -}}
-{{- range after 1 $parts -}}
-  {{- $c := printf "%s%s" $carry . -}}
-  {{- if eq (trim (replaceRE `(?s)<h[23][^>]*>.*?</h[23]>` "" $c) " \n") "" -}}
-    {{- $carry = $c -}}
-  {{- else -}}
-    {{- $bands = $bands | append $c -}}{{- $carry = "" -}}
-  {{- end -}}
-{{- end -}}
-{{- with $carry }}{{ $bands = $bands | append . }}{{ end -}}
+{{- /* Pine up top, then from the class plan on each section takes a turn, black then pine. */ -}}
+{{- $b := partial "bands.html" (dict "content" .Content "levels" "23") -}}
+{{- $bands := $b.bands -}}
 <section class="k9-on-pine k9-band">
   <div class="container" style="max-width: 44rem;">
     <h1 class="title is-2">{{ .Title }}</h1>
@@ -42,7 +31,7 @@
     {{ partial "groupRequirements.html" . }}
     {{ partial "groupTiming.html" . }}
     <div class="content">
-      {{ index $parts 0 | safeHTML }}
+      {{ $b.intro | safeHTML }}
     </div>
   </div>
 </section>

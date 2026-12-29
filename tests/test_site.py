@@ -849,6 +849,13 @@ class GroupClasses(unittest.TestCase):
                          "optional", "Griz and Denali go last"):
                 self.assertIn(line, body, url)
 
+    def test_content_pages_band_by_section(self):
+        # Every ## section of a content page gets its own band: black, then pine, in turns.
+        for url in ("/services/recall-white-belt-to-black-belt/", "/about/", "/faq/pricing/"):
+            bands = re.findall(r'<div class="k9-bleed k9-(on-black|on-pine)">\s*<h2', page(url))
+            self.assertGreaterEqual(len(bands), 3, url)
+            self.assertEqual(bands, [("on-black", "on-pine")[i % 2] for i in range(len(bands))], url)
+
     def test_class_page_bands(self):
         # Like the home page: a pine top, then from the class plan on, black and pine take turns.
         html = page("/group-classes/2026-12-18-recall/")

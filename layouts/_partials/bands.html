@@ -1,0 +1,17 @@
+{{- /* Splits rendered content into bands, like the home page's alternating sections.
+       Returns dict "intro" (before the first heading) and "bands" (one per heading).
+       Only top-level headings (at a line start, not inside a shortcode's <summary>) count. "levels" picks the headings that start a band: "2" (default) or "23".
+       A heading with nothing under it (## Belts, then ### Heel) joins the next band. */ -}}
+{{- $levels := .levels | default "2" -}}
+{{- $parts := split (replaceRE (printf `(?m)^(<h[%s][\s>])` $levels) "\x1e$1" .content) "\x1e" -}}
+{{- $bands := slice -}}{{- $carry := "" -}}
+{{- range after 1 $parts -}}
+  {{- $c := printf "%s%s" $carry . -}}
+  {{- if eq (trim (replaceRE `(?s)<h[1-6][^>]*>.*?</h[1-6]>` "" $c) " \n") "" -}}
+    {{- $carry = $c -}}
+  {{- else -}}
+    {{- $bands = $bands | append $c -}}{{- $carry = "" -}}
+  {{- end -}}
+{{- end -}}
+{{- with $carry }}{{ $bands = $bands | append . }}{{ end -}}
+{{- return dict "intro" (index $parts 0) "bands" $bands -}}

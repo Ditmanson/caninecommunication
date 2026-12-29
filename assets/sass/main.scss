@@ -964,10 +964,10 @@ h1 > .k9-kicker {
 .k9-record-meta { font-size: 0.875rem; opacity: 0.75; }
 .k9-records .k9-record-meta { white-space: nowrap; }
 
-// Section colorways: the home page alternates pine and default. The pine one
-// rescopes Bulma's own color variables, so links, borders and strong text follow.
-.k9-on-pine {
-  padding: 4.5rem 1.5rem;
+// Section colorways: every page starts pine (its first section), then
+// sections take turns, like the home page. Dark bands rescope Bulma's own
+// color variables, so links, borders and strong text follow.
+@mixin k9-dark($bg) {
   --k9-ink: #fff;
   --k9-accent: var(--k9-gold);
   --bulma-body-color: hsl(95, 12%, 90%);
@@ -977,45 +977,45 @@ h1 > .k9-kicker {
   --bulma-strong-color: var(--k9-ink);
   --bulma-text-strong: var(--k9-ink);
   --bulma-content-heading-color: var(--k9-ink);
-  background: var(--k9-pine);
+  background: $bg;
   color: var(--bulma-body-color);
 }
-.k9-on-pine :is(.k9-h2, h2, h3, .k9r-title) { color: var(--k9-ink); }
+// Surfaces inside a band (side boxes, drawings, flow boxes) take their fills from it.
+@mixin k9-dark-surfaces($main, $bis, $ter) {
+  --bulma-scheme-main: #{$main};
+  --bulma-scheme-main-bis: #{$bis};
+  --bulma-scheme-main-ter: #{$ter};
+  --bulma-text: hsl(95, 12%, 90%);
+}
+$k9-black: hsl(166, 12%, 7%);
+@mixin k9-pine-surfaces { @include k9-dark-surfaces(var(--k9-pine), hsl(166, 31%, 23%), hsl(166, 31%, 28%)); }
+@mixin k9-black-surfaces { @include k9-dark-surfaces($k9-black, hsl(166, 12%, 13%), hsl(166, 12%, 19%)); }
+$k9-dark-bands: ".k9-on-pine, .k9-on-black, main > section:first-child";
+
+.k9-on-pine { padding: 4.5rem 1.5rem; @include k9-dark(var(--k9-pine)); }
+.k9-on-black { padding: 4.5rem 1.5rem; @include k9-dark($k9-black); }
+main > section:first-child:not(.k9-hero-ripple) { @include k9-dark(var(--k9-pine)); @include k9-pine-surfaces; }
+:is(#{$k9-dark-bands}) :is(.k9-h2, .k9-display, .title, h2, h3, .k9r-title) { color: var(--k9-ink); }
 .k9-on-pine :is(.k9-num, .k9r-count) { color: var(--k9-accent); }
 .k9-on-pine .k9r-arrow:hover { background: var(--k9-gold); border-color: var(--k9-gold); color: var(--k9-pine); }
+// Pine buttons would vanish on pine: dark bands use gold.
+:is(#{$k9-dark-bands}) .button.is-primary { background: var(--k9-gold); color: hsl(166, 31%, 14%); }
+:is(#{$k9-dark-bands}) .button.is-text { color: var(--bulma-body-color); }
 
-// Black takes turns with pine on group class pages (group-classes/page.html).
-.k9-on-black {
-  padding: 4.5rem 1.5rem;
-  --k9-ink: #fff;
-  --k9-accent: var(--k9-gold);
-  --bulma-body-color: hsl(95, 12%, 90%);
-  --bulma-border: hsla(95, 12%, 90%, 0.2);
-  --bulma-link: var(--k9-ink);
-  --bulma-link-text: var(--k9-accent);
-  --bulma-strong-color: var(--k9-ink);
-  --bulma-text-strong: var(--k9-ink);
-  --bulma-content-heading-color: var(--k9-ink);
-  background: hsl(166, 12%, 7%);
-  color: var(--bulma-body-color);
-}
-.k9-on-black :is(.k9-h2, h2, h3) { color: var(--k9-ink); }
-// Class bands: tighter than the home page, and the drawings and flow boxes
-// take their fills from the band, not the page.
+// Content bands (_partials/bandedContent.html, group-classes/page.html): tighter than the home page.
 .k9-band { padding: 2.5rem 1.5rem; }
-.k9-band.k9-on-pine {
-  --bulma-scheme-main: var(--k9-pine);
-  --bulma-scheme-main-bis: hsl(166, 31%, 23%);
-  --bulma-scheme-main-ter: hsl(166, 31%, 28%);
-  --bulma-text: hsl(95, 12%, 90%);
+:is(.k9-band, .k9-bleed).k9-on-pine { @include k9-pine-surfaces; }
+:is(.k9-band, .k9-bleed).k9-on-black { @include k9-black-surfaces; }
+:is(.k9-band, .k9-bleed) .k9-cd svg { color: var(--bulma-text); }
+// A band inside a page's column, its color bled out to the window edges.
+.k9-bleed {
+  padding: 2.5rem 0;
+  box-shadow: 0 0 0 100vmax var(--k9-band-bg);
+  clip-path: inset(0 -100vmax);
 }
-.k9-band.k9-on-black {
-  --bulma-scheme-main: hsl(166, 12%, 7%);
-  --bulma-scheme-main-bis: hsl(166, 12%, 13%);
-  --bulma-scheme-main-ter: hsl(166, 12%, 19%);
-  --bulma-text: hsl(95, 12%, 90%);
-}
-.k9-band .k9-cd svg { color: var(--bulma-text); }
+.k9-bleed.k9-on-pine { --k9-band-bg: var(--k9-pine); }
+.k9-bleed.k9-on-black { --k9-band-bg: #{$k9-black}; }
+.content .k9-bleed:not(:last-child) { margin-bottom: 0; }
 
 // Belt pages (/belts/): each belt, and each title's requirements, collapse under their headings
 // (layouts/_shortcodes/belt.html, rules.html)

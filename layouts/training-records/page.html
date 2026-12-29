@@ -14,7 +14,7 @@
       </p>
     {{ end }}
     <div class="content">
-      {{ .Content }}
+      {{ partial "bandedContent.html" .Content }}
     </div>
     {{ with .Params.link }}
       <a class="button is-primary" href="{{ . }}" target="_blank" rel="noopener">Visit {{ . | replaceRE "^https?://" "" }} &rarr;</a>

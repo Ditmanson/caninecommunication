@@ -3,7 +3,7 @@
   <div class="container">
     <h1 class="k9-display">{{ .Title }}</h1>
     <div class="content k9-prose mt-5">
-      {{ .Content }}
+      {{ partial "bandedContent.html" .Content }}
     </div>
     <a class="button is-warning is-medium mt-5" href="{{ "/book/" | relURL }}">Book a consult</a>
   </div>

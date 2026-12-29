@@ -4,7 +4,7 @@
 <section class="k9-hero">
   <div class="container" style="max-width: 44rem;">
     <h1 class="k9-display">{{ .Title }}</h1>
-    <div class="content k9-prose">{{ .Content }}</div>
+    <div class="content k9-prose">{{ partial "bandedContent.html" .Content }}</div>
     <ul class="k9-ratecard">
       {{ range .Pages.ByTitle }}
         <li><a href="{{ .RelPermalink }}"><span class="k9-rc-main"><strong>{{ .Title }}</strong>{{ .Params.summary }}</span></a></li>
