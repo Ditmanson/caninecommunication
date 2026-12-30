@@ -6,4 +6,7 @@
     <li class="k9-or"><strong>or</strong></li>
     <li>Observe 2 group lessons and talk to me about my training system and how it can help you and your dog.</li>
   </ul>
+  {{- with .Params.requirementsNote }}
+  <div class="k9-box-note">{{ . | markdownify }}</div>
+  {{- end }}
 </div>

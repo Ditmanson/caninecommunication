@@ -14,7 +14,7 @@
       {{ block "main" . }}{{ end }}
     </main>
 
-    {{ if not .IsHome }}
+    {{ if not (or .IsHome .Params.hideChat) }}
     <section class="section">
       <div class="container">
         {{ partial "chatWidget.html" . }}

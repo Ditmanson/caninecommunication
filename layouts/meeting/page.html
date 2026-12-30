@@ -1,0 +1,165 @@
+{{ define "main" }}
+{{- /* Unlisted page for one meeting: the owner's notes beside the live site sections
+       they are about. Notes are in the page's front matter; the open questions are
+       its body. Everything else is the site's own partials, so it stays current.
+       Color rule: pine and black = the same as the live site; winter blues = written for this page. */ -}}
+{{- $n := .Params.notes -}}
+<style>
+  .k9-cv.has-intro { grid-template-columns: auto minmax(0, 1fr); column-gap: 1.5rem; align-items: start; }
+  .k9-cv.has-intro .k9-cv-nav { grid-column: 1 / -1; }
+  .k9-cv.has-intro .k9-values.k9-hexes { width: calc(var(--hex-w) * 1.5); }
+  /* Winter blues: night sky, deep water, glacier, frost, ice, snow. */
+  main { --w-night: #0b1a30; --w-deep: #1b4a78; --w-glacier: #3b8fc4; --w-frost: #8fd6f5; --w-ice: #cfe9f7; --w-snow: #f3fafe; }
+  /* A note: a slab of ice on the pine and black. */
+  .k9-note, .k9-box-note {
+    padding: 1.25rem 1.5rem;
+    border-left: 8px solid var(--w-glacier);
+    border-radius: 6px;
+    background: linear-gradient(135deg, var(--w-snow), var(--w-ice) 60%, #a9d8f0);
+    color: var(--w-night);
+    line-height: 1.55;
+  }
+  .k9-note { max-width: 44rem; margin-block: 1.25rem 2.5rem; font-size: 1.2rem; }
+  .k9-cv-slide.k9-note { margin-block: 0; font-size: 1.1rem; }
+  .k9-box-note { margin-top: 1rem; font-size: 1.1rem; }
+  .k9-note p + p, .k9-box-note p + p { margin-top: 0.8em; }
+  .k9-note .k9-ratecard { border-color: var(--w-glacier); }
+  .k9-note .k9-ratecard li { border-color: var(--w-glacier); }
+  .k9-note .k9-ratecard a { padding-block: 1rem; font-size: 1rem; }
+  .k9-note .k9-rc-main strong { color: var(--w-deep); }
+  /* Whole sections that are new: the title, and the open questions. */
+  .k9-winter-top {
+    padding: 3rem 1.5rem 2.5rem;
+    border-bottom: 6px solid var(--w-frost);
+    background: linear-gradient(160deg, var(--w-night), var(--w-deep) 70%, var(--w-glacier));
+    color: var(--w-ice);
+  }
+  .k9-winter-top .k9-display { color: var(--w-snow); }
+  .k9-key { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; font-size: 1.1rem; }
+  .k9-key i { display: inline-block; width: 1.1rem; height: 1.1rem; margin-right: 0.5rem; border-radius: 3px; vertical-align: -0.15rem; border: 1px solid var(--w-ice); }
+  .k9-questions { border-top: 6px solid var(--w-frost); }
+  .k9-questions .k9-bleed {
+    --k9-ink: var(--w-frost);
+    --k9-accent: var(--w-frost);
+    --bulma-body-color: #e3f2fa;
+    --bulma-strong-color: var(--w-snow);
+    color: var(--bulma-body-color);
+    background: var(--k9-band-bg);
+  }
+  .k9-questions .k9-bleed.k9-on-black { --k9-band-bg: var(--w-night); }
+  .k9-questions .k9-bleed.k9-on-pine { --k9-band-bg: var(--w-deep); }
+  .k9-questions .k9-bleed h3 { color: var(--w-snow); }
+  .k9-questions li::marker { color: var(--w-frost); }
+  .k9-questions .k9-bleed > h2 { margin-top: 0; padding-top: 0; border-top: 0; }
+  @media (max-width: 480px) {
+    .k9-cv.has-intro { column-gap: 0.75rem; }
+    .k9-cv-slide.k9-note { padding: 0.9rem; font-size: 1rem; border-left-width: 5px; }
+    .k9-cv.has-intro .k9-values.k9-hexes { --hex-w: 3.75rem; }
+    .k9-hero-ripple .k9-pitch .k9-cv.has-intro .k9-hexes a { font-size: 0.6rem; padding: 0 0.15rem; }
+  }
+</style>
+
+<header class="k9-winter-top">
+  <div class="container">
+    <h1 class="k9-display">{{ .Title }}</h1>
+    <p class="k9-key">
+      <span><i style="background: var(--w-frost)"></i>Blue: my notes to you</span>
+      <span><i style="background: var(--k9-pine)"></i>Green and black: what&rsquo;s on my site now</span>
+    </p>
+  </div>
+</header>
+
+<section class="k9-hero k9-hero-ripple" id="core-values">
+  <svg class="k9-ripple" viewBox="0 0 800 800" aria-hidden="true" focusable="false">
+    <circle class="k9-ripple-drop" cx="400" cy="400" r="9"/>
+    <circle cx="400" cy="400" r="60"/><circle cx="400" cy="400" r="130"/><circle cx="400" cy="400" r="210"/><circle cx="400" cy="400" r="300"/><circle cx="400" cy="400" r="395"/>
+  </svg>
+  <div class="container">
+    <div class="k9-pitch">{{ partial "pitch.html" . }}</div>
+  </div>
+</section>
+
+<section class="k9-on-black" id="how-it-works">
+  <div class="container">
+    <h2 class="k9-h2">How it works</h2>
+    <div class="k9-note">{{ $n.howItWorks | markdownify }}</div>
+    {{ partial "training-system.html" site.Home }}
+  </div>
+</section>
+
+<section class="k9-on-pine" id="resume">
+  <div class="container">
+    {{- /* The note goes under the carousel's own heading. */}}
+    {{ replace (partial "resume.html" .) "</h2>" (printf `</h2><div class="k9-note">%s</div>` ($n.resume | markdownify)) 1 | safeHTML }}
+  </div>
+</section>
+
+{{ partial "video-stage-script.html" . }}
+
+<section class="k9-on-black" id="services">
+  <div class="container">
+    <h2 class="k9-h2">Services</h2>
+    <div class="k9-note mb-0">{{ $n.services | markdownify }}
+    {{- /* One card, in the services page's design, for the whole page. */}}
+    <ul class="k9-ratecard">
+      <li>
+        <a href="{{ "/services/" | relURL }}">
+          <span class="k9-rc-main">
+            <strong>White Belt to Black Belt lesson plans</strong>
+            <span class="k9-belts">⚪ White &rarr; ⚫ Black belt</span>
+            Recall, stay, fetch, heeling, tracking, and trailing.
+          </span>
+          <span class="k9-rc-price">All services</span>
+        </a>
+      </li>
+    </ul>
+    </div>
+  </div>
+</section>
+
+<section class="k9-on-pine" id="belts">
+  <div class="container">
+    <h2 class="k9-h2">The belts</h2>
+    {{- /* Same key as the group class sign-up form (_partials/classSignups.html). */}}
+    <ul class="k9-belt-key mb-5">
+      {{ range slice
+          (slice "white" "White" "Doesn't know it yet.")
+          (slice "blue" "Blue" "Does it on a cue, every time, with no distractions.")
+          (slice "purple" "Purple" "Bulletproof in the real world, around distractions.")
+          (slice "brown" "Brown" "Finish work: it looks as good as you want it to.")
+          (slice "black" "Black" "Brown belt, plus a title.") }}
+        <li><span class="k9-beltbar is-{{ index . 0 }}" aria-hidden="true"></span><strong>{{ index . 1 }}</strong><span>{{ index . 2 }}</span></li>
+      {{ end }}
+    </ul>
+    <div class="k9-note mb-0">{{ $n.belts | markdownify }}</div>
+  </div>
+</section>
+
+{{ with site.GetPage "/group-classes" }}
+<section class="k9-on-black" id="group-classes">
+  <div class="container">
+    <h2 class="k9-h2">Group classes</h2>
+    <div class="content k9-body">{{ .Content }}</div>
+    <div style="max-width: 44rem;">
+      {{ partial "groupRequirements.html" $ }}
+      {{ partial "groupTiming.html" $ }}
+    </div>
+  </div>
+</section>
+
+<section class="k9-on-pine" id="upcoming-classes">
+  <div class="container">
+    <h2 class="k9-h2">Upcoming classes</h2>
+    <div class="k9-note">{{ $n.upcoming | markdownify }}</div>
+    {{ partial "classList.html" (dict "page" . "archive" false) }}
+    <p><a class="button is-text" href="{{ "/group-classes/archive/" | relURL }}">Past classes &rarr;</a></p>
+  </div>
+</section>
+{{ end }}
+
+<div class="k9-questions" style="padding-inline: 1.5rem;">
+  <div class="container">
+    <div class="content k9-prose">{{ partial "bandedContent.html" .Content }}</div>
+  </div>
+</div>
+{{ end }}

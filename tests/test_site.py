@@ -161,6 +161,26 @@ class ReviewPage(unittest.TestCase):
         self.assertNotIn('href="/review/"', page("/"))
 
 
+class MeetingPage(unittest.TestCase):
+    """/tylermutto/: a hidden page for one meeting."""
+    def test_sections_in_order(self):
+        html = page("/tylermutto/")
+        ids = ["core-values", "how-it-works", "resume", "services", "belts", "group-classes",
+               "upcoming-classes", "what-i-dont-understand", "where-do-i-place-my-time", "goals"]
+        positions = [html.find(f'id="{i}"') for i in ids]
+        self.assertNotIn(-1, positions, dict(zip(ids, positions)))
+        self.assertEqual(positions, sorted(positions))
+
+    def test_hidden_from_the_rest_of_the_site(self):
+        self.assertIn('<meta name="robots" content="noindex', page("/tylermutto/"))
+        for root, _, files in os.walk(PUBLIC):
+            for name in files:
+                rel = os.path.relpath(os.path.join(root, name), PUBLIC)
+                if name.endswith((".html", ".json", ".xml", ".txt")) and not rel.startswith("tylermutto"):
+                    with open(os.path.join(root, name), encoding="utf-8") as f:
+                        self.assertNotIn("tylermutto", f.read(), rel)
+
+
 class ChatIndex(unittest.TestCase):
     """index.json feeds the chat agent's search_site_content tool."""
     def setUp(self):

@@ -8,4 +8,7 @@
     <li><strong>Hotwash:</strong> optional.</li>
     <li><strong>Griz and Denali go last,</strong> after the optional hotwash, with anyone who wants to stick around.</li>
   </ul>
+  {{- with .Params.structureNote }}
+  <div class="k9-box-note">{{ . | markdownify }}</div>
+  {{- end }}
 </div>
