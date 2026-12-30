@@ -162,9 +162,9 @@ class ReviewPage(unittest.TestCase):
 
 
 class MeetingPage(unittest.TestCase):
-    """/tylermutto/: a hidden page for one meeting."""
+    """/tylermuto/: a hidden page for one meeting."""
     def test_sections_in_order(self):
-        html = page("/tylermutto/")
+        html = page("/tylermuto/")
         ids = ["core-values", "how-it-works", "resume", "services", "belts", "group-classes",
                "upcoming-classes", "what-i-dont-understand", "where-do-i-place-my-time", "goals"]
         positions = [html.find(f'id="{i}"') for i in ids]
@@ -172,13 +172,13 @@ class MeetingPage(unittest.TestCase):
         self.assertEqual(positions, sorted(positions))
 
     def test_hidden_from_the_rest_of_the_site(self):
-        self.assertIn('<meta name="robots" content="noindex', page("/tylermutto/"))
+        self.assertIn('<meta name="robots" content="noindex', page("/tylermuto/"))
         for root, _, files in os.walk(PUBLIC):
             for name in files:
                 rel = os.path.relpath(os.path.join(root, name), PUBLIC)
-                if name.endswith((".html", ".json", ".xml", ".txt")) and not rel.startswith("tylermutto"):
+                if name.endswith((".html", ".json", ".xml", ".txt")) and not rel.startswith(("tylermuto", "tylermutto")):
                     with open(os.path.join(root, name), encoding="utf-8") as f:
-                        self.assertNotIn("tylermutto", f.read(), rel)
+                        self.assertNotIn("tylermuto", f.read(), rel)
 
 
 class ChatIndex(unittest.TestCase):

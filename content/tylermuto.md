@@ -2,6 +2,7 @@
 title: "How I think about my business"
 description: "Meeting notes."
 type: "meeting"
+aliases: ["/tylermutto/"]  # first URL, misspelled
 # Hidden: noindex, and never listed anywhere (sitemap, RSS, chat index).
 unlisted: true
 hideChat: true
