@@ -76,7 +76,7 @@ More: [Heeling: White Belt to Black Belt](/services/heeling-white-belt-to-black-
 | Belt | Your dog |
 | -- | -- |
 | ⚪ White | Green, fresh off the street. No expectations. |
-| 🔵 Blue | Sits and downs on cue, every time, with no distractions. Thinks *stay* is a separate command. |
+| 🔵 Blue | Sits and downs on cue consistently, in a distraction-free environment. Thinks *stay* is a separate command. |
 | 🟣 Purple | Bulletproof in the real world: holds it at a restaurant, a store, or with an unruly dog walking by. |
 | 🟤 Brown | Pristine, and in motion: out of a heel while you keep moving, or out of another command. Stops dead in their tracks. |
 | ⚫ Black | Brown belt + competition title. |

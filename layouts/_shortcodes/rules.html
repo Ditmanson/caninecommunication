@@ -1,4 +1,4 @@
-{{- /* {{< rules "IGP" >}} ... {{< rules-end >}}: one title's requirements, collapsed under its heading inside a belt. */ -}}
-{{- $title := .Get 0 -}}
-<details class="k9-rules">
-<summary><h3 id="{{ $title | anchorize }}">{{ $title }}</h3></summary>
+{{- /* {{< rules "IGP" >}} ... {{< slide-end >}}: one title's requirements, inside a black belt. Several go in a {{< carousel "Titles" "tabs" >}}. */ -}}
+{{- $t := .Get 0 -}}
+<div class="k9-slide is-rules" data-label="{{ $t }}" data-name="{{ $t }}"><div class="k9-slide-head"><h3 id="{{ $t | anchorize }}">{{ $t }}</h3></div>
+<div class="k9-slide-body">

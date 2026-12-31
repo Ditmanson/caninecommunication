@@ -11,7 +11,7 @@ aliases: ["/services/e-collar-bootcamp/", "/archive/e-collar-bootcamp/"]
 
 ## Prerequisite: a blue belt recall
 
-Your dog comes when called, on a cue, every time, in a distraction free environment. That's a [blue belt recall](/services/recall-white-belt-to-black-belt/). The e-collar doesn't teach a recall. It carries one your dog already knows out into the world, at a distance.
+Your dog comes when called, on a cue, consistently, in a distraction-free environment. That's a [blue belt recall](/services/recall-white-belt-to-black-belt/). The e-collar doesn't teach a recall. It carries one your dog already knows out into the world, at a distance.
 
 ## Off-leash freedom, responsibly
 

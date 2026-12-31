@@ -15,14 +15,6 @@ Ask a dog owner whether their dog comes when called, and you'll usually get an a
 
 So I've started evaluating dogs, and their techniques, the way a martial arts coach evaluates a student. This is the first in a series, and it starts with the skill everything else depends on.
 
-| Belt | Your dog |
-| -- | -- |
-| ⚪ White | Fresh off the street. Can't assume they know anything. |
-| 🔵 Blue | Comes on cue, every time, with no distractions. Might still be slow. |
-| 🟣 Purple | Fast, bulletproof in the real world. Comes past dogs, people, and distractions. Cue wakes them from a nap. |
-| 🟤 Brown | Recall with style. Comes to a front or heel, and looks good doing it anywhere. |
-| ⚫ Black | Brown belt + competition title. |
-
 ## How a dog moves up
 
 - **⚪ to 🔵:** Luring and reward training first. Then we [train under stress](https://www.youtube.com/watch?v=qUJsWjfZWYE): leash pressure, then a reward, so the dog learns to deal with stress by doing something goal oriented.
@@ -30,7 +22,11 @@ So I've started evaluating dogs, and their techniques, the way a martial arts co
 - **🟣 to 🟤:** Finish work. When it looks as good as we want it to, we take it back out into the real world.
 - **🟤 to ⚫:** Find a trial, review the criteria it asks for, and train for that.
 
-{{< belt "⚪ White belt" >}}
+## The belts
+
+{{< carousel "The belts" >}}
+
+{{< belt "White" "Fresh off the street. Can't assume they know anything." >}}
 
 Fresh off the street. We can't assume this dog knows *anything*.
 
@@ -58,9 +54,9 @@ Pressure, then a reward when they get it right. The dog learns to handle stress 
 
 The vibe here is patience and discomfort, not pain and intensity. We're not punishing the dog. We're guiding them.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🔵 Blue belt" >}}
+{{< belt "Blue" "Comes on cue consistently, in a distraction-free environment. Might still be slow." >}}
 
 This dog has a recall. Kind of.
 
@@ -79,9 +75,9 @@ The move here: **take it out into the world.** Leash pressure around distraction
 - Maybe start moving back to a [slip collar](/faq/slip-collar/) for the stuff the dog knows well.
 - Kids over a certain age can start initial leash yielding.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🟣 Purple belt" >}}
+{{< belt "Purple" "Fast, bulletproof in the real world. Comes past dogs, people, and distractions. Cue wakes them from a nap." >}}
 
 Now we're cooking. Drive, plus a bulletproof recall. This dog is cool with frustration drills, and a verbal cue can switch them on from a nap. It works out in the real world, past other dogs, people, and whatever else is going on.
 
@@ -89,9 +85,9 @@ Younger kids can call the dog now too.
 
 To earn brown, it's time for **finish work.** Let's add some style. Instead of "come to my general area," it's come to a *front*, or a *heel*, or some other position. When it looks as good as we want it to, we take it back out into the real world.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🟤 Brown belt" >}}
+{{< belt "Brown" "Recall with style. Comes to a front or heel, and looks good doing it anywhere." >}}
 
 This dog recalls *with style*: fast and straight to a front or a heel, and it looks just as good out in the world as it does in the yard. They've mastered recall, full stop.
 
@@ -101,13 +97,15 @@ From here, we work on whatever's fun. Nothing's holding us back. We go looking f
 
 To earn black, we find a trial, review the criteria it asks for, and train for that.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "⚫ Black belt" >}}
+{{< belt "Black" "Brown belt + competition title." >}}
 
 Brown belt recall, plus a title and a score from a competition. This dog has earned the right to be called a champion.
 
 Every obedience sport tests the recall. Here's what each one asks for.
+
+{{< carousel "Titles" "tabs" >}}
 
 {{< rules "BH and IGP" >}}
 
@@ -120,7 +118,7 @@ Full rules: [USCA IGP rulebook](https://www.germanshepherddog.com/wp-content/upl
 
 The dog comes fast and straight to a front, then finishes to heel, around you or with a flip.
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "AKC obedience" >}}
 
@@ -132,13 +130,13 @@ Full rules: [AKC obedience regulations](https://images.akc.org/pdf/rulebooks/RO2
 | CDX (Open) | Drop on recall: 30 points, the dog downs halfway in on your cue |
 | UD (Utility) | Signal exercise, and the moving stand, which ends with a recall straight to heel |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "AKC rally" >}}
 
 Recalls show up as signs on the course: call to front, and finishes back to heel. Full rules: [AKC rally regulations](https://images.akc.org/pdf/Rally_Regulations_and_Judges_Guidelines.pdf).
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "French Ring" >}}
 
@@ -151,7 +149,7 @@ The hardest recall in dog sports. Full rules: [NARA French Ring rules](https://r
 
 At every level, the dog is called back to heel after each exercise with one command, or one blow of a whistle.
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "PSA PDC" >}}
 
@@ -162,9 +160,13 @@ All on leash. Full rules: [PSA rulebook](https://psak9-as.org/wp-content/uploads
 | Recall, from a sit, down, or stand out of motion | 7 |
 | Finish: a front and finish, or straight to heel | 3 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
-{{< belt-end >}}
+{{< carousel-end >}}
+
+{{< slide-end >}}
+
+{{< carousel-end >}}
 
 ## So, what belt is your dog?
 

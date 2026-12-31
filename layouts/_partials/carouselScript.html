@@ -1,0 +1,60 @@
+{{- /* Controls for every .k9-carousel on the page. Include once, after the carousels: it runs before the
+       browser paints, so slides don't flash. A link to anything inside a slide (#blue-belt) opens that slide. */ -}}
+<script>
+(function () {
+  function button(cls, label, html) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = cls; b.innerHTML = html || "";
+    if (label) b.setAttribute("aria-label", label);
+    return b;
+  }
+  document.querySelectorAll(".k9-carousel").forEach(function (root) {
+    var slides = Array.from(root.children).filter(function (el) { return el.classList.contains("k9-slide"); });
+    var n = slides.length, at = 0, tabs = root.classList.contains("is-tabs"), short = root.classList.contains("is-short");
+    if (n < 2) return;
+    var nav = document.createElement("div"); nav.className = "k9-car-nav";
+    var dots = document.createElement("div"); dots.className = "k9-car-dots";
+    slides.forEach(function (s, i) {
+      var color = s.className.replace("k9-slide", "").trim();
+      var b = button("k9-car-dot " + color, s.dataset.name);
+      if (color === "is-level" || tabs) b.textContent = s.dataset.label;
+      b.onclick = function () { show(i); };
+      dots.append(b);
+    });
+    var prev = button("k9r-arrow", "Previous", {{ partial "resume-icon.html" "prev" | string }});
+    var next = button("k9r-arrow", "Next", {{ partial "resume-icon.html" "next" | string }});
+    prev.onclick = function () { show((at + n - 1) % n); };
+    next.onclick = function () { show((at + 1) % n); };
+    if (tabs) nav.append(dots); else nav.append(prev, dots, next);
+    // Long slides get their controls on top, plus a Next at the bottom that returns to the top.
+    var foot;
+    if (short) root.append(nav); else root.prepend(nav);
+    if (!short && !tabs) {
+      foot = button("button is-primary k9-car-foot");
+      foot.onclick = function () { show(at + 1); root.scrollIntoView(); };
+      root.append(foot);
+    }
+    function show(i) {
+      if (i !== at) slides[at].querySelectorAll("iframe").forEach(function (f) { f.src = f.src; }); // stop its video
+      at = i;
+      slides.forEach(function (s, k) { s.hidden = k !== i; });
+      Array.from(dots.children).forEach(function (b, k) { b.setAttribute("aria-current", k === i); });
+      if (foot) { foot.hidden = i === n - 1; if (i < n - 1) foot.textContent = "Next: " + slides[i + 1].dataset.name; }
+      if (root.dataset.input) {
+        document.getElementById(root.dataset.input).value = slides[i].dataset.label;
+        document.getElementById(root.dataset.output).textContent = slides[i].dataset.label;
+      }
+    }
+    slides.forEach(function (s, i) { s.k9show = function () { show(i); }; });
+    show(0);
+  });
+  function openHash() {
+    var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
+    if (!el || !el.closest(".k9-slide")) return;
+    for (var s = el.closest(".k9-slide"); s; s = s.parentElement.closest(".k9-slide")) if (s.k9show) s.k9show();
+    el.scrollIntoView();
+  }
+  addEventListener("hashchange", openHash);
+  openHash();
+})();
+</script>

@@ -1,0 +1,24 @@
+{{- $s := "l3.5 7.5 8 1-6 5.5 1.5 8-7-4-7 4 1.5-8-6-5.5 8-1z" -}}
+<svg viewBox="0 0 620 330" role="img" aria-label="Place casting: the handler stands behind a plank, home plate, with the dog on it facing them. Three place surfaces sit in different directions. Cast the dog to a place, reward there, recall to the plank, reward there.">
+  <defs><marker id="cd-arrow-pc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+  <g class="k9-cd-txt">
+    <circle class="k9-cd-h" cx="310" cy="290" r="11"/>
+    <rect class="k9-cd-foot" x="280" y="256" width="60" height="12" rx="2"/>
+    <path class="k9-cd-h" d="M300 228 L320 228 L310 248z"/>
+    <text x="225" y="267">home plate</text>
+    <rect class="k9-cd-foot" x="50" y="120" width="70" height="28" rx="3"/>
+    <text x="85" y="172">place</text>
+    <rect class="k9-cd-foot" x="275" y="40" width="70" height="28" rx="3"/>
+    <text x="310" y="28">place</text>
+    <rect class="k9-cd-foot" x="500" y="120" width="70" height="28" rx="3"/>
+    <text x="535" y="172">place</text>
+    <path class="k9-cd-move" d="M325 222 Q380 130 490 130" marker-end="url(#cd-arrow-pc)"/>
+    <text x="375" y="130">1 cast</text>
+    <path class="k9-cd-star k9-cd-gold" d="M535 84{{ $s }}"/>
+    <text x="535" y="72">2 reward</text>
+    <path class="k9-cd-move" d="M505 158 Q460 235 352 256" marker-end="url(#cd-arrow-pc)"/>
+    <text x="482" y="232">3 recall</text>
+    <path class="k9-cd-star k9-cd-gold" d="M365 280{{ $s }}"/>
+    <text x="418" y="296">4 reward</text>
+  </g>
+</svg>

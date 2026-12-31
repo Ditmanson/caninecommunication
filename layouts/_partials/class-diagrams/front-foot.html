@@ -1,0 +1,20 @@
+{{- $s := "l3.5 7.5 8 1-6 5.5 1.5 8-7-4-7 4 1.5-8-6-5.5 8-1z" -}}
+<svg viewBox="0 0 620 230" role="img" aria-label="Front foot awareness: lure the dog until their front paws are on the item, mark Good and feed there, then mark Yes and toss food away, and repeat.">
+  <defs><marker id="cd-arrow-ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+  <g class="k9-cd-txt">
+    <path class="k9-cd-h" d="M55 122 L77 132 L55 142z"/>
+    <path class="k9-cd-move" d="M90 132h135" marker-end="url(#cd-arrow-ff)"/>
+    <text x="155" y="118">1 lure</text>
+    <rect class="k9-cd-foot" x="262" y="124" width="60" height="16" rx="2"/>
+    <path class="k9-cd-h" d="M246 122 L272 132 L246 142z"/>
+    <text x="280" y="164" class="k9-cd-sm">front paws on</text>
+    <circle class="k9-cd-h" cx="350" cy="132" r="11"/>
+    <path class="k9-cd-star k9-cd-food" d="M292 88{{ $s }}"/>
+    <text x="285" y="74">2 "Good", feed</text>
+    <path class="k9-cd-toss" d="M364 122 Q445 50 525 112" marker-end="url(#cd-arrow-ff)"/>
+    <path class="k9-cd-star k9-cd-dyn" d="M542 114{{ $s }}"/>
+    <text x="450" y="66">3 "Yes", toss</text>
+    <path class="k9-cd-move" d="M530 152 Q310 240 75 156" marker-end="url(#cd-arrow-ff)"/>
+    <text x="305" y="220">4 repeat</text>
+  </g>
+</svg>

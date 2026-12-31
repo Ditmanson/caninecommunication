@@ -1,7 +1,7 @@
 {{- /* Group class sign-ups: who's coming, and the form to join. Same model as griz.sh
        Comments (../k9-blog/docs/comments.md): the same AppSync API and table, keyed by
        this page's path, with Turnstile on every post. A sign-up is a Comment:
-       name = "Handler & Dog", comment = "<Behavior>: <Belt> belt · <Reactivity>[ · <optional note>]".
+       name = "Handler & Dog", comment = "<Behavior>: <Belt> belt · <Reactivity, ...>[ · <optional note>]".
        The form only shows until the class day (as of the last build). */ -}}
 {{- $behavior := .Params.behavior | default "" -}}
 {{- $label := cond (ne $behavior "") (printf "%s belt" (title $behavior)) "Belt" -}}
@@ -59,13 +59,14 @@ function buildSignupHeaders() {
 
 function buildSignupVals() {
     var v = function (id) { return document.getElementById(id).value.trim(); };
+    var reactivity = Array.from(document.querySelectorAll("#signupReactivity input:checked"), function (box) { return box.value; });
     return {
         query: "mutation CreateComment($input: CreateGrizcommentsInput!) { createGrizcomments(input: $input) { id name comment postSlug createdAt approved } }",
         variables: {
             input: {
                 id: crypto.randomUUID(),
                 name: v("signupHandler") + " & " + v("signupDog"),
-                comment: {{ $label }} + ": " + v("signupBelt") + " · " + v("signupReactivity")
+                comment: {{ $label }} + ": " + v("signupBelt") + " · " + (reactivity.join(", ") || "Not reactive")
                     + (v("signupNote") ? " · " + v("signupNote") : ""),
                 url: {{ site.BaseURL }},
                 postSlug: window.location.pathname,
@@ -133,17 +134,6 @@ document.addEventListener('alpine:init', function () {
         hx-headers="js:{...buildSignupHeaders()}"
         hx-vals="js:{...buildSignupVals()}"
     >
-        {{- /* The belts in one line each, same wording as the lesson plan questionnaire. */}}
-        <ul class="k9-belt-key">
-          {{ range slice
-              (slice "white" "White" "Doesn't know it yet.")
-              (slice "blue" "Blue" "Does it on a cue, every time, with no distractions.")
-              (slice "purple" "Purple" "Bulletproof in the real world, around distractions.")
-              (slice "brown" "Brown" "Finish work: it looks as good as you want it to.")
-              (slice "black" "Black" "Brown belt, plus a title.") }}
-            <li><span class="k9-beltbar is-{{ index . 0 }}" aria-hidden="true"></span><strong>{{ index . 1 }}</strong><span>{{ index . 2 }}</span></li>
-          {{ end }}
-        </ul>
 
         <div class="columns is-mobile mb-0">
             <div class="column field">
@@ -156,30 +146,23 @@ document.addEventListener('alpine:init', function () {
             </div>
         </div>
 
-        <div class="columns is-mobile">
-            <div class="column field">
-            <label class="label" for="signupBelt">{{ $label }}</label>
-            <div class="control"><div class="select is-fullwidth">
-                <select id="signupBelt" required>
-                    <option selected>White</option>
-                    {{ range slice "Blue" "Purple" "Brown" "Black" }}<option>{{ . }}</option>{{ end }}
-                </select>
-            </div></div>
+        <div class="field">
+            <p class="label">What belt is your dog?</p>
+            {{ partial "beltPicker.html" (dict "label" $label) }}
             {{ with and $behavior (site.GetPage (printf "/services/%s-white-belt-to-black-belt" $behavior)) }}
             <p class="help">Not sure? See the <a href="{{ .RelPermalink }}">{{ .Title }}</a>.</p>
             {{ end }}
         </div>
 
-            <div class="column field">
-            <label class="label" for="signupReactivity">Reactivity</label>
-            <div class="control"><div class="select is-fullwidth">
-                <select id="signupReactivity">
-                    {{ range slice "Too friendly" "Grumpy" "Dog hater" "People hater" }}<option>{{ . }}</option>{{ end }}
-                    <option selected>Not reactive</option>
-                </select>
-            </div></div>
-        </div>
-        </div>
+        {{- /* None checked posts "Not reactive". */}}
+        <fieldset class="field" id="signupReactivity">
+            <legend class="label">Reactivity <span class="has-text-weight-normal">(check all that apply, or leave blank if not reactive)</span></legend>
+            <div class="k9-checks">
+                {{ range slice "Needs muzzle" "Too friendly" "Occasionally grumpy" "Dog aggressive" "Spatial sensitivity" "Fearful" }}
+                <label><input type="checkbox" value="{{ . }}"> {{ . }}</label>
+                {{ end }}
+            </div>
+        </fieldset>
 
         <div class="field">
             <label class="label" for="signupNote">Comment <span class="has-text-weight-normal">(optional)</span></label>

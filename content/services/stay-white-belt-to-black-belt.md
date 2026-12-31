@@ -13,14 +13,6 @@ aliases: ["/services/bulletproof-positions/", "/belts/positions/"]
 
 This is part of my belts series, where I evaluate a dog, and their techniques, like a martial arts student. We've done [recall](/services/recall-white-belt-to-black-belt/) and [fetch](/services/fetch-white-belt-to-black-belt/). Now it's *stay*, in the obedience positions: *sit*, *down*, *stand*, and *place*.
 
-| Belt | Your dog |
-| -- | -- |
-| ⚪ White | Green, fresh off the street. No expectations. |
-| 🔵 Blue | Sits and downs on cue, every time, with no distractions. Thinks *stay* is a separate command. |
-| 🟣 Purple | Bulletproof in the real world: holds it at a restaurant, a store, or with an unruly dog walking by. |
-| 🟤 Brown | Pristine, and in motion: out of a heel while you keep moving, or out of another command. Stops dead in their tracks. |
-| ⚫ Black | Brown belt + competition title. |
-
 ## How a dog moves up
 
 - **⚪ to 🔵:** Luring and reward training first. Then we [train under stress](https://www.youtube.com/watch?v=qUJsWjfZWYE): leash pressure, then a reward, so the dog learns to deal with stress by doing something goal oriented.
@@ -28,7 +20,11 @@ This is part of my belts series, where I evaluate a dog, and their techniques, l
 - **🟣 to 🟤:** In motion. We ask for the position out of a heel, or in the middle of another command. When it looks as good as we want it to, we take it back out into the real world.
 - **🟤 to ⚫:** Find a trial, review the criteria it asks for, and train for that.
 
-{{< belt "⚪ White belt" >}}
+## The belts
+
+{{< carousel "The belts" >}}
+
+{{< belt "White" "Green, fresh off the street. No expectations." >}}
 
 Green, fresh off the street. No expectations.
 
@@ -58,9 +54,9 @@ Pressure, then a reward when they get it right. The dog learns to handle stress 
 
 Patience and discomfort, not pain and intensity.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🔵 Blue belt" >}}
+{{< belt "Blue" "Sits and downs on cue consistently, in a distraction-free environment. Thinks *stay* is a separate command." >}}
 
 This dog sits and downs on cue. We got there with cookies and leash pressure, and now the word does the work. They either stand too, or the handler doesn't care about stand. Either way, the positions we have are the ones we're keeping.
 
@@ -77,9 +73,9 @@ Then, to earn purple, we take it out into **the real world.** *Down* at a restau
 
 This is where you realize how useful these are. Setting the leash down at Lowe's while you check out. Downing your dog when you need to make a phone call.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🟣 Purple belt" >}}
+{{< belt "Purple" "Bulletproof in the real world: holds it at a restaurant, a store, or with an unruly dog walking by." >}}
 
 Dang, we're doing good now. The dog's solid with distance and duration, bulletproof out in the real world, around other dogs and people. Now they need to do it when we're dynamic and look interesting. Like when they need to wait while we run for a ball rolling toward the road.
 
@@ -90,9 +86,9 @@ To earn brown, we put the positions **in motion.** We ask for them while the dog
 
 Every rep has to look right. When it looks as good as we want it to, we take it back out into the real world.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🟤 Brown belt" >}}
+{{< belt "Brown" "Pristine, and in motion: out of a heel while you keep moving, or out of another command. Stops dead in their tracks." >}}
 
 Our dog's positions are pristine. These aren't commands anymore. This is effective communication: stopping our dog dead in their tracks, and looking good doing it.
 
@@ -100,13 +96,15 @@ We have perfect composure, and brown belt handlers are always looking for new wa
 
 To earn black, we find a trial, review the criteria it asks for, and train for that.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "⚫ Black belt" >}}
+{{< belt "Black" "Brown belt + competition title." >}}
 
 Brown belt positions, plus a title and a score from a competition. This dog has earned the right to be called a champion.
 
 Every obedience sport tests positions. Here's what each one asks for.
+
+{{< carousel "Titles" "tabs" >}}
 
 {{< rules "BH and IGP" >}}
 
@@ -120,7 +118,7 @@ The handler walks away and leaves the dog in position. The 30 paces are for the 
 | Send out with down | | 10 | 10 | 10 |
 | Down under distraction | 10 | 10 | 10 | 10 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "AKC obedience" >}}
 
@@ -132,13 +130,13 @@ Full rules: [AKC obedience regulations](https://images.akc.org/pdf/rulebooks/RO2
 | CDX (Open) | Command discrimination (stand, down, sit at a distance), drop on recall, stand stay |
 | UD (Utility) | Signal exercise (stand, down, sit, by hand signal only), moving stand and exam |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "AKC rally" >}}
 
 Every rally course has 3-7 stationary signs: sits, downs, stands, and changes between them, done in heel. Full rules: [AKC rally regulations](https://images.akc.org/pdf/Rally_Regulations_and_Judges_Guidelines.pdf).
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "French Ring" >}}
 
@@ -149,7 +147,7 @@ The positions exercise is the big one: the handler stands 18 meters away and cal
 | Positions at 18 meters | | 20, sit and down | 20, sit, down, and stand | 20, sit, down, and stand |
 | Absence: 1 minute, handler out of sight | 10, down | 10, down | 10, sit or down | 10, sit or down |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "PSA PDC" >}}
 
@@ -162,9 +160,13 @@ All on leash. Full rules: [PSA rulebook](https://psak9-as.org/wp-content/uploads
 | Halt (sit at heel) | 2 |
 | Motion exercise: sit, down, or stand while the handler walks on | 3 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
-{{< belt-end >}}
+{{< carousel-end >}}
+
+{{< slide-end >}}
+
+{{< carousel-end >}}
 
 ## So, what belt is your dog?
 

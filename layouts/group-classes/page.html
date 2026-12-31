@@ -45,6 +45,7 @@
 <section class="{{ cond (eq (mod (len $bands) 2) 0) "k9-on-black" "k9-on-pine" }} k9-band">
   <div class="container" style="max-width: 44rem;">
     {{ partial "classSignups.html" . }}
+    {{ partial "carouselScript.html" . }}
     <a class="button is-primary" href="{{ "/faq/pricing/" | relURL }}">Pricing</a>
     <a class="button is-text" href="{{ "/group-classes/" | relURL }}">&larr; All group classes</a>
   </div>

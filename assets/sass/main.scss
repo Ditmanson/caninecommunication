@@ -975,6 +975,7 @@ h1 > .k9-kicker {
   --bulma-link: var(--k9-ink);
   --bulma-link-text: var(--k9-accent);
   --bulma-strong-color: var(--k9-ink);
+  --bulma-label-color: var(--k9-ink);
   --bulma-text-strong: var(--k9-ink);
   --bulma-content-heading-color: var(--k9-ink);
   --bulma-content-table-cell-heading-color: var(--k9-ink);
@@ -1018,44 +1019,56 @@ main > section:first-child:not(.k9-hero-ripple) { @include k9-dark(var(--k9-pine
 .k9-bleed.k9-on-black { --k9-band-bg: #{$k9-black}; }
 .content .k9-bleed:not(:last-child) { margin-bottom: 0; }
 
-// Belt pages (/belts/): each belt, and each title's requirements, collapse under their headings
-// (layouts/_shortcodes/belt.html, rules.html)
-.k9-belt {
-  margin-block: 0.75rem;
-  border: 1px solid var(--bulma-scheme-main-ter);
-  border-left: 4px solid var(--k9-gold);
-  border-radius: 6px;
+// Carousels (_shortcodes/carousel.html, _partials/carouselScript.html): belts, levels, and titles, one slide at a time.
+.k9-slide { overflow: hidden; margin-block: 0.75rem; border-radius: 8px; background: var(--bulma-scheme-main-bis); }
+.is-white { --b: #fff; --t: #16211e; --tab: #111; }
+.is-blue { --b: #2f6fd6; --t: #fff; --tab: #111; }
+.is-purple { --b: #8a3fc0; --t: #fff; --tab: #111; }
+.is-brown { --b: #8a5a35; --t: #fff; --tab: #111; }
+.is-black { --b: #111; --t: #fff; --tab: #c62828; }
+.is-level, .is-rules { --b: var(--k9-gold); --t: #16211e; --tab: var(--k9-gold); }
+// The slide's heading is a belt: solid color, rank tab near the end.
+.k9-slide-head {
+  padding: 1rem 6rem 1rem 1.25rem;
+  background: linear-gradient(to right, var(--b) 0 calc(100% - 4.5rem), var(--tab) 0 calc(100% - 2.25rem), var(--b) 0);
 }
-.k9-belt > summary,
-.k9-rules > summary {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  cursor: pointer;
-  list-style: none;
+.is-level > .k9-slide-head, .is-rules > .k9-slide-head { padding-right: 1.25rem; }
+.k9-carousel .k9-slide .k9-slide-head :is(h2, h3, p) {
+  margin: 0; padding: 0; border: 0;
+  color: var(--t);
+  font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 2.1rem; line-height: 1.05;
 }
-.k9-belt > summary::-webkit-details-marker,
-.k9-rules > summary::-webkit-details-marker { display: none; }
-.k9-belt > summary::after,
-.k9-rules > summary::after {
-  content: "+";
-  margin-left: auto;
-  font-size: 1.5rem;
-  line-height: 1;
+.k9-slide.is-rules { margin-block: 0; background: none; }
+.k9-slide.is-rules > .k9-slide-head { background: none; padding: 0.75rem 0 0; }
+.k9-carousel .k9-slide.is-rules > .k9-slide-head h3 { color: var(--k9-ink); font-size: 1.5rem; }
+.k9-slide-body { padding: 1.25rem; }
+.is-rules > .k9-slide-body { padding: 0.75rem 0 0; }
+.k9-slide-body table { display: block; max-width: 100%; overflow-x: auto; } // wide tables scroll on their own
+.k9-slide-lead { font-size: 1.25rem; font-weight: 600; line-height: 1.4; color: var(--k9-ink); }
+.k9-slide-tag { display: block; font-size: 0.85rem; font-weight: 600; color: var(--k9-gold); }
+.k9-carousel.is-short .k9-slide-body { min-height: 7rem; }
+#signupForm .k9-slide-body { min-height: 11.5rem; font-size: 1.15rem; line-height: 1.4; }
+#signupForm .k9-slide-body p + p { margin-top: 1rem; }
+.k9-car-foot[hidden] { display: none; } // Bulma's .button display beats [hidden]
+.k9-car-nav { display: flex; align-items: center; gap: 0.6rem; margin-block: 0.75rem; }
+.k9-car-nav .k9r-arrow { flex: none; }
+.k9-car-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; margin-inline: auto; }
+.k9-car-dot {
+  min-width: 2.4rem; height: 1.4rem; padding: 0;
+  border: 2px solid transparent; border-radius: 3px;
+  background: var(--b); color: var(--t);
+  font: 600 0.95rem/1 "Barlow", sans-serif;
+  opacity: 0.55; cursor: pointer;
 }
-.k9-belt[open] > summary::after,
-.k9-rules[open] > summary::after { content: "−"; }
-.k9-belt > summary { padding: 0.75rem 1rem; }
-.content .k9-belt > summary h2 { margin: 0; }
-.k9-belt-body { padding: 0 1rem 0.5rem; }
-.k9-rules {
-  margin-block: 0.5rem;
-  border-top: 1px solid var(--bulma-scheme-main-ter);
+.k9-car-dot.is-black { border-color: hsla(95, 12%, 90%, 0.4); }
+.k9-car-dot:is([aria-current="true"], :hover) { opacity: 1; }
+.k9-car-dot[aria-current="true"] { border-color: var(--k9-gold); outline: 2px solid var(--k9-gold); outline-offset: 1px; }
+.k9-car-dot:is(.is-level, .is-rules) {
+  height: 2.1rem; padding-inline: 0.5rem;
+  border-color: hsla(95, 12%, 90%, 0.4); background: none; color: inherit; opacity: 1;
 }
-.k9-rules > summary { padding-block: 0.5rem; }
-.content .k9-rules > summary h3 { margin: 0; }
-// Wide requirement tables scroll on their own at phone width, not the page
-.k9-belt-body table { display: block; max-width: 100%; overflow-x: auto; }
+.k9-car-dot:is(.is-level, .is-rules)[aria-current="true"] { background: var(--k9-gold); border-color: var(--k9-gold); color: #16211e; outline: 0; }
+.is-tabs > .k9-car-nav > .k9-car-dots { justify-content: flex-start; margin-inline: 0; }
 
 // Group class sign-ups (_partials/classSignups.html): the same look as griz.sh Comments
 .k9-comments { margin-block: 2rem; }
@@ -1092,6 +1105,7 @@ main > section:first-child:not(.k9-hero-ripple) { @include k9-dark(var(--k9-pine
 .k9-belt-key { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.35rem; }
 .k9-belt-key li { display: grid; grid-template-columns: 3.5rem 3.6rem minmax(0, 1fr); align-items: baseline; gap: 0.6rem; font-size: 0.95rem; line-height: 1.35; }
 .k9-belt-key .k9-beltbar { align-self: center; }
+.k9-beltbar { display: block; margin-bottom: 0.25rem; }
 .k9-beltbar {
   flex: none;
   width: 3.5rem;
@@ -1109,6 +1123,9 @@ main > section:first-child:not(.k9-hero-ripple) { @include k9-dark(var(--k9-pine
 #signupForm .columns { margin-bottom: 0; }
 #signupForm .columns .column { padding-bottom: 0; }
 #signupForm .field:not(:last-child) { margin-bottom: 0.6rem; }
+.k9-checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: 0.15rem 1rem; }
+.k9-checks label { display: flex; align-items: center; gap: 0.5rem; padding-block: 0.3rem; cursor: pointer; }
+.k9-checks input { flex: none; width: 1.15rem; height: 1.15rem; accent-color: var(--k9-gold); }
 #signupForm .select, #signupForm select { width: 100%; }
 #signupForm select {
   height: 2.5em;

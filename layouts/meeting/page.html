@@ -120,15 +120,10 @@
 <section class="k9-on-pine" id="belts">
   <div class="container">
     <h2 class="k9-h2">The belts</h2>
-    {{- /* Same key as the group class sign-up form (_partials/classSignups.html). */}}
+    {{- /* The operant belts, from data/belts.yaml. */}}
     <ul class="k9-belt-key mb-5">
-      {{ range slice
-          (slice "white" "White" "Doesn't know it yet.")
-          (slice "blue" "Blue" "Does it on a cue, every time, with no distractions.")
-          (slice "purple" "Purple" "Bulletproof in the real world, around distractions.")
-          (slice "brown" "Brown" "Finish work: it looks as good as you want it to.")
-          (slice "black" "Black" "Brown belt, plus a title.") }}
-        <li><span class="k9-beltbar is-{{ index . 0 }}" aria-hidden="true"></span><strong>{{ index . 1 }}</strong><span>{{ index . 2 }}</span></li>
+      {{ range site.Data.belts }}
+        <li><span class="k9-beltbar is-{{ lower .name }}" aria-hidden="true"></span><strong>{{ .name }}</strong><span>{{ .oc }}</span></li>
       {{ end }}
     </ul>
     <div class="k9-note mb-0">{{ $n.belts | markdownify }}</div>

@@ -1,0 +1,4 @@
+{{- /* {{< level "3" "Blind track" >}} ... {{< slide-end >}}: one level in a {{< carousel >}}. Number "0" is the step before level 1. */ -}}
+{{- $n := .Get 0 -}}{{- $t := .Get 1 -}}{{- $zero := eq $n "0" -}}
+<div class="k9-slide is-level" data-label="{{ if $zero }}Start{{ else }}{{ $n }}{{ end }}" data-name="{{ if $zero }}{{ $t }}{{ else }}Level {{ $n }}{{ end }}"><div class="k9-slide-head"><h2 id="{{ if $zero }}starting-out{{ else }}level-{{ $n }}{{ end }}">{{ if not $zero }}Level {{ $n }}: {{ end }}{{ $t }}</h2></div>
+<div class="k9-slide-body">

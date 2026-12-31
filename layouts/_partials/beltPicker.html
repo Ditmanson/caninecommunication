@@ -1,0 +1,13 @@
+{{- /* Class sign-up: pick a belt by stopping on it. Sets the hidden #signupBelt; starts on White.
+       Definitions: data/belts.yaml. Context: dict "label" (e.g. "Tracking belt"). */ -}}
+<div class="k9-carousel is-short" role="group" aria-label="{{ .label }}" data-input="signupBelt" data-output="signupBeltName">
+  {{ range site.Data.belts }}
+  <div class="k9-slide is-{{ lower .name }}" data-label="{{ .name }}" data-name="{{ .name }} belt"><div class="k9-slide-head"><p>{{ .name }} belt</p></div>
+    <div class="k9-slide-body">
+      <p><span class="k9-slide-tag">Trained with operant conditioning</span>{{ .oc }}</p>
+      <p><span class="k9-slide-tag">Trained with classical conditioning: tracking, trailing</span>{{ .cc }}</p>
+    </div></div>
+  {{ end }}
+</div>
+<input type="hidden" id="signupBelt" value="White">
+<p>{{ .label }}: <strong id="signupBeltName" aria-live="polite">White</strong></p>

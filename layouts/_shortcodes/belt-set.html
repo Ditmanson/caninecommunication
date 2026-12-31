@@ -1,0 +1,7 @@
+{{- /* {{< belt-set "oc" >}}: the general belts as a carousel, from data/belts.yaml. "oc" operant, "cc" classical. */ -}}
+{{- $k := .Get 0 -}}
+<div class="k9-carousel is-short" role="group" aria-label="Belts">
+{{- range site.Data.belts }}
+<div class="k9-slide is-{{ lower .name }}" data-label="{{ .name }}" data-name="{{ .name }} belt"><div class="k9-slide-head"><p>{{ .name }} belt</p></div><div class="k9-slide-body"><p class="k9-slide-lead">{{ index . $k }}</p></div></div>
+{{- end }}
+</div>

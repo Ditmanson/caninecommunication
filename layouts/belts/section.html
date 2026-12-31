@@ -4,6 +4,7 @@
     <h1 class="k9-display">{{ .Title }}</h1>
     {{ with .Params.summary }}<p class="k9-lead">{{ . }}</p>{{ end }}
     <div class="content k9-prose">{{ partial "bandedContent.html" .Content }}</div>
+    {{ partial "carouselScript.html" . }}
     {{- /* The ladders are the service pages themselves (front matter `ladder: true`). */}}
     <ul class="k9-ratecard">
       {{ range (where site.RegularPages "Params.ladder" true).ByWeight }}

@@ -42,10 +42,6 @@ params:
   # Cities served, shown on Book, Home, Contact, and the location FAQ.
   serviceAreas: "Colorado Springs, Fountain, Pueblo, Falcon, Peyton, Ellicott, and surrounding areas"
 
-  # Client community (Discord) invite. Only rendered on the unlisted
-  # /join-the-pack/ page; never link it elsewhere on the site.
-  discordInvite: "https://discord.gg/AvS8RRSgJ"
-
   # Google Business Profile "write a review" link, on /testimonials/ and the
   # unlisted /review/ page (_partials/googleReview.html; QR: static/images/google-review-qr.png).
   googleReview: "https://g.page/r/CTvtm8mzbKl-EBM/review"

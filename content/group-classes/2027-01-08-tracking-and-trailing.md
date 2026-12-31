@@ -47,6 +47,17 @@ When you show up, start with a short, quick food or toy engagement game.
 
 We use the leash, luring, or both to get the dog to put their front feet on different surfaces.
 
+{{< class-diagram "front-foot" "Food while the paws are on the item, then a toss to reset for the next rep." >}}
+
+Put an item on the ground.
+
+1. **Lure** your dog until their front paws are on it.
+2. **"Good," and give a piece of food.** That's the [continuation marker](/faq/verbal-markers/): keep your paws there.
+3. **"Yes," and toss food.** That's the termination marker: you're done, go get it.
+4. **Repeat.**
+
+Then build it up:
+
 {{< flow >}}
 1. Lure, no verbal cue
 2. Leash brings the front paws on

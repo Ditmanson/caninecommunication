@@ -1,0 +1,7 @@
+# The 2 sets of belts, one line each. Used by the class sign-up form (_partials/beltPicker.html),
+# /belts/ (_shortcodes/belt-set.html), and /tylermuto/. Skill-specific lines are on each service page.
+- {name: White, oc: "Doesn't know it yet.", cc: "Nothing yet."}
+- {name: Blue, oc: "Does it on a cue consistently, in a distraction-free environment.", cc: "Performs the task from the context of the environment."}
+- {name: Purple, oc: "Bulletproofed in the real world, under distractions.", cc: "Knows the collar or harness, leash, and warm-up mean the job is coming. Starts before being asked."}
+- {name: Brown, oc: "Finish work: it looks as good as we want it to.", cc: "Competition ready."}
+- {name: Black, oc: "Brown belt, plus a title.", cc: "Brown belt, plus a title."}

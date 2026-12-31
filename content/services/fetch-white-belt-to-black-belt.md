@@ -13,14 +13,6 @@ aliases: ["/services/bulletproof-fetch/", "/belts/fetch/"]
 
 This is part of my belts series, where I evaluate a dog, and their techniques, like a martial arts student. We started with [recall](/services/recall-white-belt-to-black-belt/). Now it's fetch.
 
-| Belt | Your dog |
-| -- | -- |
-| ⚪ White | Might not even want to play. |
-| 🔵 Blue | Brings it back and drops it on cue, every time, with no distractions. Might still be slow. |
-| 🟣 Purple | Fetch till sunrise, bulletproof in the real world. Fetch is a reward we can use anywhere. |
-| 🟤 Brown | Fetches with style, to a front or heel. Obstacles, blind and scent retrieves. Sometimes needs to chill. |
-| ⚫ Black | Brown belt + title with a retrieve: IGP, AKC, French Ring. |
-
 ## How a dog moves up
 
 - **⚪ to 🔵:** Chase and reward first. Then we [train under stress](https://www.youtube.com/watch?v=qUJsWjfZWYE): force fetching, then a reward, so the dog learns to deal with stress by doing something goal oriented.
@@ -28,7 +20,11 @@ This is part of my belts series, where I evaluate a dog, and their techniques, l
 - **🟣 to 🟤:** Finish work. When it looks as good as we want it to, we take it back out into the real world.
 - **🟤 to ⚫:** Find a trial, review the criteria it asks for, and train for that.
 
-{{< belt "⚪ White belt" >}}
+## The belts
+
+{{< carousel "The belts" >}}
+
+{{< belt "White" "Might not even want to play." >}}
 
 Expect nothing. This dog might not even want to play.
 
@@ -58,9 +54,9 @@ For force fetch, start at the end. The dog just holds something in their mouth. 
 
 The reward is taking the item away, when the dog is the calmest you think you can get them. We don't use leash pressure in fetch. Force fetching is our stress: the dog learns to handle it by doing something goal oriented.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🔵 Blue belt" >}}
+{{< belt "Blue" "Brings it back and drops it on cue consistently, in a distraction-free environment. Might still be slow." >}}
 
 This dog brings the toy back. They'll also hold an item in their mouth for a moment without freaking out.
 
@@ -83,9 +79,9 @@ The move here: **pick one piece of the fetch and fix it.** Just one. Then, to ea
 
 Fun fetch. That's their job.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🟣 Purple belt" >}}
+{{< belt "Purple" "Fetch till sunrise, bulletproof in the real world. Fetch is a reward we can use anywhere." >}}
 
 Now we're cooking. These dogs would play fetch till the sun comes up, anywhere. They love it so much it can get annoying.
 
@@ -105,9 +101,9 @@ Then we level it up:
 
 When it looks as good as we want it to, we take it back out into the real world.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🟤 Brown belt" >}}
+{{< belt "Brown" "Fetches with style, to a front or heel. Obstacles, blind and scent retrieves. Sometimes needs to chill." >}}
 
 These dogs love their toys. They fetch, and they look good doing it.
 
@@ -119,13 +115,15 @@ Honestly, dogs this good at fetch need to be told to chill out sometimes. That's
 
 To earn black, we find a trial, review the criteria it asks for, and train for that.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "⚫ Black belt" >}}
+{{< belt "Black" "Brown belt + title with a retrieve: IGP, AKC, French Ring." >}}
 
 Brown belt fetch, plus a title and a score from a competition. This dog has earned the right to be called a champion.
 
 Most obedience sports test the retrieve. Here's what each one asks for.
+
+{{< carousel "Titles" "tabs" >}}
 
 {{< rules "IGP" >}}
 
@@ -137,7 +135,7 @@ The BH has no retrieve, so it starts at IGP 1. Full rules: [USCA IGP rulebook](h
 | Retrieve over the 1 m hurdle | Jump only, no retrieve | 15, 650 g | 15, 650 g |
 | Scaling wall (160 cm) | Climb only, no retrieve | Climb only, no retrieve | 10, 650 g |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "AKC obedience" >}}
 
@@ -148,7 +146,7 @@ Novice has no retrieve. Full rules: [AKC obedience regulations](https://images.a
 | CDX (Open) | Retrieve on the flat: 20. Retrieve over the high jump: 30 |
 | UD (Utility) | 2 scent discrimination retrieves: 30 each. Directed retrieve of a glove: 30 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "French Ring" >}}
 
@@ -160,9 +158,13 @@ The Brevet has no retrieve. Full rules: [NARA French Ring rules](https://ringspo
 | Seen retrieve | | 8 | 8 |
 | Unseen retrieve | | | 8 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
-{{< belt-end >}}
+{{< carousel-end >}}
+
+{{< slide-end >}}
+
+{{< carousel-end >}}
 
 ## So, what belt is your dog?
 

@@ -1,0 +1,4 @@
+{{- /* {{< carousel "The belts" >}} ... {{< carousel-end >}}: slides (belt, level, rules), shown one at a time, first slide first.
+       "tabs" as the 2nd argument uses the slides' names as buttons. _partials/carouselScript.html adds the
+       controls; without JS every slide shows. */ -}}
+<div class="k9-carousel{{ if eq (.Get 1) "tabs" }} is-tabs{{ end }}" role="group" aria-label="{{ .Get 0 }}">

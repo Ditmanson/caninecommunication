@@ -118,7 +118,7 @@ BUSINESS_FACTS = (
     "sessions; Stay in Sit, Down, Stand, and Place: White Belt to Black Belt is "
     "$200 for 3; Fetch: White Belt to Black Belt is $200 for 3; Heeling: White "
     "Belt to Black Belt is $300 for 5; Tracking and Trailing (White Belt to Black "
-    "Belt) are $250 for 4 each. Behavior Modification starts with the phone "
+    "Belt) are $250 for 4 each, spaced to fit the dog instead of weekly. Behavior Modification starts with the phone "
     "consult and usually the Heeling or Stay plan first. Mastering the Leash "
     "(no prerequisites; prong collar for leash walks and positions) is $250 for 4 "
     "private sessions, with a prong collar, a booklet, and an 8-12' leash at the "
@@ -153,9 +153,6 @@ BUSINESS_FACTS = (
     "system and how it can help the handler and their dog.\n"
     "- No protection or bite work. No board-and-train: owners attend most "
     "sessions.\n"
-    "- Clients get an invite to the owner's Discord community (questions, "
-    "progress, other handlers). It's invite-only: the owner sends the link "
-    "directly. Never give out or guess an invite link.\n"
     "- Contact: call or text 406-533-5127, or email "
     "training@k9-communication.com (also on the Contact page)."
 )

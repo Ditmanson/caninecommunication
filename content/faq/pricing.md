@@ -21,7 +21,7 @@ Every new client starts with a free [phone consult](/book/#phone-consult). We ta
 | [Mastering the Leash](/services/mastering-the-leash/) | **$250** for 4 private sessions | $30 a lesson |
 | [E-Collar Training](/services/e-collar-training/) | **$200** for 4 private sessions, plus the e-collar: $200–$433 | $30 a lesson |
 
-Every plan is built the same way: one longer first lesson, then shorter weekly lessons.
+Every plan is built the same way: one longer first lesson, then shorter weekly lessons. Tracking and trailing lessons are spaced to fit your dog instead.
 
 [Behavior Modification](/services/behavior-modification/) starts with the same free phone consult. It needs an obedience tool at purple belt, so we usually start with the Heeling or Stay plan.
 

@@ -113,9 +113,6 @@ class Phone(unittest.TestCase):
         self.assertIn("training@k9-communication.com", t)
 
 
-INVITE = "https://discord.gg/AvS8RRSgJ"
-
-
 class NotFound(unittest.TestCase):
     def test_404_is_styled_and_links_home(self):
         with open(os.path.join(PUBLIC, "404.html"), encoding="utf-8") as f:
@@ -242,36 +239,14 @@ class LocalFacts(unittest.TestCase):
         self.assertEqual(title, "Dog Recall Training in Colorado Springs | K9-Communication LLC")
 
 
-class ClientCommunity(unittest.TestCase):
-    def test_invite_page_has_link_and_qr(self):
-        html = page("/join-the-pack/")
-        self.assertIn(f'href="{INVITE}"', html)
-        self.assertRegex(html, r'<img [^>]*src="/images/discord-invite-qr\.png"')
-        self.assertTrue(os.path.exists(os.path.join(PUBLIC, "images", "discord-invite-qr.png")))
-        self.assertIn('<meta name="robots" content="noindex', html)
-
-    def test_invite_page_is_unlisted(self):
-        with open(os.path.join(PUBLIC, "sitemap.xml"), encoding="utf-8") as f:
-            self.assertNotIn("join-the-pack", f.read())
-        with open(os.path.join(PUBLIC, "index.json"), encoding="utf-8") as f:
-            index = f.read()
-        self.assertNotIn("join-the-pack", index)
-        self.assertNotIn(INVITE, index)
-        self.assertNotIn("join-the-pack", page("/"))
-
-    def test_invite_link_only_on_invite_page(self):
+class NoDiscord(unittest.TestCase):
+    def test_discord_is_gone_and_old_invite_redirects(self):
+        self.assertIn('url=https://k9-communication.com/contact/"', page("/join-the-pack/"))
         for root, _, files in os.walk(PUBLIC):
             for name in files:
                 if name.endswith((".html", ".json", ".xml")):
-                    rel = os.path.relpath(os.path.join(root, name), PUBLIC)
-                    if rel.startswith("join-the-pack"):
-                        continue
                     with open(os.path.join(root, name), encoding="utf-8") as f:
-                        self.assertNotIn(INVITE, f.read(), rel)
-
-    def test_book_page_mentions_community_without_link(self):
-        t = text(page("/book/"))
-        self.assertIn("Discord community", t)
+                        self.assertNotIn("discord", f.read().lower(), os.path.relpath(os.path.join(root, name), PUBLIC))
 
 
 class HowDogsLearn(unittest.TestCase):
@@ -657,10 +632,12 @@ class Belts(unittest.TestCase):
     def test_index_explains_model_exceptions_and_lists_ladders(self):
         html = page("/belts/")
         t = text(html)
-        for step in ("on a cue, every time, in a distraction-free environment",
+        for step in ("Does it on a cue consistently, in a distraction-free environment",
+                     "Performs the task from the context of the environment",
                      "Bulletproofed in the real world, under distractions", "Finish work", "Find a trial",
                      "Chase replaces luring", "force fetching replaces leash pressure",
-                     "out of a heel, or in the middle of another command", "Tracking and trailing"):
+                     "out of a heel, or in the middle of another command",
+                     "Trained with operant conditioning", "Trained with classical conditioning", "foundation work"):
             self.assertIn(step, t)
         for skill in LADDERS:
             self.assertIn(f'href="{ladder(skill)}"', html)
@@ -669,14 +646,24 @@ class Belts(unittest.TestCase):
         for skill in LADDERS:
             with self.subTest(skill=skill):
                 html = page(ladder(skill))
-                belts = re.findall(r'<summary><h2 id="?([a-z]+)-belt"?>', html)
+                belts = re.findall(r'<div class="k9-slide-head"><h2 id="?([a-z]+)-belt"?>', html)
                 self.assertEqual(belts, ["white", "blue", "purple", "brown", "black"])
+                self.assertNotIn("<details", html)
                 t = text(html).lower()
                 if skill not in ("tracking", "trailing"):  # the exception: no leash pressure ladder
                     self.assertIn("how a dog moves up", t)
                 for gone in ("jiu jitsu", "comments", "tricks"):
                     self.assertNotIn(gone, t)
                 self.assertNotRegex(html, r"griz\.sh/posts/[a-z-]*white-belt")
+
+    def test_tracking_and_trailing_have_belts_and_10_levels(self):
+        for skill in ("tracking", "trailing"):
+            with self.subTest(skill=skill):
+                html = page(ladder(skill))
+                self.assertEqual(re.findall(r'<h2 id="?level-(\d+)"?>', html), [str(n) for n in range(1, 11)])
+                self.assertIn("before you ask", text(html))
+                self.assertIn("from the context of the environment", text(html))
+                self.assertIn("article indication", text(html).lower())
 
     def test_finish_work_is_the_step_to_brown(self):
         for skill in ("recall", "fetch"):
@@ -924,18 +911,19 @@ class GroupClasses(unittest.TestCase):
         form = html[html.index('id="signupForm"'):html.index("</form>", html.index('id="signupForm"'))]
         for field in ("signupHandler", "signupDog"):
             self.assertRegex(form, rf'id="{field}"[^>]*maxlength="15"[^>]*required|id="{field}"[^>]*required[^>]*maxlength="15"')
-        belts = re.search(r'<select[^>]*id="signupBelt"[^>]*>(.*?)</select>', form, re.S).group(1)
-        self.assertEqual([text(o) for o in re.findall(r"<option[^>]*>(.*?)</option>", belts)],
-                         ["White", "Blue", "Purple", "Brown", "Black"])
-        self.assertRegex(belts, r"<option[^>]*selected[^>]*>White</option>")
-        key = text(html[html.index('class="k9-belt-key"'):])
-        for line in ("Does it on a cue, every time, with no distractions", "Bulletproof in the real world"):
-            self.assertIn(line, key)
+        self.assertEqual(re.findall(r'data-label="?(\w+)', form), ["White", "Blue", "Purple", "Brown", "Black"])
+        self.assertRegex(form, r'<input type="hidden" id="signupBelt" value="White">')
+        for line in ("Does it on a cue consistently, in a distraction-free environment",
+                     "Performs the task from the context of the environment"):
+            self.assertIn(line, text(form))
         self.assertIn("Recall belt", text(form))
-        moods = re.search(r'<select[^>]*id="signupReactivity"[^>]*>(.*?)</select>', form, re.S).group(1)
-        self.assertEqual([text(o) for o in re.findall(r"<option[^>]*>(.*?)</option>", moods)],
-                         ["Too friendly", "Grumpy", "Dog hater", "People hater", "Not reactive"])
-        self.assertRegex(moods, r"<option[^>]*selected[^>]*>Not reactive</option>")
+        for label in ("Trained with operant conditioning", "Trained with classical conditioning"):
+            self.assertIn(label, text(form))
+        moods = re.search(r'<fieldset[^>]*id="signupReactivity"[^>]*>(.*?)</fieldset>', form, re.S).group(1)
+        self.assertEqual(re.findall(r'<input type="checkbox" value="([^"]+)"', moods),
+                         ["Needs muzzle", "Too friendly", "Occasionally grumpy", "Dog aggressive",
+                          "Spatial sensitivity", "Fearful"])
+        self.assertIn("leave blank if not reactive", text(moods))
         self.assertIn("appsync-api.us-east-2.amazonaws.com/graphql", html)
         self.assertIn("cf-turnstile", form)
         self.assertIn('id="signups"', html)

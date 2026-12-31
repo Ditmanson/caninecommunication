@@ -15,14 +15,6 @@ Everybody says their dog "walks nice on a leash." But heeling isn't one skill ei
 
 And it's fun, not hard work. You can do it room to room, before dinner, almost anywhere.
 
-| Belt | Your dog |
-| -- | -- |
-| ⚪ White | Pulls, sniffs, zigzags. Doesn't know where heel is. |
-| 🔵 Blue | Heels on cue in straight lines, little distraction. Wide turns, if any. |
-| 🟣 Purple | Holds heel past dogs, traffic, distractions. In and out on cue. Recalls to heel. |
-| 🟤 Brown | Focused heel, any position, clean finishes. Offers focused heel unasked. |
-| ⚫ Black | Brown belt + title: BH, IGP, AKC, French Ring, PSA. |
-
 ## How a dog moves up
 
 - **⚪ to 🔵:** Luring and reward training first. Then we [train under stress](https://www.youtube.com/watch?v=qUJsWjfZWYE): leash pressure, then a reward, so the dog learns to deal with stress by doing something goal oriented.
@@ -30,7 +22,11 @@ And it's fun, not hard work. You can do it room to room, before dinner, almost a
 - **🟣 to 🟤:** Finish work. When it looks as good as we want it to, we take it back out into the real world.
 - **🟤 to ⚫:** Find a trial, review the criteria it asks for, and train for that.
 
-{{< belt "⚪ White belt" >}}
+## The belts
+
+{{< carousel "The belts" >}}
+
+{{< belt "White" "Pulls, sniffs, zigzags. Doesn't know where heel is." >}}
 
 The dog knows nothing. Pulls, sniffs, zigzags, crosses in front of you. What we can expect: a dog who learns where "heel" is, a few steps at a time.
 
@@ -54,9 +50,9 @@ More in [food and play](https://griz.sh/posts/food-and-play/#3-heeling).
 
 Pressure, then a reward when they get it right. The dog learns to handle stress by doing something goal oriented: finding heel. No popping, no yanking. Low pressure, clear way out. More in [escape and avoidance](https://griz.sh/posts/escape-and-avoidance/#3-heeling).
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🔵 Blue belt" >}}
+{{< belt "Blue" "Heels on cue in straight lines, little distraction. Wide turns, if any." >}}
 
 Loose leash walking and heeling aren't the same skill. A blue belt dog heels: they can hold position walking in a straight line, with little or no distraction. Turns are wide at this point, if they exist at all.
 
@@ -87,9 +83,9 @@ Start with mild distractions, and build up. Leash pressure around the distractio
 
 Separate from heeling, start developing a focus command.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🟣 Purple belt" >}}
+{{< belt "Purple" "Holds heel past dogs, traffic, distractions. In and out on cue. Recalls to heel." >}}
 
 This dog holds a heel past other dogs, traffic, and distractions. They move in and out of heel on a verbal cue, and they can recall to heel.
 
@@ -107,9 +103,9 @@ To earn brown, it's time for **finish work.**
 
 When it looks as good as we want it to, we take it back out into the real world.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "🟤 Brown belt" >}}
+{{< belt "Brown" "Focused heel, any position, clean finishes. Offers focused heel unasked." >}}
 
 Any heel, and it looks good anywhere. Casual on the trail, focused in the ring, contact in a crowd.
 
@@ -121,11 +117,13 @@ From here we play: heeling off leash, heel at a run, heel backwards, new positio
 
 To earn black, we find a trial, review the criteria it asks for, and train for that.
 
-{{< belt-end >}}
+{{< slide-end >}}
 
-{{< belt "⚫ Black belt" >}}
+{{< belt "Black" "Brown belt + title: BH, IGP, AKC, French Ring, PSA." >}}
 
 Brown belt heel, plus a title and a score from a competition. For us that's IGP: the BH first, then IGP obedience. But every sport tests the heel, and most of them test the retrieve too. Here's what each one asks for.
+
+{{< carousel "Titles" "tabs" >}}
 
 {{< rules "BH" >}}
 
@@ -138,7 +136,7 @@ The BH is the entry ticket to IGP. The obedience part is 60 points, and you need
 | Down out of motion, with recall | 10 |
 | Down under distraction | 10 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "IGP obedience" >}}
 
@@ -156,7 +154,7 @@ The BH is the entry ticket to IGP. The obedience part is 60 points, and you need
 | Send out with down | 10 | 10 | 10 |
 | Down under distraction | 10 | 10 | 10 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "AKC obedience" >}}
 
@@ -168,7 +166,7 @@ The BH is the entry ticket to IGP. The obedience part is 60 points, and you need
 | CDX (Open) | Heel free and figure eight, command discrimination, drop on recall, retrieve on the flat, retrieve over the high jump, broad jump, stand stay |
 | UD (Utility) | Signal exercise, 2 scent discrimination retrieves, directed retrieve, moving stand and exam, directed jumping |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "AKC rally" >}}
 
@@ -182,7 +180,7 @@ The judge sets a course of signs, and you work through them with your dog in hee
 | RE (Excellent) | 15-20 | 2 |
 | RM (Master) | 15-20 | 1 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "French Ring" >}}
 
@@ -201,7 +199,7 @@ Just the obedience here. Every level adds protection work, and Ring 1 and up add
 | Unseen retrieve | | | | 8 |
 | Send away | | | | 12 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
 {{< rules "PSA PDC" >}}
 
@@ -215,9 +213,13 @@ The Protection Dog Certificate is PSA's entry level, pass/fail, and all on leash
 | Gunfire during heeling | 5 |
 | Motion exercise (sit, down, or stand), recall, and finish | 13 |
 
-{{< rules-end >}}
+{{< slide-end >}}
 
-{{< belt-end >}}
+{{< carousel-end >}}
+
+{{< slide-end >}}
+
+{{< carousel-end >}}
 
 ## So, what belt is your dog's heel?
 
